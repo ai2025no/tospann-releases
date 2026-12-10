@@ -1,0 +1,8 @@
+{
+  "version": 17,
+  "url": "https://raw.githubusercontent.com/ai2025no/tospann-releases/main/index.html",
+  "sha256": "4300badf377f0dfb0db21fb54c781a495ab832e3fbc60060bd026b3d3a39e11d",
+  "notes": "Uka vår: hele uka på ett ark med middager, gjøremål og hvem som er opptatt. Smarte tips om ingredienser som mangler. Oppdateringer kommer nå rett i appen.",
+  "minNative": "2.0.0",
+  "apk": "https://github.com/ai2025no/tospann-releases/raw/main/Tospann.apk"
+}
