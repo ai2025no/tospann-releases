@@ -1,8 +1,8 @@
 {
-  "version": 23,
+  "version": 24,
   "url": "https://raw.githubusercontent.com/ai2025no/tospann-releases/main/index.html",
-  "sha256": "3660c3ed65d4ac29d08b45891489516234266be23f462f1a1f347d9de3e5bf4f",
-  "notes": "Én linje for alt på I dag, hvem gjør hva over fire uker, «igjen å bruke» til lønning, nye varsler (kvelden før, budsjett, ukemøtet) og finpuss i designet.",
+  "sha256": "dec4a0c5c48ae063ac5b5f9cfd86e57005b710f63e2fc823a6214c23b3108d80",
+  "notes": "Hva har vi hjemme: varer fra handlelista følges til de er brukt, med varsel før noe går ut og middagsforslag. Rester med påminnelse. Barnas dag i barnemodus med stjernemål. Henteplan for uka. Mykere overganger og animasjoner.",
   "minNative": "2.0.0",
   "apk": "https://github.com/ai2025no/tospann-releases/raw/main/Tospann.apk"
 }
