@@ -2961,6 +2961,38 @@ img.kav{width:1.2em;height:1.2em;border-radius:50%;object-fit:cover;object-posit
 .uk-busy i{display:block;height:4px;border-radius:99px;background:linear-gradient(90deg,var(--ci,var(--acc)) var(--w),var(--line) var(--w))}
 .uk-acts{flex-wrap:wrap}
 .nudge.hint{margin-bottom:16px}
+/* ===== v18: Ukemøtet ===== */
+.ukm-h{display:grid;gap:4px;justify-items:start}.ukm-h .sh-t{margin:0}
+.ukm-dots{display:flex;gap:6px;margin:6px 0 2px}
+.ukm-dot{appearance:none;border:0;width:26px;height:6px;border-radius:99px;background:var(--line);cursor:pointer;padding:0;transition:background .25s,width .25s}
+.ukm-dot.done{background:color-mix(in srgb,var(--acc) 45%,var(--line))}.ukm-dot.on{background:var(--acc);width:40px}
+.ukm-b{display:grid;gap:12px;margin:12px 0 4px}
+.ukm-lead{margin:0;font:600 16px/1.35 var(--f-ui);color:var(--ink)}
+.ukm-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
+.ukm-st{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:10px;align-items:center;padding:12px;border-radius:18px;background:var(--cs,var(--fill));color:var(--ink)}
+.ukm-st .av{grid-row:span 2}.ukm-st b{font:750 20px/1.05 var(--f-display)}.ukm-st small{font:500 12px/1.3 var(--f-ui);color:var(--ink-2);min-width:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ukm-facts{display:grid;gap:6px}
+.ukm-facts>div{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:14px;background:var(--fill);font:500 14px/1.3 var(--f-ui);color:var(--ink-2)}
+.ukm-facts b{color:var(--ink)}
+.ukm-days{display:grid;gap:6px}
+.ukm-day{appearance:none;border:0;text-align:left;display:grid;grid-template-columns:62px minmax(0,1fr);column-gap:10px;row-gap:2px;align-items:baseline;padding:10px 12px;border-radius:14px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--gl-brd,var(--line));color:var(--ink);cursor:pointer;font:500 13.5px/1.35 var(--f-ui)}
+.ukm-day>b{font:700 13px/1.2 var(--f-ui)}.ukm-day>span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--ink-2)}.ukm-day i{font-style:normal;color:var(--ink-3)}
+.ukm-day em{grid-column:2;font:600 11.5px/1.2 var(--f-ui);font-style:normal;color:var(--warn,#c0504d)}
+.ukm-box{display:grid;gap:6px;justify-items:start;padding:14px;border-radius:18px;background:var(--fill)}
+.ukm-box b{display:inline-flex;align-items:center;gap:6px;font:700 14.5px/1.3 var(--f-ui)}.ukm-box small{font:500 12.5px/1.35 var(--f-ui);color:var(--ink-2)}
+.ukm-box.love{background:color-mix(in srgb,#e0607e 12%,var(--surface))}.ukm-box.ok{background:color-mix(in srgb,var(--ok,#1f8a4c) 12%,var(--surface))}
+.ukm-box .chips{margin:2px 0 0}
+.ukm-meals{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:6px}
+.ukm-meal{appearance:none;border:0;text-align:left;display:grid;gap:2px;padding:10px 12px;border-radius:14px;background:color-mix(in srgb,var(--gold,#d6a028) 13%,var(--surface));color:var(--ink);cursor:pointer;min-width:0}
+.ukm-meal b{font:700 12px/1.2 var(--f-ui);color:var(--ink-3);text-transform:uppercase;letter-spacing:.04em}.ukm-meal span{font:600 14px/1.25 var(--f-ui);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ukm-meal.none{background:none;box-shadow:inset 0 0 0 1.5px var(--line)}.ukm-meal.none span{color:var(--ink-3)}
+.ukm-check{display:grid;gap:8px}
+.ukm-ci{appearance:none;border:0;display:flex;align-items:center;gap:12px;text-align:left;padding:12px 14px;border-radius:16px;background:var(--fill);color:var(--ink);font:600 14.5px/1.3 var(--f-ui);cursor:pointer}
+.ukm-ci>span{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--surface);color:var(--ink-3);flex:none}
+.ukm-ci.ok>span{background:var(--ok,#1f8a4c);color:#fff}
+.ukm-send{display:flex;align-items:center;gap:10px;font:500 14px/1.3 var(--f-ui);color:var(--ink-2);padding:4px 2px}
+.ukm-send input{width:20px;height:20px;accent-color:var(--acc)}
+.ukm-nav{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:16px 0 4px;position:sticky;bottom:0;padding:10px 0 calc(4px + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--sheet-bg,var(--surface)) 30%)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 <style id="member-colors"></style>
@@ -4612,8 +4644,8 @@ async function addShop(name, silent){
   if (shopOpen().some(x => normT(x.name)===normT(name))){ if (!silent) toast(cap(name)+' står allerede på lista.'); return false; }
   return put('shop', {id:uid(), name:cap(name), cat:shopCat(name), done:false, hidden:false, by:S.me, at:new Date().toISOString()});
 }
-async function addMealsToShop(){
-  const t = today(), end = addDays(t, 6), need = [];
+async function addMealsToShop(t0, e0){
+  const t = t0 || today(), end = e0 || addDays(t, 6), need = [];
   for (let d = t; d <= end; d = addDays(d, 1)){ const m = mealOn(d); if (m) for (const i of (m.ingredients||[])) if (!need.some(n => normT(n)===normT(i))) need.push(i); }
   const open = new Set(shopOpen().map(x => normT(x.name)));
   const add = need.filter(n => !open.has(normT(n)));
@@ -5090,8 +5122,8 @@ async function completeChore(id, by, el, extra){
   checkGoals(before);
   checkLevel(by, lvBefore);
 }
-async function distribute(){
-  const ms = members(), t = today(), ws = weekStart(t), we = addDays(ws, 6);
+async function distribute(t0){
+  const ms = members(), t = t0 || today(), ws = weekStart(t), we = addDays(ws, 6);
   const work = {}; ms.forEach(m => work[m.id] = 0);
   for (let d=t; d<=we; d=addDays(d,1)) for (const o of eventsNP(d)) if (o.ev.kind==='jobb') for (const id of (o.ev.who||[])) if (work[id] != null) work[id] += o.e - o.s;
   const daysLeft = diffDays(t, we) + 1, awake = daysLeft*16*60;
@@ -8190,8 +8222,8 @@ async function fetchText(url){
   const r = await fetch(url, {cache:'no-store', credentials:'omit'}); if (!r.ok) throw new Error('Svar '+r.status); return r.text();
 }
 /* Planlegg uka: fyller tomme dager med variasjon */
-function planWeekMeals(){
-  const t = today(), all = recipesAll(), recent = new Set(), used = [];
+function planWeekMeals(t0){
+  const t = t0 || today(), all = recipesAll(), recent = new Set(), used = [];
   for (let i=-14; i<0; i++){ const m = mealOn(addDays(t, i)); if (m) recent.add(normT(m.title)); }
   const favs = mealFavs().map(f => normT(f.t));
   const plan = []; let lastTag = null;
@@ -9390,7 +9422,7 @@ document.addEventListener('pointerdown', e => {
 function qcCtaCards(){ return '<button class="qc-card hp" data-act="hp-open"><span class="qc-ic">'+ic('spark')+'</span><span><b>Lag husplan</b><small>Velg rom og dyr, få en ferdig plan</small></span>'+ic('chevR','xs')+'</button><button class="qc-card lb" data-act="lb-open"><span class="qc-ic">'+ic('grid')+'</span><span><b>Oppgavebanken</b><small>'+CHORE_LIB.length+' ferdige oppgaver med bilder</small></span>'+ic('chevR','xs')+'</button>'; }
 
 /* ================= v13: Enklere bruk og grunnmur ================= */
-const APP_VER = '17';
+const APP_VER = '18';
 
 /* ---- Én «Legg til» som forstår alt ---- */
 const BILL_RX = /(\d[\d\s ]*(?:[.,]\d+)?)\s*(?:kr\b|kroner|,-)/i;
@@ -9529,6 +9561,8 @@ document.addEventListener('touchend', async () => {
 
 /* ---- Nytt i appen ---- */
 const NEWS13 = [
+  ['users','Ukemøtet','Planlegg uka sammen i fem korte steg: se tilbake, kalender, middager og husarbeid. Dukker opp i helgene, og ligger under Mer.'],
+  ['heart','Ledige kvelder sammen','Ukemøtet finner kveldene dere begge er ledige, så en kveld for dere to er ett trykk unna.'],
   ['download','Oppdaterer seg selv','Android-appen henter nye versjoner automatisk. Mer → Oppdateringer viser status.'],
   ['cal','Uka vår','Hele uka på ett ark: avtaler, middager og hvor travelt hver av dere har det. Fyll middager og fordel husarbeid derfra.'],
   ['cart','Smarte hint','Mangler ingrediensene til middagen på handlelista, sier appen fra.'],
@@ -10865,7 +10899,7 @@ window.__tospannDev = () => ({S, put, render, LV, FX, liveStop});
 { const h0 = hubHTML; hubHTML = function(){ const h = h0(), ps = petList(); if (!ps.length) return h; return h.replace('<div class="tiles"', '<div class="hub-pets">'+ps.map(p => petRowHTML(p)).join('')+'</div><div class="tiles"'); }; }
 
 /* ================= v17: oppdatering i appen, ukeplan og smarte hint ================= */
-const WEB_VER = 17;
+const WEB_VER = 18;
 const UPD = {base:'https://raw.githubusercontent.com/ai2025no/tospann-releases/main/', st:'idle', info:null, err:'', pct:0};
 function updOn(){ return nat('updSave'); }
 function nativeVer(){ try { return NATIVE && NATIVE.appVersion ? String(NATIVE.appVersion()) : ''; } catch(e){ return ''; } }
@@ -10974,6 +11008,121 @@ Object.assign(ACT, {
 { const v0 = vToday8; vToday8 = function(){ return updBannerHTML() + v0(); }; }
 { const h0 = habitsTodayHTML; habitsTodayHTML = function(){ return h0() + (S.ui.tab==='today' ? smartHintsHTML() : ''); }; }
 { const b0 = mealPlanBtnsHTML; mealPlanBtnsHTML = function(){ return b0().replace(/<\/div>$/, '<button class="btn small" data-act="uka-open">'+ic('cal','xs')+'Hele uka</button></div>'); }; }
+
+/* ================= v18: Ukemøtet – planlegg uka sammen på fem minutter ================= */
+const UKM = {step:0, start:null, did:{}};
+const UKM_STEPS = ['Uka som gikk', 'Kalenderen', 'Middager', 'Husarbeid', 'Klart'];
+function ukmRange(){
+  const t = today(), wd = wdIdx(t);
+  const start = wd >= 4 ? addDays(weekStart(t), 7) : t, ws = weekStart(start), end = addDays(ws, 6);
+  return {t, start, ws, end, next: start > t, days: Array.from({length: diffDays(start, end) + 1}, (_, i) => addDays(start, i))};
+}
+function ukmWho(c, ws){ if (c.assignee && c.assignee!=='any') return c.assignee; if (c.week && c.week.wk===ws) return c.week.who; return null; }
+function ukmPrevRange(r){ const ws = r.next ? weekStart(r.t) : addDays(weekStart(r.t), -7); return [ws, r.next ? r.t : addDays(ws, 6)]; }
+function ukmFreeEvenings(r){
+  const out = [];
+  for (const d of r.days){
+    const from = d===r.t ? Math.max(1080, ceil15(nowMin() + 30)) : 1080;
+    const fb = freeBoth(d, from, 1380).find(b => b[1] - b[0] >= 150);
+    if (fb) out.push([d, fb[0]]);
+  }
+  return out;
+}
+function ukmTogether(r){ let n = 0; for (const d of r.days) n += eventsNP(d).filter(o => !o.cont && !o.ev.pseudo && o.ev.kind!=='jobb' && (o.ev.who||[]).length >= 2).length; return n; }
+function ukmChores(r){
+  const ms = members(), by = {}, open = []; ms.forEach(m => by[m.id] = []);
+  for (const x of choreList()) if (x.due <= r.end){ const w = ukmWho(x.c, r.ws); if (w && by[w]) by[w].push(x); else open.push(x); }
+  return {by, open};
+}
+function ukmDots(){ return '<div class="ukm-dots">'+UKM_STEPS.map((s, i) => '<button class="ukm-dot'+(i===UKM.step ? ' on' : i < UKM.step ? ' done' : '')+'" data-act="ukm-go" data-v="'+i+'" aria-label="'+esc(s)+'"></button>').join('')+'</div>'; }
+function ukmNav(next){
+  return '<div class="ukm-nav">'+(UKM.step > 0 ? '<button class="btn ghost" data-act="ukm-go" data-v="'+(UKM.step-1)+'">'+ic('chevL','sm')+'Tilbake</button>' : '<span></span>')
+   + (UKM.step < UKM_STEPS.length - 1 ? '<button class="btn primary" data-act="ukm-go" data-v="'+(UKM.step+1)+'">'+esc(next || 'Neste')+ic('chevR','sm')+'</button>' : '<button class="btn primary" data-act="ukm-finish">'+ic('check','sm')+'Ferdig</button>')+'</div>';
+}
+function ukmHTML(){
+  const r = ukmRange(), ms = members(), s = UKM.step, label = r.next ? 'neste uke' : 'resten av uka';
+  let body = '';
+  if (s===0){
+    const [a, b] = ukmPrevRange(r), comps = [...S.completions.values()].filter(c => c.date >= a && c.date <= b);
+    let tog = 0, cks = {}; ms.forEach(m => cks[m.id] = []);
+    for (let d = a; d <= b; d = addDays(d, 1)){
+      tog += eventsNP(d).filter(o => !o.cont && !o.ev.pseudo && o.ev.kind!=='jobb' && (o.ev.who||[]).length >= 2).length;
+      ms.forEach(m => { const c = checkin(m.id, d); if (c && c.mood != null) cks[m.id].push(c.mood); });
+    }
+    const tops = {}; comps.forEach(c => { tops[c.title||''] = (tops[c.title||''] || 0) + 1; });
+    const top = Object.entries(tops).filter(x => x[0]).sort((x, y) => y[1] - x[1])[0];
+    const meals = (() => { let n = 0; for (let d = a; d <= b; d = addDays(d, 1)) if (mealOn(d)) n++; return n; })();
+    body = '<p class="ukm-lead">'+(r.next ? 'Denne uka' : 'Forrige uke')+', kort fortalt:</p>'
+     + '<div class="ukm-stats">'+ms.map(m => { const c = comps.filter(x => x.by===m.id), md = cks[m.id]; const mood = md.length ? MOODS[Math.round(md.reduce((x, y) => x + y, 0)/md.length)] : null;
+         return '<div class="ukm-st p-'+m.id+'"><span class="av p-'+m.id+'">'+esc(initial(m.name))+'</span><b>'+c.reduce((x, y) => x + (y.points||0), 0)+' p</b><small>'+c.length+' oppgaver'+(mood ? ' · mest «'+esc(mood[0].toLowerCase())+'»' : '')+'</small></div>'; }).join('')
+     + '</div><div class="ukm-facts">'
+     + '<div>'+ic('heart','sm')+'<span><b>'+tog+'</b> ting dere gjorde sammen</span></div>'
+     + '<div>'+ic('pot','sm')+'<span><b>'+meals+'</b> '+(meals===1 ? 'middag' : 'middager')+' i planen</span></div>'
+     + (top ? '<div>'+ic('check','sm')+'<span>Gjort oftest: <b>'+esc(top[0])+'</b></span></div>' : '')
+     + '</div><p class="muted small">Si én ting dere er fornøyde med før dere går videre. Det tar ti sekunder og gjør resten lettere.</p>';
+  } else if (s===1){
+    const fe = ukmFreeEvenings(r), tog = ukmTogether(r);
+    const rows = r.days.map(d => { const evs = eventsNP(d).filter(o => !o.cont && !o.ev.pseudo);
+      const both = ms.length > 1 && ms.every(m => evs.some(o => (o.ev.who||[]).includes(m.id) && (o.ev.who||[]).length < ms.length && !o.ev.allDay && o.e > 1080));
+      return '<button class="ukm-day" data-act="day-open" data-date="'+d+'"><b>'+esc(cap(DAYS_S[wdIdx(d)]))+' '+toDate(d).getDate()+'.</b><span>'+(evs.length ? evs.slice(0, 2).map(o => esc((o.ev.allDay ? '' : fmtT(o.s)+' ')+o.ev.title)).join(' · ')+(evs.length > 2 ? ' +'+(evs.length-2) : '') : '<i>Ledig</i>')+'</span>'+(both ? '<em>Begge opptatt i kveld</em>' : '')+'</button>'; }).join('');
+    body = '<p class="ukm-lead">Slik ser '+label+' ut.</p><div class="ukm-days">'+rows+'</div>'
+     + (fe.length ? '<div class="ukm-box love"><b>'+ic('heart','xs')+(tog ? 'Dere har '+tog+' ting sammen. Én kveld til?' : 'Ingen kveld bare for dere ennå')+'</b><small>Begge er ledige:</small><div class="chips">'+fe.slice(0, 4).map(([d, m]) => '<button class="chip" data-act="ev-plan" data-date="'+d+'" data-s="'+m+'">'+esc(cap(DAYS_S[wdIdx(d)]))+' fra '+fmtT(m)+'</button>').join('')+'</div></div>'
+       : '<div class="ukm-box"><b>Fullt hus</b><small>Ingen kvelder der dere begge er ledige. Kanskje noe kan flyttes?</small></div>')
+     + '<button class="btn small" data-act="qa-open" data-seg="event">'+ic('plus','xs')+'Legg til avtale</button>';
+  } else if (s===2){
+    const miss = r.days.filter(d => !mealOn(d));
+    body = '<p class="ukm-lead">Middag '+label+'.</p><div class="ukm-meals">'+r.days.map(d => { const m = mealOn(d);
+        return '<button class="ukm-meal'+(m ? '' : ' none')+'" data-act="meal-open" data-date="'+d+'"><b>'+esc(cap(DAYS_S[wdIdx(d)]))+'</b><span>'+(m ? esc(m.title) : 'Velg middag')+'</span></button>'; }).join('')+'</div>'
+     + '<div class="row-btns">'+(miss.length ? '<button class="btn primary" data-act="ukm-meals">'+ic('spark','sm')+'Fyll '+miss.length+(miss.length===1 ? ' tom dag' : ' tomme dager')+'</button>' : '')+'<button class="btn" data-act="ukm-shop">'+ic('cart','sm')+'Ingredienser på lista</button></div>'
+     + '<p class="muted small">Trykk på en dag for å bytte middag. Forslagene tar hensyn til favoritter og det dere har spist de siste to ukene.</p>';
+  } else if (s===3){
+    const c = ukmChores(r);
+    body = '<p class="ukm-lead">Husarbeid '+label+'.</p><div class="ukm-stats">'+ms.map(m => '<div class="ukm-st p-'+m.id+'"><span class="av p-'+m.id+'">'+esc(initial(m.name))+'</span><b>'+c.by[m.id].length+'</b><small>'+(c.by[m.id].length===1 ? 'oppgave' : 'oppgaver')+(c.by[m.id].length ? ': '+esc(c.by[m.id].slice(0, 3).map(x => x.c.title).join(', ')) : '')+'</small></div>').join('')+'</div>'
+     + (c.open.length ? '<div class="ukm-box"><b>'+c.open.length+' oppgaver uten navn</b><small>'+esc(c.open.slice(0, 5).map(x => x.c.title).join(', '))+(c.open.length > 5 ? ' …' : '')+'</small><button class="btn primary small" data-act="ukm-dist">'+ic('users','xs')+'Fordel rettferdig</button><small class="muted">Den som jobber mest, får minst.</small></div>'
+       : '<div class="ukm-box ok"><b>'+ic('check','xs')+'Alt har en eier</b><small>Ingen oppgaver står uten navn.</small></div>');
+  } else {
+    const fe = ukmFreeEvenings(r), miss = r.days.filter(d => !mealOn(d)).length, c = ukmChores(r), tog = ukmTogether(r);
+    const items = [[miss===0, miss===0 ? 'Middag hver dag' : miss+(miss===1 ? ' dag' : ' dager')+' uten middag', 'pot', 2], [!c.open.length, c.open.length ? c.open.length+' oppgaver uten navn' : 'Husarbeidet er fordelt', 'users', 3], [tog > 0, tog ? tog+' ting sammen i kalenderen' : 'Ingen kveld sammen ennå', 'heart', 1]];
+    body = '<p class="ukm-lead">'+(items.every(x => x[0]) ? 'Uka er klar. Godt jobbet, dere to.' : 'Nesten klart. Dette står igjen:')+'</p><div class="ukm-check">'+items.map(([ok, t, i, st]) => '<button class="ukm-ci'+(ok ? ' ok' : '')+'" data-act="ukm-go" data-v="'+st+'"><span>'+ic(ok ? 'check' : i,'sm')+'</span>'+esc(t)+'</button>').join('')+'</div>'
+     + '<label class="ukm-send"><input type="checkbox" id="ukm-send" checked> Send oppsummering til '+esc(nameOf(other(S.me||'a')))+' i chatten</label>';
+  }
+  return '<div class="ukm-h"><span class="eyebrow">'+ic('cal','xs')+'Ukemøtet · uke '+isoWeek(r.ws)+'</span><h3 class="sh-t">'+esc(UKM_STEPS[s])+'</h3>'+ukmDots()+'</div><div class="ukm-b">'+body+'</div>'+ukmNav(['Se kalenderen', 'Middagene', 'Husarbeidet', 'Oppsummering'][s]);
+}
+function ukmSummary(){
+  const r = ukmRange(), ms = members(), c = ukmChores(r);
+  const meals = r.days.map(d => { const m = mealOn(d); return m ? cap(DAYS_S[wdIdx(d)])+': '+m.title : null; }).filter(Boolean);
+  return 'Ukemøtet er gjort for uke '+isoWeek(r.ws)+'.\n'
+   + (meals.length ? 'Middager: '+meals.join(', ')+'.\n' : '')
+   + ms.map(m => m.name+': '+c.by[m.id].length+' oppgaver').join(' · ')+'.';
+}
+function ukmDone(){ return lsGet('tospann.ukm.'+ukmRange().ws)==='1'; }
+Object.assign(ACT, {
+  'ukm-open': () => { UKM.step = 0; openSheet('ukm', ukmHTML(), ukmHTML); },
+  'ukm-go': el => { UKM.step = Math.max(0, Math.min(UKM_STEPS.length - 1, +el.dataset.v)); setSheet(ukmHTML()); const sh = $('#sheet-root .sheet'); if (sh) sh.scrollTop = 0; },
+  'ukm-meals': async () => {
+    const r = ukmRange(), plan = planWeekMeals(r.start).filter(([d]) => d <= r.end); if (!plan.length){ toast('Alle dagene har middag.'); return; }
+    for (const [d, rc] of plan) await put('meals', {id:'meal_'+d, date:d, title:rc.title.slice(0, 60), cook:'both', ingredients:(rc.ingredients||[]).slice(0, 30), recipe:rc.id, img:rc.img && /^https:/.test(rc.img) ? rc.img : null, by:S.me, made:false, auto:true});
+    toast(plan.length+(plan.length===1 ? ' middag er planlagt' : ' middager er planlagt'), {label:'Angre', fn:async () => { for (const [d] of plan) await del('meals', 'meal_'+d); }});
+    if (SHEET==='ukm') setSheet(ukmHTML());
+  },
+  'ukm-shop': async () => { const r = ukmRange(); await addMealsToShop(r.start, r.end); if (SHEET==='ukm') setSheet(ukmHTML()); },
+  'ukm-dist': async () => { await distribute(ukmRange().start); if (SHEET==='ukm') setSheet(ukmHTML()); },
+  'ukm-finish': async el => {
+    const r = ukmRange(), send = $('#ukm-send'); lsSet('tospann.ukm.'+r.ws, '1');
+    if (send && send.checked && S.me) { try { await sendMessage(ukmSummary()); } catch(e){} }
+    try { burstAt(el); confetti(); } catch(e){}
+    closeSheet(true); toast('Uka er planlagt'); render(true);
+  },
+});
+{ const lr0 = refreshLiveSheet; refreshLiveSheet = function(){ lr0(); if (SHEET==='ukm'){ const sh = $('#sheet-root .sheet'), y = sh ? sh.scrollTop : 0; setSheet(ukmHTML()); if (sh) sh.scrollTop = y; } }; }
+/* Inngangene: helgehintet, Uka vår og Mer */
+{ const sh0 = smartHintsHTML; smartHintsHTML = function(){
+  let h = sh0();
+  if (ukmDone()) h = h.replace(/<section class="nudge hint"><span class="nudge-ic">[^]*?data-act="uka-open">Planlegg uka<\/button>[^]*?<\/section>/, '');
+  else h = h.replace('<b>Klar for neste uke?</b><small>Se hele uka på ett ark: avtaler, middager og hvem som gjør hva.</small>', '<b>Tid for ukemøtet?</b><small>Fem raske steg: se tilbake, kalender, middager og husarbeid. Ferdig på fem minutter.</small>').replace('data-act="uka-open">Planlegg uka</button>', 'data-act="ukm-open">Start ukemøtet</button>');
+  return h; }; }
+{ const u0 = ukaHTML; ukaHTML = function(){ return u0().replace('<div class="sheet-acts uk-acts">', '<div class="sheet-acts uk-acts"><button class="btn primary" data-act="ukm-open">'+ic('users','sm')+'Ukemøtet</button>'); }; }
+{ const vm0 = vMore; vMore = function(){ const h = vm0(), i = h.indexOf('<section'); const mine = '<section class="card set-card"><h2>Planlegg sammen</h2><div class="s13-list">'+setRow('ukm-open', 'users', 'Ukemøtet', ukmDone() ? 'Gjort denne uka' : 'Planlegg uka sammen på fem minutter')+setRow('uka-open', 'cal', 'Uka vår', 'Hele uka på ett ark')+'</div></section>'; return i < 0 ? h + mine : h.slice(0, i) + mine + h.slice(i); }; }
 
 document.addEventListener('click', e => {
   const el = e.target.closest('[data-act]'); if (!el) return;
