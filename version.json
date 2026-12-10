@@ -1,8 +1,8 @@
 {
-  "version": 22,
+  "version": 23,
   "url": "https://raw.githubusercontent.com/ai2025no/tospann-releases/main/index.html",
-  "sha256": "d172c749b8730c0bd3a63e952d71e1e5a452b0cf92b9b5e0c92bfd4b8da26f61",
-  "notes": "Egne bilder: bakgrunnen på I dag, rommene og turene henter egne bilder fra GitHub så snart de er lastet opp.",
+  "sha256": "3660c3ed65d4ac29d08b45891489516234266be23f462f1a1f347d9de3e5bf4f",
+  "notes": "Én linje for alt på I dag, hvem gjør hva over fire uker, «igjen å bruke» til lønning, nye varsler (kvelden før, budsjett, ukemøtet) og finpuss i designet.",
   "minNative": "2.0.0",
   "apk": "https://github.com/ai2025no/tospann-releases/raw/main/Tospann.apk"
 }

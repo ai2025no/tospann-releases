@@ -3155,6 +3155,45 @@ img.kav{width:1.2em;height:1.2em;border-radius:50%;object-fit:cover;object-posit
 .tr-ph{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.22;pointer-events:none}
 .tr-card>*:not(.tr-ph){position:relative}
 .ai-big.img{background-size:cover;background-position:center;width:72px;height:72px}
+/* ===== v23: finpuss ===== */
+.t8-ai{appearance:none;border:0;background:none;padding:0;width:34px;height:34px;margin-left:-8px;border-radius:50%;display:grid;place-items:center;color:var(--acc);cursor:pointer;flex:none;transition:transform .15s,background .2s}
+.t8-ai:active{transform:scale(.9)}
+.t8-ai .ic{width:22px;height:22px}
+.sb-row .t8-ai{margin-left:0}
+.fair{margin:18px 0 6px;padding:14px;border-radius:18px;background:var(--fill)}
+.fair .v19-sub{margin:0 0 4px}
+.fair-v{margin:0 0 12px;font:500 14px/1.45 var(--f-ui);color:var(--ink-2)}
+.fair-ch{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;height:120px;align-items:end}
+.fair-w{display:grid;grid-template-rows:1fr auto;gap:6px;height:100%;text-align:center}
+.fair-w small{font:600 11.5px/1 var(--f-ui);color:var(--ink-3)}
+.fair-bars{display:flex;gap:4px;align-items:flex-end;justify-content:center;height:100%}
+.fair-bars i{display:block;width:min(22px,40%);border-radius:6px 6px 3px 3px;background:var(--c,var(--acc));transform-origin:bottom;animation:fairUp .7s cubic-bezier(.2,.8,.2,1) both}
+.fair-bars i:nth-child(2){animation-delay:.08s}
+@keyframes fairUp{from{transform:scaleY(0)}to{transform:none}}
+.fair-leg{display:grid;gap:4px;margin:12px 0 10px;font:500 13px/1.35 var(--f-ui);color:var(--ink-2)}
+.fair-leg span{display:flex;align-items:center;gap:8px}.fair-leg i{width:10px;height:10px;border-radius:3px;background:var(--c,var(--acc));flex:none}.fair-leg b{color:var(--ink)}
+.bgl{display:grid;gap:8px;margin:12px 0 4px;padding:16px;border-radius:20px;background:linear-gradient(135deg,color-mix(in srgb,var(--ok,#1f8a4c) 14%,var(--surface)),var(--surface));box-shadow:inset 0 0 0 1px var(--line)}
+.bgl.warn{background:linear-gradient(135deg,color-mix(in srgb,var(--gold,#d6a028) 18%,var(--surface)),var(--surface))}
+.bgl.neg{background:linear-gradient(135deg,color-mix(in srgb,var(--warn,#c0504d) 16%,var(--surface)),var(--surface))}
+.bgl.empty{background:var(--fill);box-shadow:none}
+.bgl-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.bgl-top>div{display:grid;gap:2px}.bgl-top .eyebrow{margin:0}
+.bgl-top b{font:800 clamp(30px,8vw,40px)/1 var(--f-display);letter-spacing:-.02em}
+.bgl b{font-weight:700}.bgl small{font:500 12.5px/1.4 var(--f-ui);color:var(--ink-2)}
+.bgl-bar{height:8px;border-radius:99px;background:color-mix(in srgb,var(--ink) 10%,transparent);overflow:hidden}
+.bgl-bar i{display:block;height:100%;width:var(--w);border-radius:99px;background:var(--ink);transition:width .6s}
+.bgl-form{display:grid;gap:4px;margin-top:6px}
+.bgl-form .fld{margin:0 0 6px}
+.nudge.hint{animation:hintIn .4s cubic-bezier(.2,.8,.2,1) both}
+@keyframes hintIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.s13-row{transition:background .15s,transform .12s}.s13-row:active{transform:scale(.99)}
+.cr-row{transition:box-shadow .2s,transform .15s}.cr-row:active{transform:scale(.995)}
+:root[data-mode="dark"] .tr-card{background:linear-gradient(135deg,color-mix(in srgb,#2f8fd8 22%,var(--surface)),var(--surface))}
+:root[data-mode="dark"] .ai-today,:root[data-mode="dark"] .ukm-story{background:linear-gradient(135deg,color-mix(in srgb,var(--acc) 20%,var(--surface)),var(--surface))}
+:root[data-mode="dark"] .ukm-box.love{background:color-mix(in srgb,#e0607e 18%,var(--surface))}
+
+.nudge b{color:var(--ink)}
+.nudge small{color:var(--ink-2)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 <style id="member-colors"></style>
@@ -9584,7 +9623,7 @@ document.addEventListener('pointerdown', e => {
 function qcCtaCards(){ return '<button class="qc-card hp" data-act="hp-open"><span class="qc-ic">'+ic('spark')+'</span><span><b>Lag husplan</b><small>Velg rom og dyr, få en ferdig plan</small></span>'+ic('chevR','xs')+'</button><button class="qc-card lb" data-act="lb-open"><span class="qc-ic">'+ic('grid')+'</span><span><b>Oppgavebanken</b><small>'+CHORE_LIB.length+' ferdige oppgaver med bilder</small></span>'+ic('chevR','xs')+'</button>'; }
 
 /* ================= v13: Enklere bruk og grunnmur ================= */
-const APP_VER = '22';
+const APP_VER = '23';
 
 /* ---- Én «Legg til» som forstår alt ---- */
 const BILL_RX = /(\d[\d\s ]*(?:[.,]\d+)?)\s*(?:kr\b|kroner|,-)/i;
@@ -9723,6 +9762,10 @@ document.addEventListener('touchend', async () => {
 
 /* ---- Nytt i appen ---- */
 const NEWS13 = [
+  ['spark','Én linje for alt','Linja på I dag tar både avtaler og spørsmål. «Kino fredag 20» legges rett inn, «hva kan jeg lage med kylling?» går til Spør Tospann.'],
+  ['chart','Hvem gjør hva','Hjemmets tilstand viser hvordan husarbeidet fordeler seg over fire uker, med jobb regnet med.'],
+  ['wallet','Igjen å bruke','Budsjettet viser hva dere har igjen og hvor mye dere kan bruke per dag til lønning.'],
+  ['bell','Nye varsler','Kvelden før, budsjett over 80 %, ting som er på tide hjemme og ukemøtet. Skru av og på under Mer, Innstillinger.'],
   ['camera','Egne bilder','Bakgrunner, rom og turer henter egne bilder fra GitHub så snart de er lastet opp. Bakgrunnen på I dag følger tiden på døgnet og årstiden.'],
   ['grid','Ryddigere','Mer er delt i fem grupper, og toppen har færre knapper. Hold inne +, stjerna, profilbildet eller et kort for en hurtigmeny.'],
   ['repeat','Angre på alt','Sletter du noe, kan du hente det tilbake med Angre i noen sekunder.'],
@@ -11071,7 +11114,7 @@ window.__tospannDev = () => ({S, put, render, LV, FX, liveStop});
 { const h0 = hubHTML; hubHTML = function(){ const h = h0(), ps = petList(); if (!ps.length) return h; return h.replace('<div class="tiles"', '<div class="hub-pets">'+ps.map(p => petRowHTML(p)).join('')+'</div><div class="tiles"'); }; }
 
 /* ================= v17: oppdatering i appen, ukeplan og smarte hint ================= */
-const WEB_VER = 22;
+const WEB_VER = 23;
 const UPD = {base:'https://raw.githubusercontent.com/ai2025no/tospann-releases/main/', st:'idle', info:null, err:'', pct:0};
 function updOn(){ return nat('updSave'); }
 function nativeVer(){ try { return NATIVE && NATIVE.appVersion ? String(NATIVE.appVersion()) : ''; } catch(e){ return ''; } }
@@ -12174,6 +12217,108 @@ const IMG_TRIP = {'✈️':'tur-fly.webp','🏖️':'tur-strand.webp','🏔️':
 { const uk0 = ukmHTML; ukmHTML = function(){ const h = uk0(), u = imgUrl('ukemote.webp'); return u && UKM.step===0 ? '<div class="v22-hero short" style="background-image:url(\''+u+'\')"></div>'+h : h; }; }
 { const lg0 = aiLogHTML; aiLogHTML = function(){ const h = lg0(), u = imgUrl('assistent.webp'); return u ? h.replace(/<span class="ai-big">[^]*?<\/svg><\/span>/, '<span class="ai-big img" style="background-image:url(\''+u+'\')"></span>') : h; }; }
 Object.assign(ACT, { 'img-refresh': () => { IMG.at = 0; imgProbe(true); toast('Ser etter nye bilder …'); } });
+
+/* ================= v23: én smart linje, rettferdighet, igjen å bruke, varsler og finpuss ================= */
+
+/* ---------- Én linje for alt: avtaler går rett inn, resten går til Spør Tospann ---------- */
+const AI_RX = /(\?\s*$|^\s*(hva|hvem|når|hvor|hvordan|hvilke|kan du|lag|planlegg|fordel|fyll|kjøp|handle|minn|husk å|flytt|slett|avlys|send|si til|søk|finn|oppskrift|gi meg|start|ferdig med|vi trenger|tom for)\b|\b(jeg|vi) har\b|vaskeplan|rengjøring|middagsplan|på lista|handlelista|kvelder sammen|til middag)/i;
+function sbIsAI(t){ if (AI_RX.test(t)) return true; const low = ' '+t.toLowerCase()+' '; return /\b(vask|støvsug|rydd|ta ut|skift|vann|tørk|tøm)\w*/.test(low) && aiWho(low).length > 0; }
+{ const sa0 = ACT['sb-add']; ACT['sb-add'] = async el => { const t = String(SB.text || '').trim(); if (t && sbIsAI(t)){ SB.text = ''; const i = $('#sb-in'); if (i) i.value = ''; const pv = $('#sb-prev'); if (pv) pv.innerHTML = ''; ACT['ai-open']({dataset:{v:t}}); return; } return sa0(el); }; }
+aiTodayHTML = function(){ return ''; };
+const SB_SPARK = '<svg class="ic sm" aria-hidden="true"><use href="#i-spark"/></svg>';
+function sbPolish(h){ return h.replace('<div class="t8-pr">'+SB_SPARK, '<div class="t8-pr"><button class="t8-ai" data-act="ai-open" aria-label="Spør Tospann">'+SB_SPARK+'</button>').replace('<div class="sb-row">'+SB_SPARK, '<div class="sb-row"><button class="t8-ai" data-act="ai-open" aria-label="Spør Tospann">'+SB_SPARK+'</button>').replace('placeholder="Skriv hva som skjer …"', 'placeholder="Skriv eller spør om hva som helst …"').replace('placeholder="Skriv hva som skjer, f.eks. «kino fredag 20 sammen»"', 'placeholder="Skriv eller spør, f.eks. «kino fredag 20 sammen»"'); }
+{ const tp0 = t8PromptHTML; t8PromptHTML = function(){ return sbPolish(tp0()); }; }
+{ const sb0 = smartBarHTML; smartBarHTML = function(){ return sbPolish(sb0()); }; }
+
+/* ---------- Hvem gjør hva over tid ---------- */
+function fairMin(c){ if (c.care && AI_MIN[c.care]) return AI_MIN[c.care]; const t = careTasks().find(x => careMatch(x, c.title || '')); if (t && AI_MIN[t.id]) return AI_MIN[t.id]; return Math.max(5, Math.min(60, (c.base || c.points || 5)*2)); }
+function fairWeeks(n){
+  const ms = members(), ws0 = weekStart(today()), rows = [];
+  for (let k=n-1; k>=0; k--){ const ws = addDays(ws0, -7*k), we = addDays(ws, 6), r = {ws, h:{}, w:{}}; ms.forEach(m => { r.h[m.id] = 0; r.w[m.id] = 0; });
+    for (const c of S.completions.values()) if (c.date >= ws && c.date <= we && r.h[c.by] != null) r.h[c.by] += fairMin(c);
+    for (let d = ws; d <= we && d <= today(); d = addDays(d, 1)) ms.forEach(m => { r.w[m.id] += aiWorkMin(m.id, d); });
+    rows.push(r); }
+  return rows;
+}
+const tHrs = m => fmtNum(Math.round(m/6)/10)+' t';
+function fairSummary(){
+  const ms = members(), rows = fairWeeks(4), H = {}, W = {}; ms.forEach(m => { H[m.id] = rows.reduce((a, r) => a + r.h[m.id], 0); W[m.id] = rows.reduce((a, r) => a + r.w[m.id], 0); });
+  const tot = ms.reduce((a, m) => a + H[m.id], 0); return {ms, rows, H, W, tot};
+}
+function fairHTML(){
+  const f = fairSummary(); if (f.ms.length < 2) return '';
+  if (!f.tot) return '<section class="fair"><h4 class="v19-sub">Hvem gjør hva</h4><p class="muted small">Når dere krysser av oppgaver, ser dere her hvordan husarbeidet fordeler seg over fire uker.</p></section>';
+  const mx = Math.max(1, ...f.rows.map(r => Math.max(...f.ms.map(m => r.h[m.id]))));
+  const [a, b] = f.ms, sa = Math.round(f.H[a.id]/f.tot*100), load = m => f.H[m.id] + f.W[m.id], la = load(a), lb = load(b);
+  const verdict = Math.abs(sa - 50) <= 8 ? 'Husarbeidet er jevnt fordelt.' : (sa > 50 ? a : b).name+' gjør mest hjemme ('+Math.max(sa, 100 - sa)+' %).';
+  const tot = la + lb ? (Math.abs(la - lb)/(la + lb) <= .08 ? ' Med jobb regnet med er det ganske likt totalt.' : ' Med jobb regnet med har '+(la > lb ? a : b).name+' mest å gjøre totalt.') : '';
+  return '<section class="fair"><h4 class="v19-sub">Hvem gjør hva, siste fire uker</h4><p class="fair-v">'+esc(verdict+tot)+'</p>'
+   + '<div class="fair-ch">'+f.rows.map(r => '<div class="fair-w"><div class="fair-bars">'+f.ms.map(m => '<i class="p-'+m.id+'" style="height:'+Math.max(3, Math.round(r.h[m.id]/mx*100))+'%" title="'+esc(m.name)+': '+tHrs(r.h[m.id])+'"></i>').join('')+'</div><small>Uke '+isoWeek(r.ws)+'</small></div>').join('')+'</div>'
+   + '<div class="fair-leg">'+f.ms.map(m => '<span class="p-'+m.id+'"><i></i>'+esc(m.name)+' <b>'+tHrs(f.H[m.id])+'</b> hjemme · '+tHrs(f.W[m.id])+' jobb</span>').join('')+'</div>'
+   + (Math.abs(sa - 50) > 8 ? '<button class="btn small" data-act="distribute">'+ic('users','xs')+'Fordel resten av uka rettferdig</button>' : '')+'</section>';
+}
+{ const cs0 = careSheetHTML; careSheetHTML = function(){ return cs0().replace('<label class="ukm-send"><input type="checkbox" data-ch="care-push"', fairHTML()+'<label class="ukm-send"><input type="checkbox" data-ch="care-push"'); }; }
+
+/* ---------- Igjen å bruke ---------- */
+function bgPeriod(){
+  const d = bgDoc(), pd = Math.max(1, Math.min(28, +d.payday || 0)), t = toDate(today()); if (!+d.payday) return null;
+  let s = new Date(t.getFullYear(), t.getMonth(), pd); if (s > t) s = new Date(t.getFullYear(), t.getMonth() - 1, pd);
+  const e = new Date(s.getFullYear(), s.getMonth() + 1, pd); return {from:ymd(s), next:ymd(e), days:Math.max(1, diffDays(today(), ymd(e)))};
+}
+function bgLeft(){
+  const d = bgDoc(), disp = +d.disp || 0; if (!disp) return null;
+  const p = bgPeriod() || (() => { const t = toDate(today()), e = new Date(t.getFullYear(), t.getMonth() + 1, 1); return {from:today().slice(0, 8)+'01', next:ymd(e), days:Math.max(1, diffDays(today(), ymd(e)))}; })();
+  let spent = 0; for (const e of S.expenses.values()) if (!e.settle && e.date >= p.from && e.date <= today()) spent += +e.amount || 0;
+  const left = Math.round(disp - spent); return {from:p.from, disp, spent:Math.round(spent), left, perDay:Math.floor(Math.max(0, left)/p.days), days:p.days, next:p.next, pct:Math.min(100, Math.round(spent/disp*100))};
+}
+const BGL = {open:false};
+function bgLeftHTML(){
+  const L = bgLeft(), d = bgDoc();
+  const form = '<div class="bgl-form"><label class="fld"><span>Hva har dere til felles forbruk i måneden?</span><input type="number" inputmode="numeric" placeholder="F.eks. 12000" value="'+(+d.disp || '')+'" data-ch="bg-disp"></label><label class="fld"><span>Lønningsdag</span><input type="number" inputmode="numeric" min="1" max="28" placeholder="F.eks. 20" value="'+(+d.payday || '')+'" data-ch="bg-pay"></label><small class="muted">Beløpet er det som er igjen etter faste regninger og sparing. Det deles med partneren din.</small></div>';
+  if (!L) return '<div class="bgl empty"><b>Hvor mye har dere igjen?</b><small>Skriv inn hva dere har til felles forbruk, så viser appen hva som er igjen og hvor mye dere kan bruke per dag til neste lønning.</small>'+form+'</div>';
+  return '<div class="bgl'+(L.left < 0 ? ' neg' : L.pct > 85 ? ' warn' : '')+'"><div class="bgl-top"><div><span class="eyebrow">Igjen å bruke</span><b>'+kr(L.left)+'</b><small>'+(L.left >= 0 ? kr(L.perDay)+' per dag i '+L.days+(L.days===1 ? ' dag' : ' dager')+' til '+(bgPeriod() ? 'lønning' : 'ny måned') : 'Over med '+kr(-L.left)+' denne perioden')+'</small></div><button class="linkbtn muted" data-act="bgl-set">Endre</button></div><div class="bgl-bar"><i style="--w:'+L.pct+'%"></i></div><small class="muted">Brukt '+kr(L.spent)+' av '+kr(L.disp)+' siden '+esc(fmtShort(L.from))+'</small>'+(BGL.open ? form : '')+'</div>';
+}
+{ const bs0 = bgSheetHTML; bgSheetHTML = function(){ return bs0().replace('<div class="bg-top">', bgLeftHTML()+'<div class="bg-top">'); }; }
+{ const bm0 = bgMiniHTML; bgMiniHTML = function(){ const L = bgLeft(), h = bm0(); if (!L) return h; return h.replace(/<small>[^<]*<\/small><\/span>/, '<small>Igjen: '+kr(L.left)+' · '+kr(L.perDay)+' per dag</small></span>'); }; }
+Object.assign(ACT, { 'bgl-set': () => { BGL.open = !BGL.open; setSheet(bgSheetHTML()); } });
+Object.assign(CH, {
+  'bg-disp': async el => { await put('budgets', Object.assign({}, bgDoc(), {id:'b_main', disp:Math.max(0, Math.round(+el.value || 0)), at:new Date().toISOString()})); BGL.open = !+bgDoc().payday; setSheet(bgSheetHTML()); },
+  'bg-pay': async el => { await put('budgets', Object.assign({}, bgDoc(), {id:'b_main', payday:Math.max(0, Math.min(28, Math.round(+el.value || 0))), at:new Date().toISOString()})); if (+bgDoc().disp) BGL.open = false; setSheet(bgSheetHTML()); },
+});
+
+/* ---------- Varsler: kveld, budsjett, husarbeid og ukemøtet ---------- */
+{ const rp0 = remPrefs; remPrefs = function(){ return Object.assign({evening:true, budget:true, care:true, ukm:true}, rp0()); }; }
+{ const rt0 = ACT['rem-tg']; ACT['rem-tg'] = el => { rt0(el); if (el.dataset.v==='care') lsSet('tospann.care.push', remPrefs().care ? 'on' : 'off'); }; }
+{ const r2 = reminders; reminders = function(){
+  let out = r2(); const P = remPrefs();
+  try {
+    if (!P.ukm) out = out.filter(x => !/^ukm-/.test(x.id)); if (!P.care) out = out.filter(x => !/^care-/.test(x.id));
+    const t = today(), me = S.me; if (!me) return out;
+    if (P.evening) for (const d of [t, addDays(t, 1)]){ const tm = addDays(d, 1), parts = dayItems(tm).filter(x => x.t >= 0).sort((a, b) => a.t - b.t).slice(0, 3).map(x => fmtT(x.t)+' '+x.title), ml = mealOn(tm), due = choreList().filter(x => x.due===tm && (!choreWho(x.c) || choreWho(x.c)===me)).length;
+      if (ml) parts.push('middag: '+ml.title.toLowerCase()); if (due) parts.push(due+(due===1 ? ' oppgave' : ' oppgaver'));
+      out.push({id:'eve-'+d, at:remAt(d, 21*60), title:'I morgen, '+DAYS[wdIdx(tm)], body:parts.length ? parts.join(' · ') : 'Ingenting i kalenderen. Nyt det!', route:'#/i-dag'}); }
+    if (P.budget){ const ym = t.slice(0, 7), by = bgMonth(ym), lim = bgDoc().cats || {}, h = new Date().getHours();
+      for (const c of BCATS){ const L = +lim[c[0]]; if (!L) continue; const pct = by[c[0]].sum/L, k = 'tospann.bgw.'+ym+c[0]+(pct >= 1 ? 'x' : ''), seen = lsGet(k);
+        if (pct >= .8 && (seen===t || (!seen && h < 21))){ if (!seen) lsSet(k, t); out.push({id:'bgw-'+ym+'-'+c[0]+(pct >= 1 ? 'x' : ''), at:Math.max(remAt(t, 1080), Date.now() + 5*60000), title:pct >= 1 ? c[1]+' er over budsjettet' : c[1]+': '+Math.round(pct*100)+' % brukt', body:kr(by[c[0]].sum)+' av '+kr(L)+' denne måneden.', route:'#/hjemme'}); } } }
+  } catch(e){}
+  return out; }; }
+{ const vm4 = vMore; vMore = function(){ const P = remPrefs(), tg = (k, l) => '<button class="chip '+(P[k] ? 'on' : '')+'" data-act="rem-tg" data-v="'+k+'">'+l+'</button>'; return vm4().replace(/(data-act="rem-tg" data-v="work">[^<]*<\/button>)/, '$1'+tg('evening', 'Kvelden før')+tg('budget', 'Budsjett')+tg('care', 'Ting som er på tide hjemme')+tg('ukm', 'Ukemøtet')); }; }
+
+/* ---------- Kveld for dere to ---------- */
+function togNext14(){ for (let i=0; i<14; i++) for (const o of eventsNP(addDays(today(), i))) if (!o.cont && !o.ev.pseudo && o.ev.kind!=='jobb' && o.ev.kind!=='bursdag' && (o.ev.who||[]).length >= 2) return true; return false; }
+{ const sh2 = smartHintsHTML; smartHintsHTML = function(){
+  let h = sh2(); const wk = 'w'+isoWeek(today());
+  if (members().length > 1 && !togNext14() && lsGet('tospann.tog.x')!==wk) h += '<section class="nudge hint"><span class="nudge-ic">'+ic('heart')+'</span><div><b>Ingen kveld for dere to på to uker</b><small>Begge har ledige kvelder. Skal jeg finne en og foreslå noe å gjøre?</small><div class="row-btns"><button class="btn small primary" data-act="ai-open" data-v="Planlegg 2 kvelder sammen">'+ic('spark','xs')+'Finn kvelder</button></div></div><button class="icon-btn sm" data-act="hint-x" data-k="tospann.tog.x" data-v="'+wk+'" aria-label="Skjul">'+ic('x','xs')+'</button></section>';
+  return h; }; }
+
+/* ---------- Spør Tospann: enda litt mer ---------- */
+{ const al2 = aiLocal; aiLocal = async function(text){
+  const low = ' '+text.toLowerCase()+' ';
+  if (/(hvem gjør mest|er det rettferdig|hvordan fordeler vi|fordeling av husarbeid)/.test(low)){ const f = fairSummary(); if (!f.tot) return {text:'Det er ikke registrert nok husarbeid de siste fire ukene til å si noe ennå.'}; return {text:'Siste fire uker: '+f.ms.map(m => m.name+' '+tHrs(f.H[m.id])+' hjemme og '+tHrs(f.W[m.id])+' jobb').join(', ')+'. Si «fordel husarbeidet» hvis jeg skal jevne det ut.'}; }
+  if (/(hvor mye har vi igjen|hva har vi igjen|igjen å bruke|kan vi bruke)/.test(low)){ const L = bgLeft(); return {text:L ? 'Dere har '+kr(L.left)+' igjen, '+kr(L.perDay)+' per dag i '+L.days+' dager.' : 'Sett opp hva dere har til felles forbruk under Budsjett, så kan jeg svare på det.'}; }
+  return al2(text); }; }
+{ const ai0 = aiItemHTML; aiItemHTML = function(p, it, i){ return ai0(p, it, i).replace('<img src=', '<img onerror="this.remove()" src='); }; }
+AI_SUGG.splice(4, 0, 'Hvem gjør mest hjemme?', 'Hvor mye har vi igjen?');
 
 document.addEventListener('click', e => {
   const el = e.target.closest('[data-act]'); if (!el) return;
