@@ -1,8 +1,8 @@
 {
-  "version": 19,
+  "version": 20,
   "url": "https://raw.githubusercontent.com/ai2025no/tospann-releases/main/index.html",
-  "sha256": "53de92e189d795e9e042c6dd33526e92811dcde5b7948a32db12dc5b8cfcbf3a",
-  "notes": "Hjemmets tilstand: appen husker når badet ble vasket, når det ble støvsugd og mer, og sier fra når det er på tide. Ferie og turer med nedtelling, pakkeliste og budsjett. Budsjett per kategori og kobling til Hvelv. Ukemøtet viser hvor partneren er, og minner dere på søndag kveld.",
+  "sha256": "dff7111bfb21765c9d90bd511a374ad25b2c0981db8f3ae118881659c6a74b77",
+  "notes": "Spør Tospann: snakk eller skriv, så legger appen inn oppgaver og tagger den som skal gjøre dem, lager vaskeplan, planlegger tid sammen og foreslår middag ut fra det dere har. Nye versjoner tas nå i bruk av seg selv.",
   "minNative": "2.0.0",
   "apk": "https://github.com/ai2025no/tospann-releases/raw/main/Tospann.apk"
 }
