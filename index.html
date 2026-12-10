@@ -3142,6 +3142,19 @@ img.kav{width:1.2em;height:1.2em;border-radius:50%;object-fit:cover;object-posit
 @keyframes aiIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .btn:active,.chip:active,.tb-btn:active{transform:scale(.96)}
 .nav-add{transition:transform .2s cubic-bezier(.3,1.6,.5,1)}
+/* ===== v22: egne bilder ===== */
+:root.has-photo[data-tab="today"] body::after{content:"";position:fixed;left:0;right:0;top:0;height:min(72vh,640px);z-index:-1;pointer-events:none;background:var(--sky-photo) center top/cover no-repeat;-webkit-mask-image:linear-gradient(#000 38%,transparent);mask-image:linear-gradient(#000 38%,transparent);animation:skyIn 1.4s ease both}
+:root.has-photo[data-mode="dark"][data-tab="today"] body::after{opacity:.72}
+@keyframes skyIn{from{opacity:0;transform:scale(1.03)}to{opacity:1;transform:none}}
+:root.has-photo[data-mode="dark"][data-tab="today"] body::after{animation-name:skyInD}
+@keyframes skyInD{from{opacity:0}to{opacity:.72}}
+.cr-ri[style]{background-size:cover;background-position:center;width:40px;height:40px;border-radius:12px}
+.v22-hero{height:170px;margin:-6px -4px 14px;border-radius:20px;background-size:cover;background-position:center;animation:skyIn .8s ease both}
+.v22-hero.short{height:120px}
+.tr-card{position:relative;overflow:hidden}
+.tr-ph{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.22;pointer-events:none}
+.tr-card>*:not(.tr-ph){position:relative}
+.ai-big.img{background-size:cover;background-position:center;width:72px;height:72px}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 <style id="member-colors"></style>
@@ -9571,7 +9584,7 @@ document.addEventListener('pointerdown', e => {
 function qcCtaCards(){ return '<button class="qc-card hp" data-act="hp-open"><span class="qc-ic">'+ic('spark')+'</span><span><b>Lag husplan</b><small>Velg rom og dyr, få en ferdig plan</small></span>'+ic('chevR','xs')+'</button><button class="qc-card lb" data-act="lb-open"><span class="qc-ic">'+ic('grid')+'</span><span><b>Oppgavebanken</b><small>'+CHORE_LIB.length+' ferdige oppgaver med bilder</small></span>'+ic('chevR','xs')+'</button>'; }
 
 /* ================= v13: Enklere bruk og grunnmur ================= */
-const APP_VER = '21';
+const APP_VER = '22';
 
 /* ---- Én «Legg til» som forstår alt ---- */
 const BILL_RX = /(\d[\d\s ]*(?:[.,]\d+)?)\s*(?:kr\b|kroner|,-)/i;
@@ -9710,6 +9723,7 @@ document.addEventListener('touchend', async () => {
 
 /* ---- Nytt i appen ---- */
 const NEWS13 = [
+  ['camera','Egne bilder','Bakgrunner, rom og turer henter egne bilder fra GitHub så snart de er lastet opp. Bakgrunnen på I dag følger tiden på døgnet og årstiden.'],
   ['grid','Ryddigere','Mer er delt i fem grupper, og toppen har færre knapper. Hold inne +, stjerna, profilbildet eller et kort for en hurtigmeny.'],
   ['repeat','Angre på alt','Sletter du noe, kan du hente det tilbake med Angre i noen sekunder.'],
   ['spark','Spør Tospann forstår mer','«Jeg har vasket badet», «flytt tannlege til fredag», «minn meg på …», «fyll middagsplanen», «hvem leder?», «hvor mye har vi brukt på mat?».'],
@@ -11057,7 +11071,7 @@ window.__tospannDev = () => ({S, put, render, LV, FX, liveStop});
 { const h0 = hubHTML; hubHTML = function(){ const h = h0(), ps = petList(); if (!ps.length) return h; return h.replace('<div class="tiles"', '<div class="hub-pets">'+ps.map(p => petRowHTML(p)).join('')+'</div><div class="tiles"'); }; }
 
 /* ================= v17: oppdatering i appen, ukeplan og smarte hint ================= */
-const WEB_VER = 21;
+const WEB_VER = 22;
 const UPD = {base:'https://raw.githubusercontent.com/ai2025no/tospann-releases/main/', st:'idle', info:null, err:'', pct:0};
 function updOn(){ return nat('updSave'); }
 function nativeVer(){ try { return NATIVE && NATIVE.appVersion ? String(NATIVE.appVersion()) : ''; } catch(e){ return ''; } }
@@ -12120,6 +12134,46 @@ function aiPts(ws){ const out = {}; members().forEach(m => out[m.id] = 0); for (
 { const sd0 = aiSend; aiSend = async function(txt){ const n0 = AI.msgs.length; await sd0(txt); const last = AI.msgs[AI.msgs.length - 1]; if (last && last.role==='ai' && AI.msgs.length > n0 && AI._btns){ last.btns = AI._btns; AI._btns = null; aiSave(); aiRefresh(false); } }; }
 { const al1 = aiLocal; aiLocal = async function(text){ const r = await al1(text); if (r && r.btns){ AI._btns = r.btns; } return r; }; }
 AI_SUGG.splice(0, AI_SUGG.length, 'Lag vaskeplan for de neste 2 ukene', 'Planlegg 3 kvelder sammen neste uke', 'Jeg har kjøttdeig, pasta, tomat og ost. Hva kan jeg lage?', 'Fyll middagsplanen', 'Jeg har vasket badet', 'Hvem leder denne uka?', 'Hva skjer i morgen?', 'Hvor mye har vi brukt på mat?', 'Minn meg på å ringe mamma i morgen kl 18', 'Hva kan du?');
+
+/* ================= v22: egne bilder fra GitHub, hentes av seg selv ================= */
+const IMG_BASE = 'https://raw.githubusercontent.com/ai2025no/tospann-releases/main/img/';
+const IMG_LIST = ['bg-morgen','bg-dag','bg-kveld','bg-natt','bg-vinter','bg-sommer','bg-host','bg-var','bg-regn','bg-jul','rom-kjokken','rom-bad','rom-stue','rom-sove','rom-klesvask','rom-hele','rom-ute','tur-strand','tur-fjell','tur-by','tur-hytte','tur-ski','tur-fly','tur-bat','tur-camping','ukemote','sammen','assistent','middag','medalje-gull'].map(x => x+'.webp');
+const IMG = {have:new Set(), at:0, busy:false};
+try { const j = JSON.parse(lsGet('tospann.img') || 'null'); if (j){ IMG.have = new Set(j.have || []); IMG.at = +j.at || 0; } } catch(e){}
+function imgUrl(f){ return IMG.have.has(f) ? IMG_BASE+f+'?v='+(IMG.at || 1) : null; }
+function imgProbe(force){
+  if (IMG.busy || (!force && IMG.at && Date.now() - IMG.at < 6*3600e3)) return; IMG.busy = true;
+  const at = Date.now(), found = []; let left = IMG_LIST.length;
+  const done = () => { if (--left) return; IMG.busy = false; const ch = found.length !== IMG.have.size || found.some(f => !IMG.have.has(f)); IMG.have = new Set(found); IMG.at = at; try { lsSet('tospann.img', JSON.stringify({have:found, at})); } catch(e){} if (ch){ imgApply(); render(true); } };
+  IMG_LIST.forEach(f => { const im = new Image(); im.onload = () => { found.push(f); done(); }; im.onerror = done; im.src = IMG_BASE+f+'?t='+Math.floor(at/36e5); });
+}
+function imgSky(){
+  const ph = document.documentElement.dataset.phase || 'day', m = new Date().getMonth() + 1, eve = /dusk|late|night/.test(ph);
+  const pick = (...fs) => fs.map(imgUrl).find(Boolean) || null;
+  if (m===12 && eve) return pick('bg-jul.webp', 'bg-vinter.webp', 'bg-natt.webp');
+  if ((m <= 2 || m===12) && !eve) return pick('bg-vinter.webp', ph==='dawn' ? 'bg-morgen.webp' : 'bg-dag.webp');
+  if (m >= 6 && m <= 8 && eve && ph !== 'night') return pick('bg-sommer.webp', 'bg-kveld.webp');
+  if (ph==='dawn') return pick('bg-morgen.webp', 'bg-dag.webp');
+  if (ph==='night' || ph==='late') return pick('bg-natt.webp', 'bg-kveld.webp');
+  if (ph==='dusk' || ph==='after') return pick('bg-kveld.webp', 'bg-dag.webp');
+  if (m >= 9 && m <= 11) return pick('bg-host.webp', 'bg-dag.webp');
+  if (m >= 3 && m <= 5) return pick('bg-var.webp', 'bg-dag.webp');
+  return pick('bg-dag.webp');
+}
+function imgApply(){ const u = imgSky(), r = document.documentElement; if (u){ r.style.setProperty('--sky-photo', 'url("'+u+'")'); r.classList.add('has-photo'); } else { r.classList.remove('has-photo'); } }
+imgApply(); setTimeout(() => imgProbe(false), 4000); setInterval(imgApply, 10*60000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden){ imgApply(); imgProbe(false); } });
+/* Rom */
+const IMG_ROOM = {kjokken:'rom-kjokken.webp', bad:'rom-bad.webp', stue:'rom-stue.webp', sove:'rom-sove.webp', klaer:'rom-klesvask.webp', hele:'rom-hele.webp'};
+{ const cr0 = careRoomsHTML; careRoomsHTML = function(all){ return cr0(all).replace(/(data-v="(\w+)"><span class="cr-ri")>/g, (m, a, k) => { const u = imgUrl(IMG_ROOM[k] || ''); return u ? a+' style="background-image:url(\''+u+'\')"><i hidden>' : m; }).replace(/<i hidden>(<svg[^]*?<\/svg>)/g, '<i hidden>$1</i>'); }; }
+/* Turer */
+const IMG_TRIP = {'✈️':'tur-fly.webp','🏖️':'tur-strand.webp','🏔️':'tur-fjell.webp','⛺':'tur-camping.webp','🚗':'tur-hytte.webp','🏙️':'tur-by.webp','⛷️':'tur-ski.webp','🚢':'tur-bat.webp'};
+{ const ts0 = tripSheetHTML; tripSheetHTML = function(){ const h = ts0(), tr = S.trips.get(TR.id); if (!tr || TR.edit) return h; const u = imgUrl(IMG_TRIP[tr.e] || '') || imgUrl('tur-fly.webp'); return u ? '<div class="v22-hero" style="background-image:url(\''+u+'\')"></div>'+h : h; }; }
+{ const tc0 = tripCardHTML; tripCardHTML = function(tr, big){ const h = tc0(tr, big), u = imgUrl(IMG_TRIP[tr.e] || ''); return u ? h.replace('<span class="tr-e', '<span class="tr-ph" style="background-image:url(\''+u+'\')"></span><span class="tr-e') : h; }; }
+/* Ukemøtet og assistenten */
+{ const uk0 = ukmHTML; ukmHTML = function(){ const h = uk0(), u = imgUrl('ukemote.webp'); return u && UKM.step===0 ? '<div class="v22-hero short" style="background-image:url(\''+u+'\')"></div>'+h : h; }; }
+{ const lg0 = aiLogHTML; aiLogHTML = function(){ const h = lg0(), u = imgUrl('assistent.webp'); return u ? h.replace(/<span class="ai-big">[^]*?<\/svg><\/span>/, '<span class="ai-big img" style="background-image:url(\''+u+'\')"></span>') : h; }; }
+Object.assign(ACT, { 'img-refresh': () => { IMG.at = 0; imgProbe(true); toast('Ser etter nye bilder …'); } });
 
 document.addEventListener('click', e => {
   const el = e.target.closest('[data-act]'); if (!el) return;

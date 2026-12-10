@@ -1,8 +1,8 @@
 {
-  "version": 21,
+  "version": 22,
   "url": "https://raw.githubusercontent.com/ai2025no/tospann-releases/main/index.html",
-  "sha256": "d7642a664372060e53df3cc4651e1793700c47c002a43179f709d908f27c80ef",
-  "notes": "Ryddigere: Mer i fem grupper, færre knapper i toppen og hurtigmenyer når du holder inne. Angre på alt som slettes. Spør Tospann forstår mye mer, som «jeg har vasket badet», «flytt tannlege til fredag» og «minn meg på …».",
+  "sha256": "d172c749b8730c0bd3a63e952d71e1e5a452b0cf92b9b5e0c92bfd4b8da26f61",
+  "notes": "Egne bilder: bakgrunnen på I dag, rommene og turene henter egne bilder fra GitHub så snart de er lastet opp.",
   "minNative": "2.0.0",
   "apk": "https://github.com/ai2025no/tospann-releases/raw/main/Tospann.apk"
 }
