@@ -3124,6 +3124,24 @@ img.kav{width:1.2em;height:1.2em;border-radius:50%;object-fit:cover;object-posit
 .ai-in input{flex:1;min-width:0;font:500 16px/1.3 var(--f-ui);padding:13px 16px;border-radius:99px;border:0;background:var(--input);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
 .ai-mic.rec{background:var(--warn,#c0504d);color:#fff;animation:twp 1s infinite}
 .ai-go{background:var(--acc);color:#fff}
+/* ===== v21 ===== */
+.mg-bar{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 0 14px;padding:2px}
+.mg-b{appearance:none;border:0;display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border-radius:99px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--line);color:var(--ink-2);font:600 13.5px/1 var(--f-ui);white-space:nowrap;cursor:pointer;transition:background .2s,color .2s,transform .15s}
+.mg-b:active{transform:scale(.96)}
+.mg-b.on{background:var(--ink);color:var(--bg,#fff);box-shadow:none}
+.more-grid[data-f="planlegg"]>section:not([data-g="planlegg"]),.more-grid[data-f="hjemme"]>section:not([data-g="hjemme"]),.more-grid[data-f="penger"]>section:not([data-g="penger"]),.more-grid[data-f="familie"]>section:not([data-g="familie"]),.more-grid[data-f="innst"]>section:not([data-g="innst"]){display:none}
+.more-grid>section{animation:mgIn .32s cubic-bezier(.2,.8,.2,1) both}
+@keyframes mgIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.ctx-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.ctx-grid .ctx-i{flex-direction:column;gap:8px;padding:14px 4px;text-align:center;font-size:13px;background:var(--fill);border-radius:16px;justify-content:center}
+.ctx-grid .ctx-i .ic{width:24px;height:24px}
+.ctx .ctx-i{animation:ctxIn .26s cubic-bezier(.2,.8,.2,1) both}
+.ctx .ctx-i:nth-child(2){animation-delay:.02s}.ctx .ctx-i:nth-child(3){animation-delay:.04s}.ctx .ctx-i:nth-child(4){animation-delay:.06s}.ctx .ctx-i:nth-child(5){animation-delay:.08s}.ctx .ctx-i:nth-child(6){animation-delay:.1s}.ctx .ctx-i:nth-child(7){animation-delay:.12s}.ctx .ctx-i:nth-child(8){animation-delay:.14s}
+@keyframes ctxIn{from{opacity:0;transform:translateY(6px) scale(.98)}to{opacity:1;transform:none}}
+.ai-m{animation:aiIn .28s cubic-bezier(.2,.8,.2,1) both}
+@keyframes aiIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.btn:active,.chip:active,.tb-btn:active{transform:scale(.96)}
+.nav-add{transition:transform .2s cubic-bezier(.3,1.6,.5,1)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 <style id="member-colors"></style>
@@ -9553,7 +9571,7 @@ document.addEventListener('pointerdown', e => {
 function qcCtaCards(){ return '<button class="qc-card hp" data-act="hp-open"><span class="qc-ic">'+ic('spark')+'</span><span><b>Lag husplan</b><small>Velg rom og dyr, få en ferdig plan</small></span>'+ic('chevR','xs')+'</button><button class="qc-card lb" data-act="lb-open"><span class="qc-ic">'+ic('grid')+'</span><span><b>Oppgavebanken</b><small>'+CHORE_LIB.length+' ferdige oppgaver med bilder</small></span>'+ic('chevR','xs')+'</button>'; }
 
 /* ================= v13: Enklere bruk og grunnmur ================= */
-const APP_VER = '20';
+const APP_VER = '21';
 
 /* ---- Én «Legg til» som forstår alt ---- */
 const BILL_RX = /(\d[\d\s ]*(?:[.,]\d+)?)\s*(?:kr\b|kroner|,-)/i;
@@ -9692,6 +9710,9 @@ document.addEventListener('touchend', async () => {
 
 /* ---- Nytt i appen ---- */
 const NEWS13 = [
+  ['grid','Ryddigere','Mer er delt i fem grupper, og toppen har færre knapper. Hold inne +, stjerna, profilbildet eller et kort for en hurtigmeny.'],
+  ['repeat','Angre på alt','Sletter du noe, kan du hente det tilbake med Angre i noen sekunder.'],
+  ['spark','Spør Tospann forstår mer','«Jeg har vasket badet», «flytt tannlege til fredag», «minn meg på …», «fyll middagsplanen», «hvem leder?», «hvor mye har vi brukt på mat?».'],
   ['spark','Spør Tospann','Snakk eller skriv: «Edel vasker badet mandag», «lag vaskeplan for 2 uker», «planlegg 3 kvelder sammen», «jeg har kylling og ris, hva kan jeg lage?». Knappen ligger øverst.'],
   ['download','Oppdaterer seg helt selv','Nye versjoner tas i bruk av seg selv når appen åpnes eller ligger i bakgrunnen.'],
   ['broom','Hjemmets tilstand','Appen husker når badet ble vasket, når det ble støvsugd og mye mer, og sier fra når det er på tide. Rom for rom, med poeng for alt dere gjør.'],
@@ -11036,7 +11057,7 @@ window.__tospannDev = () => ({S, put, render, LV, FX, liveStop});
 { const h0 = hubHTML; hubHTML = function(){ const h = h0(), ps = petList(); if (!ps.length) return h; return h.replace('<div class="tiles"', '<div class="hub-pets">'+ps.map(p => petRowHTML(p)).join('')+'</div><div class="tiles"'); }; }
 
 /* ================= v17: oppdatering i appen, ukeplan og smarte hint ================= */
-const WEB_VER = 20;
+const WEB_VER = 21;
 const UPD = {base:'https://raw.githubusercontent.com/ai2025no/tospann-releases/main/', st:'idle', info:null, err:'', pct:0};
 function updOn(){ return nat('updSave'); }
 function nativeVer(){ try { return NATIVE && NATIVE.appVersion ? String(NATIVE.appVersion()) : ''; } catch(e){ return ''; } }
@@ -11942,6 +11963,163 @@ function aiTodayHTML(){ return '<button class="ai-today" data-act="ai-open"><spa
 { const v1 = vToday8; vToday8 = function(){ const h = v1(), i = h.indexOf('<section class="nudge'); const a = aiTodayHTML(); return i < 0 ? h + a : h.slice(0, i) + a + h.slice(i); }; }
 { const vm2 = vMore; vMore = function(){ return vm2().replace('<h2>Planlegg sammen</h2><div class="s13-list">', '<h2>Planlegg sammen</h2><div class="s13-list">'+setRow('ai-open', 'spark', 'Spør Tospann', 'Snakk eller skriv, så ordner appen det')); }; }
 { const lr2 = refreshLiveSheet; refreshLiveSheet = function(){ lr2(); if (SHEET==='ai') aiRefresh(false); }; }
+
+/* ================= v21: ryddigere, hurtigmenyer, angre på alt, smartere Spør Tospann ================= */
+
+/* ---------- Oppdatering: sjekk oftere ---------- */
+function updMaybe(gap){ try { if (!updOn() || !updAuto() || UPD.st==='ready' || UPD.st==='checking') return; const last = +lsGet('tospann.upd.last') || 0; if (Date.now() - last > gap) updCheck(false); } catch(e){} }
+document.addEventListener('visibilitychange', () => { if (!document.hidden) setTimeout(() => updMaybe(30*60000), 1500); });
+setInterval(() => updMaybe(55*60000), 60*60000);
+
+/* ---------- Toppen: færre knapper ---------- */
+{ const s1 = shellHTML; shellHTML = function(){ return s1().replace(/<button class="tb-btn mobile-only" data-act="search-open"[^>]*>[^]*?<\/button>/, ''); }; }
+
+/* ---------- Angre på alt som slettes ---------- */
+let UNDO = null;
+function undoAct(docs){ return {label:'Angre', fn:async () => { for (const [c, d] of docs) await put(c, d); toast(docs.length===1 ? 'Hentet tilbake' : docs.length+' ting hentet tilbake'); render(true); }}; }
+{ const d0 = del; del = async function(col, id){ if (UNDO && UNDO.arm){ const doc = S[col] && S[col].get ? S[col].get(id) : null; if (doc) UNDO.docs.push([col, JSON.parse(JSON.stringify(doc))]); } return d0.apply(this, arguments); }; }
+{ const t0 = toast; toast = function(msg, action){ if (UNDO && UNDO.arm){ if (action) UNDO.toasted = true; else if (UNDO.docs.length){ UNDO.toasted = true; action = undoAct(UNDO.docs.slice()); } } return t0(msg, action); }; }
+for (const k of Object.keys(ACT)){
+  if (!/(^|-)(del|delete|slett|remove|rm)(-|$)/.test(k) || /^(tr-|ai-)|undo|purge|empty/.test(k)) continue;
+  const f = ACT[k];
+  ACT[k] = async function(el, e){ const prev = UNDO; UNDO = {arm:true, docs:[], toasted:false}; let r; try { r = await f(el, e); } finally { const u = UNDO; UNDO = prev; if (u && u.docs.length && !u.toasted) toast(u.docs.length===1 ? 'Slettet' : u.docs.length+' ting slettet', undoAct(u.docs)); } return r; };
+}
+
+/* ---------- Hurtigmenyer: hold inne ---------- */
+const LP_MORE = '.nav-add, .ai-tb, .av-tb, .ai-today, .tr-card, .cr-hub-h, .bg-mini, [data-act="go"][data-v="chat"].tb-btn';
+{ const lt0 = lpTarget; lpTarget = function(el){ const r = lt0(el); if (r) return r; if (!el || !el.closest || el.closest('.sheet')) return null; return el.closest(LP_MORE); }; }
+{ const lo0 = lpOpen; lpOpen = function(el){
+  if (!el.matches(LP_MORE)) return lo0(el);
+  const b = (act, icn, label, attrs, cls) => '<button class="ctx-i '+(cls||'')+'" data-act="'+act+'"'+(attrs||'')+'>'+ic(icn,'sm')+'<span>'+label+'</span></button>';
+  let title = '', html = '';
+  if (el.matches('.nav-add')){
+    title = 'Legg til';
+    html = '<div class="ctx-grid">'+b('qa-open', 'cal', 'Avtale', ' data-seg="event"')+b('qa-open', 'broom', 'Oppgave', ' data-seg="chore"')+b('ai-open', 'cart', 'Handlevare', ' data-pre="Kjøp "')+b('meal-open', 'pot', 'Middag', ' data-date="'+today()+'"')+b('qa-open', 'note', 'Lapp', ' data-seg="note"')+b('qa-open', 'trophy', 'Mål', ' data-seg="goal"')+b('trip-new', 'globe', 'Ny tur')+b('ai-open', 'mic', 'Si det', ' data-mic="1"')+'</div>';
+  } else if (el.matches('.ai-tb, .ai-today')){
+    title = 'Spør Tospann';
+    html = b('ai-open', 'mic', 'Snakk', ' data-mic="1"')+b('search-open', 'search', 'Søk i alt')+b('ukm-open', 'users', 'Ukemøtet')+b('care-open', 'broom', 'Hjemmets tilstand')+b('ai-open', 'spark', 'Lag vaskeplan for 2 uker', ' data-v="Lag vaskeplan for de neste 2 ukene"')+b('ai-open', 'heart', 'Planlegg tid sammen', ' data-v="Planlegg 2 kvelder sammen neste uke"');
+  } else if (el.matches('.av-tb')){
+    title = S.me ? nameOf(S.me) : 'Deg';
+    const dk = isDarkNow();
+    html = b('me-open', 'users', 'Profil og innstillinger')+b('theme-flip', dk ? 'sun' : 'moon', dk ? 'Lyst tema' : 'Mørkt tema')+b('think-of-you', 'heart', 'Send «tenker på deg»')+b('eta-open', 'route', 'Si når du er hjemme')+b('upd-open', 'download', 'Oppdateringer');
+  } else if (el.matches('[data-v="chat"]')){
+    title = 'Prat';
+    html = b('go', 'chat', 'Åpne chatten', ' data-v="chat"')+b('think-of-you', 'heart', 'Send «tenker på deg»')+b('eta-open', 'route', 'Si når du er hjemme');
+  } else if (el.matches('.tr-card')){
+    const tr = S.trips.get(el.dataset.id); if (!tr) return false; title = tr.name; const at = ' data-id="'+esc(tr.id)+'"';
+    html = b('trip-open', 'globe', 'Åpne turen', at)+(tr.pack ? b('pk-open', 'list', 'Pakkelista', ' data-id="'+esc(tr.pack)+'"') : '')+b('hint-x', 'x', 'Skjul fra I dag', ' data-k="tospann.trip.x" data-v="'+esc(tr.id+today())+'"');
+  } else if (el.matches('.cr-hub-h')){
+    title = 'Hjemmets tilstand'; const due = careDue().slice(0, 5);
+    html = due.map(x => b('care-done', 'check', esc(x.title)+' er gjort', ' data-v="'+esc(x.id)+'"')).join('')+b('care-open', 'broom', 'Se alt')+b('ai-open', 'spark', 'Lag vaskeplan for 2 uker', ' data-v="Lag vaskeplan for de neste 2 ukene"');
+  } else if (el.matches('.bg-mini')){
+    title = 'Penger'; html = b('bg-open', 'wallet', 'Budsjett')+b('hv-export', 'upload', 'Send til Hvelv')+b('trips-open', 'globe', 'Ferie og turer');
+  } else return lo0(el);
+  DG.until = Date.now() + 700; buzz(12);
+  openSheet('ctx', '<p class="ctx-t">'+esc(title)+'</p><div class="ctx">'+html+'</div>');
+  return true;
+}; }
+{ const ao0 = ACT['ai-open']; ACT['ai-open'] = el => { if (SHEET==='ctx') closeSheet(true); if (el && el.dataset.pre){ AI.draft = el.dataset.pre; } ao0(el && el.dataset.v ? el : {dataset:{}}); setTimeout(() => { const i = $('#ai-in'); if (i && el && el.dataset.pre){ i.value = el.dataset.pre; i.focus(); try { i.setSelectionRange(i.value.length, i.value.length); } catch(e){} } if (el && el.dataset.mic) voiceStart('ai'); }, 120); }; }
+
+/* ---------- Mer: fem tydelige grupper ---------- */
+const MG = [['planlegg','Planlegg','cal'], ['hjemme','Hjemme','home'], ['penger','Penger','wallet'], ['familie','Familie','users'], ['innst','Innstillinger','gear']];
+function mgOf(t){ t = normT(t);
+  if (/(planlegg|utforsk|pakkelist|mål|vaner|rutine|skoleferie|steder|hente|kommende|denne uka|dag$)/.test(t)) return 'planlegg';
+  if (/(vedlikehold|sesong|handleliste|oppskrift|middag|husarbeid|database)/.test(t)) return 'hjemme';
+  if (/(regning|utgift|sparemål|økonomi|penger|budsjett)/.test(t)) return 'penger';
+  if (/(bursdag|dere to|merkedag|barna|dyrene|kontakt|familieliga|booking|deling|forespørsel|premie)/.test(t)) return 'familie';
+  return 'innst'; }
+{ const vm3 = vMore; vMore = function(){
+  const f = lsGet('tospann.mg') || 'planlegg';
+  let h = vm3().replace(/<section class="([^"]*)"([^>]*)>(\s*)<h2>([^<]*)<\/h2>/g, (m, c, a, sp, t) => '<section data-g="'+mgOf(t)+'" class="'+c+'"'+a+'>'+sp+'<h2>'+t+'</h2>');
+  const bar = '<div class="mg-bar" role="tablist">'+MG.map(([k, l, i]) => '<button class="mg-b'+(f===k ? ' on' : '')+'" data-act="mg-f" data-v="'+k+'" role="tab" aria-selected="'+(f===k)+'">'+ic(i,'sm')+'<span>'+l+'</span></button>').join('')+'<button class="mg-b'+(f==='alt' ? ' on' : '')+'" data-act="mg-f" data-v="alt">'+ic('grid','sm')+'<span>Alt</span></button></div>';
+  const hj = '<section data-g="hjemme" class="card set-card"><h2>Hjemme</h2><div class="s13-list">'+setRow('care-open', 'broom', 'Hjemmets tilstand', (() => { const p = careScore(), n = careDue().length; return p == null ? 'Få beskjed når ting er på tide' : p+' av 100'+(n ? ' · '+n+' på tide' : ''); })())+setRow('home-go', 'cart', 'Mat og handleliste', 'Middager, oppskrifter og lista', 'food')+setRow('home-go', 'repeat', 'Rutiner', 'Faste ting hver dag og uke', 'routines')+setRow('ai-open', 'spark', 'Lag vaskeplan', 'For de neste to ukene')+'</div></section>';
+  const pg = '<section data-g="penger" class="card set-card"><h2>Penger</h2><div class="s13-list">'+setRow('bg-open', 'wallet', 'Budsjett og Hvelv', 'Hvor pengene går, grenser per kategori')+setRow('home-go', 'piggy', 'Regninger, sparing og utgifter', 'Alt dere deler', 'money')+setRow('trips-open', 'globe', 'Ferie og turer', (() => { const tr = tripNext(); return tr ? tr.name+' · '+tripLine(tr).toLowerCase() : 'Nedtelling, pakkeliste og budsjett'; })())+'</div></section>';
+  const fm = '<section data-g="familie" class="card set-card"><h2>Familie</h2><div class="s13-list">'+setRow('home-go', 'kid', 'Barn og dyr', 'Henting, aktiviteter og dyrene', 'family')+'</div></section>';
+  h = h.replace('<div class="more-grid">', bar+'<div class="more-grid" data-f="'+f+'">'+hj+pg+fm);
+  return h; }; }
+ACT['mg-f'] = el => { lsSet('tospann.mg', el.dataset.v); render(true); setTimeout(() => { const b = $('.mg-b.on'); if (b) b.scrollIntoView({inline:'center', block:'nearest', behavior:'smooth'}); }, 30); };
+
+/* ---------- Første gang: et lite tips ---------- */
+setTimeout(() => { try { if (!lsGet('tospann.tip.lp') && S.me){ lsSet('tospann.tip.lp', '1'); toast('Tips: hold inne +, stjerna eller et kort for flere valg'); } } catch(e){} }, 9000);
+
+/* ---------- Spør Tospann: forstår mer ---------- */
+function aiFindEvent(q){
+  const n = normT(q).replace(/\b(avtalen|avtale|timen|time|møtet|i kalenderen|fra kalenderen)\b/g, '').trim(); if (n.length < 3) return null;
+  for (let i=-1; i<60; i++){ const d = addDays(today(), i); for (const o of eventsNP(d)) if (!o.cont && !o.ev.pseudo && !o.ev.src && o.ev.kind!=='bursdag'){ const t = normT(o.ev.title); if (t===n || t.includes(n) || (n.length >= 4 && n.includes(t))) return {o, d}; } }
+  return null;
+}
+function aiPts(ws){ const out = {}; members().forEach(m => out[m.id] = 0); for (const c of S.completions.values()) if (c.date >= ws && out[c.by] != null) out[c.by] += c.points || 0; return out; }
+{ const al0 = aiLocal; aiLocal = async function(text){
+  const low = ' '+text.toLowerCase().replace(/\s+/g, ' ').trim()+' ', ms = members(), op = S.me ? other(S.me) : null; let m;
+  /* Hjelp og småprat */
+  if (/(hva kan du|hjelp meg|hvordan bruker jeg deg|hva forstår du)/.test(low)) return {text:'Jeg kan legge inn avtaler, oppgaver og handlevarer, tagge den som skal gjøre noe, lage vaskeplan, planlegge tid sammen, fylle middagsplanen, finne oppskrifter ut fra det dere har, flytte og slette avtaler, registrere det dere har gjort, svare på hva som skjer, hvem som leder og hva dere har brukt. Bare si det som du ville sagt det til en person.'};
+  if (/^ (takk|tusen takk|supert|flott|bra)[ !.]*$/.test(low)) return {text:'Bare hyggelig!'};
+  if (/^ (hei|hallo|heisann|god morgen|god kveld)[ !.]*$/.test(low)){ const t = today(), ev = eventsNP(t).filter(o => !o.cont && !o.ev.pseudo && o.e > nowMin()), due = careDue(); return {text:'Hei'+(S.me ? ' '+nameOf(S.me) : '')+'! '+(ev.length ? 'Neste i dag: '+ev[0].ev.title.toLowerCase()+' kl. '+fmtT(ev[0].s)+'. ' : 'Ingenting mer i kalenderen i dag. ')+(due.length ? cap(due[0].title.toLowerCase())+' er på tide.' : '')}; }
+  /* Søk */
+  if ((m = low.match(/^ (søk|finn|let) (etter |på |opp )?(.+?) ?$/)) && !/(tid|ledig|oppskrift)/.test(m[3])){ const q = m[3].replace(/[?.!]/g, '').trim(); setTimeout(() => { openSearch(); setTimeout(() => { const i = $('#sr-in'); if (i){ i.value = q; i.dispatchEvent(new Event('input', {bubbles:true})); } }, 80); }, 300); return {text:'Søker etter «'+q+'».'}; }
+  /* Registrer det som er gjort */
+  if (/\b(jeg|vi|vi har|jeg har|har) (nettopp |akkurat |nå )?(har )?(vasket|støvsugd|støvsuget|ryddet|tatt ut|tømt|skiftet|vannet|tørket|handlet|laget|gjort|brettet|klippet|måkt|fikset|ordnet|pusset|strøket|lagd|vasket opp)\b/.test(low) || /\b(er|ble) (vasket|gjort|ryddet|støvsugd|tatt ut|tømt|skiftet|vannet|fikset)\b/.test(low) || /^ ferdig med /.test(low)){
+    if (!S.me) return {text:'Velg hvem du er først, så registrerer jeg det på deg.'};
+    const care = aiCareFor(text.replace(/støvsuget|støvsugd/i, 'støvsuge').replace(/tatt ut/i, 'ta ut').replace(/skiftet/i, 'skifte').replace(/vannet/i, 'vanne').replace(/ryddet/i, 'rydde').replace(/vasket/i, 'vaske'));
+    const n = normT(text), ch = choreList().find(x => { const t = normT(x.c.title); return n.includes(t) || (care && careMatch(care, x.c.title)); });
+    if (ch){ await completeChore(ch.c.id); return {text:'Flott! «'+ch.c.title+'» er registrert som gjort, med poeng til '+nameOf(S.me)+'.'}; }
+    if (care){ const pts = Math.max(3, Math.min(15, Math.round(care.every/2) + 3)); await put('completions', {id:uid(), choreId:null, title:care.title, by:S.me, points:pts, base:pts, care:care.id, date:today(), at:new Date().toISOString()}); return {text:'Flott! «'+care.title+'» er registrert i dag. +'+pts+' poeng.'}; }
+  }
+  /* Flytt en avtale */
+  if ((m = text.match(/^\s*(flytt|utsett)\s+(.+?)\s+(til|på)\s+(.+?)[.!?]?\s*$/i))){
+    const hit = aiFindEvent(m[2]);
+    if (hit){ const ok = cxAllowed(hit.o.ev.id); if (!ok) return {text:'«'+hit.o.ev.title+'» kan ikke flyttes herfra.'};
+      const p = parseEvent(m[4], today(), ms), d1 = p.dates && p.dates.length ? p.dates[0] : /i morgen/i.test(m[4]) ? addDays(today(), 1) : null;
+      const s1 = p.startMin != null ? p.startMin : hit.o.ev.startMin, e1 = p.startMin != null ? p.startMin + ((hit.o.ev.endMin || 0) - (hit.o.ev.startMin || 0) || 60) : hit.o.ev.endMin;
+      if (!d1 && p.startMin == null) return {text:'Når skal «'+hit.o.ev.title+'» flyttes til?'};
+      await dgApply(ok, hit.d, d1 || hit.d, s1, e1); return {text:'Flyttet «'+hit.o.ev.title+'» til '+aiDayLbl(d1 || hit.d).toLowerCase()+(hit.o.ev.allDay ? '' : ' kl. '+fmtT(s1))+'.'}; }
+  }
+  /* Slett en avtale */
+  if ((m = text.match(/^\s*(slett|fjern|avlys)\s+(.+?)[.!?]?\s*$/i)) && !/lista|handle/i.test(m[2])){
+    const hit = aiFindEvent(m[2]);
+    if (hit) return {text:'Vil du slette «'+hit.o.ev.title+'» '+aiDayLbl(hit.d).toLowerCase()+'?', btns:[{act:'cx-del', label:'Slett', cls:'danger', data:{id:hit.o.ev.id, date:hit.d}}]};
+  }
+  /* Påminnelse */
+  if ((m = text.match(/^\s*(minn meg på|påminn meg om|påminnelse:?|husk å)\s+(.+)$/i))){
+    const p = parseEvent(m[2], today(), ms), d = p.dates && p.dates.length ? p.dates[0] : today(), rt = cap(String(p.title || m[2]).replace(/^(å|at)\s+/i, '')).slice(0, 60); let s = p.startMin != null ? p.startMin : (d===today() ? Math.min(1380, ceil15(nowMin() + 60)) : 540);
+    if (d===today() && s < nowMin()) s = Math.min(1425, ceil15(nowMin() + 30));
+    await put('events', {id:uid(), title:rt, date:d, startMin:s, endMin:Math.min(1440, s + 15), allDay:false, who:[S.me || ms[0].id], kind:'avtale', by:S.me, created:Date.now(), ai:true, rem:0});
+    return {text:'Jeg minner deg på «'+rt+'» '+relDay(d)+' kl. '+fmtT(s)+'.'};
+  }
+  /* Penger */
+  if (/(hvor mye|hva) har (vi|jeg) brukt/.test(low)){
+    const ym = today().slice(0, 7), by = bgMonth(ym), cat = BCATS.find(c => low.includes(' '+c[1].split(' ')[0].toLowerCase()) || c[3].some(k => k.length > 3 && low.includes(k)));
+    if (cat) return {text:'Denne måneden har dere brukt '+kr(by[cat[0]].sum)+' på '+cat[1].toLowerCase()+((bgDoc().cats || {})[cat[0]] ? ' av '+kr(bgDoc().cats[cat[0]]) : '')+'.'};
+    const tot = Object.values(by).reduce((a, x) => a + x.sum, 0), top = BCATS.map(c => [c[1], by[c[0]].sum]).sort((a, b) => b[1] - a[1]).filter(x => x[1]).slice(0, 3);
+    return {text:'Denne måneden har dere brukt '+kr(tot)+'.'+(top.length ? ' Mest på '+joinOg(top.map(x => x[0].toLowerCase()+' ('+kr(x[1])+')'))+'.' : '')};
+  }
+  /* Ferie og bursdager */
+  if (/(hvor lenge|hvor mange dager|når drar vi|nedtelling).*(ferie|tur|reise|drar)/.test(low) || /når drar vi/.test(low)){ const tr = tripNext(); return {text:tr ? cap(tripLine(tr).toLowerCase())+' til '+tr.name+' ('+fmtShort(tr.from)+').' : 'Ingen tur er lagt inn. Si «ny tur» eller åpne Ferie og turer.'}; }
+  if ((m = low.match(/når har (\S+) bursdag/))){ const b = birthdays().find(x => normT(bdName(x.r)).includes(normT(m[1]))); return {text:b ? bdName(b.r)+' har bursdag '+toDate(b.next).getDate()+'. '+MONTHS[toDate(b.next).getMonth()]+(b.age ? ' og fyller '+b.age : '')+'.' : 'Jeg finner ingen bursdag for '+m[1]+'.'}; }
+  /* Poeng */
+  if (/(hvem leder|hvem har flest poeng|poengstilling|hvor mange poeng)/.test(low)){ const p = aiPts(weekStart(today())), s = ms.slice().sort((a, b) => p[b.id] - p[a.id]); return {text:'Denne uka: '+s.map(x => x.name+' '+p[x.id]+' poeng').join(', ')+'.'+(p[s[0].id] > p[s[1] ? s[1].id : s[0].id] ? ' '+s[0].name+' leder.' : ' Helt likt!')}; }
+  /* Fordel husarbeidet */
+  if (/(fordel husarbeidet|fordel oppgavene|fordel uka)/.test(low)){ await distribute(); return {text:'Husarbeidet for resten av uka er fordelt rettferdig. Den som jobber mest, fikk minst.'}; }
+  /* Ukemøtet */
+  if (/(ukemøte|start ukemøtet|planlegg uka sammen)/.test(low)){ setTimeout(() => ACT['ukm-open'](), 300); return {text:'Starter ukemøtet.'}; }
+  /* Middager for uka */
+  if (/(fyll middagsplanen|planlegg middag(ene)?|middager for (uka|neste uke)|lag middagsplan|hva skal vi spise denne uka)/.test(low)){
+    const plan = planWeekMeals(today()); if (!plan.length){ const l = []; for (let i=0; i<7; i++){ const mm = mealOn(addDays(today(), i)); if (mm) l.push(aiDayLbl(addDays(today(), i))+' '+mm.title.toLowerCase()); } return {text:'Alle dagene har middag: '+l.join(', ')+'.'}; }
+    const pid = aiPlan('mixed', 'Middager', plan.map(([d, rc]) => ({type:'meal', date:d, title:rc.title, ingredients:(rc.ingredients||[]).slice(0, 30), label:rc.title, sub:aiDayLbl(d)})));
+    return {text:'Forslag til middag på '+plan.length+(plan.length===1 ? ' dag' : ' dager')+' uten plan. Fjern det du ikke vil ha.', plan:pid};
+  }
+  /* Melding til partneren */
+  if ((m = text.match(/^\s*(send melding til|si til|skriv til|send til)\s+(\S+?)[:,]?\s+(at\s+)?(.+)$/i)) && op){
+    const tgt = ms.find(x => normT(x.name)===normT(m[2]));
+    if (tgt && tgt.id===op){ const ok = await sendMessage(cap(m[4].trim())); return {text:ok ? 'Sendt til '+nameOf(op)+'.' : 'Fikk ikke sendt meldingen.'}; }
+  }
+  return al0(text);
+}; }
+/* Knapper i svar */
+{ const mh0 = aiMsgHTML; aiMsgHTML = function(mm, i){ let h = mh0(mm, i); if (mm.btns && mm.btns.length && i===AI.msgs.length - 1) h = h.replace(/<\/div><\/div>$/, '<div class="row-btns">'+mm.btns.map(b => '<button class="btn small '+(b.cls || '')+'" data-act="'+b.act+'"'+Object.entries(b.data || {}).map(([k, v]) => ' data-'+k+'="'+esc(v)+'"').join('')+'>'+esc(b.label)+'</button>').join('')+'</div></div></div>'); return h; }; }
+{ const sd0 = aiSend; aiSend = async function(txt){ const n0 = AI.msgs.length; await sd0(txt); const last = AI.msgs[AI.msgs.length - 1]; if (last && last.role==='ai' && AI.msgs.length > n0 && AI._btns){ last.btns = AI._btns; AI._btns = null; aiSave(); aiRefresh(false); } }; }
+{ const al1 = aiLocal; aiLocal = async function(text){ const r = await al1(text); if (r && r.btns){ AI._btns = r.btns; } return r; }; }
+AI_SUGG.splice(0, AI_SUGG.length, 'Lag vaskeplan for de neste 2 ukene', 'Planlegg 3 kvelder sammen neste uke', 'Jeg har kjøttdeig, pasta, tomat og ost. Hva kan jeg lage?', 'Fyll middagsplanen', 'Jeg har vasket badet', 'Hvem leder denne uka?', 'Hva skjer i morgen?', 'Hvor mye har vi brukt på mat?', 'Minn meg på å ringe mamma i morgen kl 18', 'Hva kan du?');
 
 document.addEventListener('click', e => {
   const el = e.target.closest('[data-act]'); if (!el) return;
