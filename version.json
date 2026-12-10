@@ -1,8 +1,8 @@
 {
-  "version": 24,
+  "version": 25,
   "url": "https://raw.githubusercontent.com/ai2025no/tospann-releases/main/index.html",
-  "sha256": "dec4a0c5c48ae063ac5b5f9cfd86e57005b710f63e2fc823a6214c23b3108d80",
-  "notes": "Hva har vi hjemme: varer fra handlelista følges til de er brukt, med varsel før noe går ut og middagsforslag. Rester med påminnelse. Barnas dag i barnemodus med stjernemål. Henteplan for uka. Mykere overganger og animasjoner.",
+  "sha256": "768ca8fa7156a30903b289581d081def3529086bfaf66a154bd9b89cb378bacb",
+  "notes": "Husplan for uka: appen fordeler husarbeidet på dag, person og klokkeslett ut fra vaktene, og legger det som små blokker i kalenderen.",
   "minNative": "2.0.0",
   "apk": "https://github.com/ai2025no/tospann-releases/raw/main/Tospann.apk"
 }

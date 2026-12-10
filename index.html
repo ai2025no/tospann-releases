@@ -3236,6 +3236,26 @@ img.kav{width:1.2em;height:1.2em;border-radius:50%;object-fit:cover;object-posit
 input[type=checkbox]{transition:transform .2s cubic-bezier(.3,1.6,.5,1)}input[type=checkbox]:active{transform:scale(.85)}
 .ai-it:has(input:checked) b{transition:color .2s}
 .tb-btn,.icon-btn{transition:transform .18s cubic-bezier(.3,1.5,.5,1),background .2s}
+/* ===== v25: husplan ===== */
+.hus-tot{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 14px}
+.hus-tot>div:not(.hus-split){display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:10px;align-items:center;padding:10px 12px;border-radius:16px;background:var(--cs,var(--fill))}
+.hus-tot .av{grid-row:span 2}.hus-tot b{font:750 19px/1.1 var(--f-display)}.hus-tot small{font:500 12px var(--f-ui);color:var(--ink-2)}
+.hus-split{grid-column:1/-1;display:flex;height:8px;border-radius:99px;overflow:hidden;gap:2px}
+.hus-split i{display:block;background:var(--c,var(--acc));transition:flex .5s cubic-bezier(.2,.8,.2,1)}
+.hus-days{display:grid;gap:8px}
+.hus-d{display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px;padding:10px;border-radius:18px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--line);animation:cardIn .4s cubic-bezier(.2,.8,.2,1) both}
+.hus-d:nth-child(2){animation-delay:.03s}.hus-d:nth-child(3){animation-delay:.06s}.hus-d:nth-child(4){animation-delay:.09s}.hus-d:nth-child(5){animation-delay:.12s}.hus-d:nth-child(6){animation-delay:.15s}.hus-d:nth-child(7){animation-delay:.18s}
+.hus-d.empty{background:none;box-shadow:inset 0 0 0 1px var(--line)}
+.hus-dl{display:grid;align-content:start;gap:1px;padding-top:4px}.hus-dl b{font:700 14px/1.1 var(--f-ui)}.hus-dl small{font:600 12px var(--f-ui);color:var(--ink-3)}
+.hus-its{display:grid;gap:4px;align-content:center}
+.hus-i{display:flex;align-items:center;gap:8px;padding:6px 4px 6px 8px;border-radius:12px;background:var(--fill)}
+.hus-i.done{opacity:.5}.hus-i.done b{text-decoration:line-through}
+.hus-t{font:700 12px/1 var(--f-ui);color:var(--ink-3);min-width:36px;font-variant-numeric:tabular-nums}
+.hus-n{flex:1;min-width:0;display:grid}.hus-n b{font:600 13.5px/1.25 var(--f-ui);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.hus-n small{font:500 11.5px var(--f-ui);color:var(--ink-3)}
+.hus-mv{appearance:none;border:0;width:26px;height:28px;border-radius:8px;display:grid;place-items:center;background:var(--surface);color:var(--ink-2);cursor:pointer;flex:none}
+.ai-whob[disabled]{cursor:default}
+.cr-plan{appearance:none;border:0;width:100%;margin-top:10px;display:flex;align-items:center;gap:8px;padding:11px 12px;border-radius:14px;background:var(--fill);color:var(--ink);font:600 13.5px/1.2 var(--f-ui);cursor:pointer;text-align:left}
+.cr-plan .ic:last-child{margin-left:auto;color:var(--ink-3)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 <style id="member-colors"></style>
@@ -9665,7 +9685,7 @@ document.addEventListener('pointerdown', e => {
 function qcCtaCards(){ return '<button class="qc-card hp" data-act="hp-open"><span class="qc-ic">'+ic('spark')+'</span><span><b>Lag husplan</b><small>Velg rom og dyr, få en ferdig plan</small></span>'+ic('chevR','xs')+'</button><button class="qc-card lb" data-act="lb-open"><span class="qc-ic">'+ic('grid')+'</span><span><b>Oppgavebanken</b><small>'+CHORE_LIB.length+' ferdige oppgaver med bilder</small></span>'+ic('chevR','xs')+'</button>'; }
 
 /* ================= v13: Enklere bruk og grunnmur ================= */
-const APP_VER = '24';
+const APP_VER = '25';
 
 /* ---- Én «Legg til» som forstår alt ---- */
 const BILL_RX = /(\d[\d\s ]*(?:[.,]\d+)?)\s*(?:kr\b|kroner|,-)/i;
@@ -9804,6 +9824,7 @@ document.addEventListener('touchend', async () => {
 
 /* ---- Nytt i appen ---- */
 const NEWS13 = [
+  ['cal','Husplan for uka','Appen fordeler alt husarbeid som blir på tide de neste sju dagene på dag, person og klokkeslett, ut fra vaktene og hvem som har gjort mest. Med små blokker i kalenderen.'],
   ['home','Hva har vi hjemme','Varer dere krysser av på handlelista, havner i «Hjemme nå». Appen sier fra før noe går ut, foreslår middag av det, og handlelista hopper over det dere har.'],
   ['pot','Rester','Etter middagen kan dere lagre restene med ett trykk, og få en påminnelse før de blir for gamle.'],
   ['kid','Barnas dag','Barnemodus viser dagen: hvem som leverer og henter, hva som skjer og hva det blir til middag, med stjernemål og premie.'],
@@ -11160,7 +11181,7 @@ window.__tospannDev = () => ({S, put, render, LV, FX, liveStop});
 { const h0 = hubHTML; hubHTML = function(){ const h = h0(), ps = petList(); if (!ps.length) return h; return h.replace('<div class="tiles"', '<div class="hub-pets">'+ps.map(p => petRowHTML(p)).join('')+'</div><div class="tiles"'); }; }
 
 /* ================= v17: oppdatering i appen, ukeplan og smarte hint ================= */
-const WEB_VER = 24;
+const WEB_VER = 25;
 const UPD = {base:'https://raw.githubusercontent.com/ai2025no/tospann-releases/main/', st:'idle', info:null, err:'', pct:0};
 function updOn(){ return nat('updSave'); }
 function nativeVer(){ try { return NATIVE && NATIVE.appVersion ? String(NATIVE.appVersion()) : ''; } catch(e){ return ''; } }
@@ -12487,6 +12508,104 @@ AI_SUGG.splice(3, 0, 'Hva har vi hjemme?');
 document.addEventListener('load', e => { const im = e.target; if (im && im.tagName==='IMG' && im.animate && !matchMedia('(prefers-reduced-motion:reduce)').matches){ try { im.animate([{opacity:0, transform:'scale(1.03)'}, {opacity:1, transform:'none'}], {duration:420, easing:'cubic-bezier(.2,.8,.2,1)'}); } catch(err){} } }, true);
 { let lastTab = null; const obs = new MutationObserver(() => { const t = document.documentElement.dataset.tab; if (t === lastTab) return; lastTab = t; const b = document.querySelector('.nav-b.on .ni'); if (b && b.animate && !matchMedia('(prefers-reduced-motion:reduce)').matches) b.animate([{transform:'scale(.82)'}, {transform:'scale(1.12)'}, {transform:'none'}], {duration:380, easing:'cubic-bezier(.3,1.5,.5,1)'}); }); obs.observe(document.documentElement, {attributes:true, attributeFilter:['data-tab']}); }
 { const al4 = aiLocal; aiLocal = async function(text){ const r = await al4(text); if (r && r.btns) AI._btns = r.btns; return r; }; }
+
+/* ================= v25: husarbeid som planlegger seg selv ================= */
+if (!S.hplan) S.hplan = new Map();
+try { if (!BK_COLS.includes('hplan')) BK_COLS.push('hplan'); } catch(e){}
+{ const sub2 = subscribe; subscribe = function(){ sub2(); try { DB.db.collection('hplan').onSnapshot(q => { S.hplan = new Map(q.docs.map(d => [d.id, Object.assign({}, d.data(), {id:d.id})])); dirty(); }, () => {}); } catch(e){} }; }
+const choreDue0 = choreDue, choreWho0 = choreWho;
+const HUS = {draft:null, cal:true, seed:0};
+function husDoc(){ const d = S.hplan.get('hp'); return d && d.to >= today() ? d : null; }
+function husFor(cid){ const d = husDoc(); if (!d) return null; const t = today(); return (d.items || []).filter(x => x.cid===cid && x.date >= t && !x.done).sort((a, b) => a.date.localeCompare(b.date))[0] || null; }
+choreWho = function(c){ const w = choreWho0(c); if (c.assignee && c.assignee!=='any') return w; const p = husFor(c.id); return p && p.who ? p.who : w; };
+choreDue = function(c){ const d = choreDue0(c), p = husFor(c.id); return p && p.date > d && diffDays(d, p.date) <= 3 ? p.date : d; };
+function husMin(title, careId, pts){ if (careId && AI_MIN[careId]) return AI_MIN[careId]; const t = careTasks().find(x => careMatch(x, title)); if (t && AI_MIN[t.id]) return AI_MIN[t.id]; return Math.max(5, Math.min(60, (pts || 5)*2)); }
+function husSlot(id, d, min, taken){
+  const we = wdIdx(d) >= 5, ranges = we ? [[600, 1080]] : [[1050, 1290], [420, 480]], busy = mergeI(busyFor(id, d).concat(taken));
+  const floor = d===today() ? ceil15(nowMin() + 15) : 0;
+  for (const [a0, b] of ranges){ const a = Math.max(a0, floor); if (b - a < min) continue; let cur = a; for (const [s, e] of busy){ if (e <= cur) continue; if (s >= b) break; if (s - cur >= min) return cur; cur = Math.max(cur, e); } if (b - cur >= min) return cur; }
+  return null;
+}
+function husBuild(seed){
+  const ms = members().filter(m => !resting(m.id)), t = today(), end = addDays(t, 6), raw = [];
+  if (!ms.length) return [];
+  for (const c of S.chores.values()){
+    if (c.kid || (c.every===0 && c.lastDone)) continue;
+    let d = choreDue0(c); if (d < t) d = t;
+    const min = husMin(c.title, null, c.points), fixed = c.assignee && c.assignee!=='any' ? c.assignee : null;
+    if (c.every > 0 && c.every < 2) continue;
+    while (d <= end){ raw.push({k:'c'+c.id+d, cid:c.id, title:c.title, date:d, min, fixed, flex:(c.every || 7) >= 7}); if (!c.every) break; d = addDays(d, c.every); }
+  }
+  for (const x of careAll()){
+    if (x.every < 3 || [...S.chores.values()].some(c => !c.kid && careMatch(x, c.title) && !(c.every===0 && c.lastDone))) continue;
+    let d = x.s.last ? addDays(x.s.last, x.every) : addDays(t, hash(x.id) % 7); if (d < t) d = t;
+    while (d <= end){ raw.push({k:'k'+x.id+d, care:x.id, title:x.title, date:d, min:AI_MIN[x.id] || 15, fixed:null, flex:x.every >= 7}); d = addDays(d, x.every); }
+  }
+  raw.sort((a, b) => b.min - a.min || a.date.localeCompare(b.date));
+  const load = {}, day = {}, taken = {}; ms.forEach(m => load[m.id] = 0);
+  const dl = (id, d) => (day[id+d] || 0), out = [];
+  let i = seed || 0;
+  for (const r of raw){
+    let best = null;
+    const days = [r.date]; if (r.flex) for (let k=1; k<=2; k++){ const a = addDays(r.date, k), b = addDays(r.date, -k); if (a <= end) days.push(a); if (b >= t) days.push(b); }
+    for (const d of days) for (const m of ms){
+      if (r.fixed && r.fixed !== m.id) continue;
+      const w = aiWorkMin(m.id, d), cost = load[m.id] + dl(m.id, d)*1.6 + (w > 420 ? 60 : w > 0 ? 18 : 0) + (r.min >= 25 && wdIdx(d) >= 5 ? -25 : 0) + diffDays(r.date, d)*6 + ((hash(r.k+m.id) + i) % 7);
+      if (!best || cost < best.cost) best = {d, id:m.id, cost};
+    }
+    if (!best) continue;
+    const s = husSlot(best.id, best.d, r.min, taken[best.id+best.d] || []);
+    load[best.id] += r.min; day[best.id+best.d] = dl(best.id, best.d) + r.min;
+    if (s != null){ taken[best.id+best.d] = (taken[best.id+best.d] || []).concat([[s, s + r.min]]); }
+    out.push({k:r.k, cid:r.cid || null, care:r.care || null, title:r.title, date:best.d, who:best.id, min:r.min, s, fixed:!!r.fixed});
+  }
+  return out.sort((a, b) => a.date.localeCompare(b.date) || (a.s == null ? 9999 : a.s) - (b.s == null ? 9999 : b.s));
+}
+function husTot(items){ const o = {}; members().forEach(m => o[m.id] = 0); for (const x of items) if (o[x.who] != null) o[x.who] += x.min; return o; }
+function husSheetHTML(){
+  const cur = husDoc(), items = HUS.draft || (cur && cur.items) || [], ms = members(), tot = husTot(items), all = Object.values(tot).reduce((a, b) => a + b, 0) || 1;
+  const days = []; for (let i=0; i<7; i++) days.push(addDays(today(), i));
+  return '<div class="hus-h">'+SECT('Husplan for uka', HUS.draft ? 'Et forslag ut fra vaktene, hvor ofte ting skal gjøres og hvem som har gjort mest. Bytt person eller dag, og legg den inn.' : cur ? 'Planen gjelder til '+esc(fmtShort(cur.to))+'. Oppgavene dukker opp på riktig dag hos riktig person.' : 'Appen fordeler husarbeidet på uka, ut fra vaktene og hvem som har gjort mest.')+'</div>'
+   + (items.length ? '<div class="hus-tot">'+ms.map(m => '<div class="p-'+m.id+'"><span class="av p-'+m.id+'">'+esc(initial(m.name))+'</span><b>'+(tot[m.id] >= 90 ? fmtNum(Math.round(tot[m.id]/6)/10)+' t' : tot[m.id]+' min')+'</b><small>'+items.filter(x => x.who===m.id).length+' oppgaver</small></div>').join('')+'<div class="hus-split">'+ms.map(m => '<i class="p-'+m.id+'" style="flex:'+Math.max(1, tot[m.id])+'"></i>').join('')+'</div></div>'
+     + '<div class="hus-days">'+days.map(d => { const l = items.map((x, i) => [x, i]).filter(([x]) => x.date===d); return '<div class="hus-d'+(l.length ? '' : ' empty')+'"><div class="hus-dl"><b>'+esc(cap(d===today() ? 'i dag' : DAYS_S[wdIdx(d)]))+'</b><small>'+toDate(d).getDate()+'.</small></div><div class="hus-its">'+(l.length ? l.map(([x, i]) => '<div class="hus-i'+(x.done ? ' done' : '')+'"><span class="hus-t">'+(x.s != null ? fmtT(x.s) : '')+'</span><span class="hus-n"><b>'+esc(x.title)+'</b><small>ca. '+x.min+' min'+(x.fixed ? ' · fast' : '')+'</small></span>'+(HUS.draft ? '<button class="hus-mv" data-act="hus-move" data-i="'+i+'" data-v="-1" aria-label="Dagen før">'+ic('chevL','xs')+'</button><button class="hus-mv" data-act="hus-move" data-i="'+i+'" data-v="1" aria-label="Dagen etter">'+ic('chevR','xs')+'</button>' : '')+'<button class="ai-whob p-'+x.who+'" '+(HUS.draft && !x.fixed ? 'data-act="hus-flip" data-i="'+i+'"' : 'disabled')+' aria-label="'+esc(nameOf(x.who))+'">'+esc(initial(nameOf(x.who)))+'</button></div>').join('') : '<small class="muted">Fri for husarbeid</small>')+'</div></div>'; }).join('')+'</div>'
+     : '<div class="ukm-box"><b>Ingenting å planlegge</b><small>Legg inn faste oppgaver, eller registrer når ting sist ble gjort i Hjemmets tilstand.</small></div>')
+   + (HUS.draft ? '<label class="ukm-send"><input type="checkbox" data-ch="hus-cal"'+(HUS.cal ? ' checked' : '')+'> Vis som små blokker i kalenderen</label><label class="ukm-send"><input type="checkbox" id="hus-send" checked> Send planen til '+esc(nameOf(other(S.me || 'a')))+'</label>'
+       + '<div class="sheet-acts"><button class="btn primary" data-act="hus-apply"'+(items.length ? '' : ' disabled')+'>'+ic('check','sm')+'Legg inn planen</button><button class="btn" data-act="hus-new">'+ic('repeat','sm')+'Nytt forslag</button></div>'
+     : '<div class="sheet-acts"><button class="btn primary" data-act="hus-new">'+ic('spark','sm')+(cur ? 'Lag ny plan' : 'Lag husplan')+'</button>'+(cur ? '<button class="btn ghost" data-act="hus-clear">Fjern planen</button>' : '')+'</div>');
+}
+function husRefresh(){ if (SHEET==='hplan'){ const sh = $('#sheet-root .sheet'), y = sh ? sh.scrollTop : 0; setSheet(husSheetHTML()); if (sh) sh.scrollTop = y; } }
+async function husClearEvents(){ for (const ev of [...S.events.values()]) if (ev.hp) await del('events', ev.id); }
+Object.assign(ACT, {
+  'hus-open': () => { HUS.draft = husDoc() ? null : husBuild(0); openSheet('hplan', husSheetHTML(), husSheetHTML); },
+  'hus-new': () => { HUS.seed++; HUS.draft = husBuild(HUS.seed); husRefresh(); },
+  'hus-flip': el => { const x = HUS.draft && HUS.draft[+el.dataset.i]; if (!x) return; const ms = members().map(m => m.id); x.who = ms[(ms.indexOf(x.who) + 1) % ms.length]; x.s = husSlot(x.who, x.date, x.min, []); husRefresh(); },
+  'hus-move': el => { const x = HUS.draft && HUS.draft[+el.dataset.i]; if (!x) return; const d = addDays(x.date, +el.dataset.v); if (d < today() || d > addDays(today(), 6)) return; x.date = d; x.s = husSlot(x.who, d, x.min, []); HUS.draft.sort((a, b) => a.date.localeCompare(b.date) || (a.s == null ? 9999 : a.s) - (b.s == null ? 9999 : b.s)); husRefresh(); },
+  'hus-apply': async el => {
+    if (!S.me){ openWho(); return; } const items = HUS.draft || []; if (!items.length) return;
+    await husClearEvents();
+    for (const x of items){
+      if (x.care && !x.cid){ const id = uid(); await put('chores', {id, title:x.title, points:Math.max(3, Math.round(x.min/3)), every:0, icon:'broom', assignee:x.who, start:x.date, by:S.me, created:Date.now(), hp:true}); x.cid = id; }
+      if (HUS.cal && x.s != null){ const id = uid(); await put('events', {id, title:'🧹 '+x.title, date:x.date, startMin:x.s, endMin:x.s + x.min, allDay:false, who:[x.who], kind:'avtale', by:S.me, created:Date.now(), hp:true, remind:0}); x.ev = id; }
+    }
+    await put('hplan', {id:'hp', from:today(), to:addDays(today(), 6), items:items.map(x => ({k:x.k, cid:x.cid, care:x.care, title:x.title, date:x.date, who:x.who, min:x.min, s:x.s, ev:x.ev || null})), by:S.me, made:new Date().toISOString()});
+    const send = $('#hus-send'); if (send && send.checked){ const op = other(S.me), mine = items.filter(x => x.who===op); if (mine.length) try { await sendMessage('Husplan for uka. Dine: '+mine.slice(0, 10).map(x => x.title.toLowerCase()+' '+DAYS_S[wdIdx(x.date)]).join(', ')+(mine.length > 10 ? ' og '+(mine.length - 10)+' til' : '')+'.'); } catch(e){} }
+    HUS.draft = null; try { burstAt(el); } catch(e){} toast('Husplanen er lagt inn for uka'); husRefresh(); render(true);
+  },
+  'hus-clear': async el => { if (!armed(el, 'Trykk igjen for å fjerne planen')) return; await husClearEvents(); await del('hplan', 'hp'); toast('Husplanen er fjernet'); husRefresh(); render(true); },
+});
+Object.assign(CH, { 'hus-cal': el => { HUS.cal = el.checked; } });
+/* Når en planlagt oppgave gjøres, fjern blokken i kalenderen hvis den ikke har vært ennå */
+{ const cc0 = completeChore; completeChore = async function(id){ const r = await cc0.apply(this, arguments); try { const d = husDoc(); if (d){ const it = (d.items || []).find(x => x.cid===id && !x.done && x.date >= today()); if (it){ it.done = true; await put('hplan', d); if (it.ev && S.events.get(it.ev) && (it.date > today() || (it.s || 0) > nowMin())) await del('events', it.ev); } } } catch(e){} return r; }; }
+/* Inngangene */
+{ const vm5 = vMore; vMore = function(){ return vm5().replace('<h2>Hjemme</h2><div class="s13-list">', '<h2>Hjemme</h2><div class="s13-list">'+setRow('hus-open', 'cal', 'Husplan for uka', husDoc() ? 'Lagt inn til '+fmtShort(husDoc().to) : 'La appen fordele husarbeidet på dagene')); }; }
+{ const sh4 = smartHintsHTML; smartHintsHTML = function(){
+  let h = sh4(); const wd = wdIdx(today()), key = 'w'+isoWeek(today());
+  if (!husDoc() && (wd===6 || wd===0) && lsGet('tospann.hus.x')!==key && choreList().length) h = '<section class="nudge hint"><span class="nudge-ic">'+ic('cal')+'</span><div><b>Skal appen planlegge husarbeidet?</b><small>Den fordeler alt som blir på tide de neste sju dagene, ut fra vaktene deres, og legger det i kalenderen.</small><div class="row-btns"><button class="btn small primary" data-act="hus-open">'+ic('spark','xs')+'Lag husplan</button></div></div><button class="icon-btn sm" data-act="hint-x" data-k="tospann.hus.x" data-v="'+key+'" aria-label="Skjul">'+ic('x','xs')+'</button></section>' + h;
+  return h; }; }
+{ const ch0 = careHubHTML; careHubHTML = function(){ return ch0().replace('</section>', '<button class="cr-plan" data-act="hus-open">'+ic('cal','xs')+(husDoc() ? 'Husplanen gjelder til '+fmtShort(husDoc().to) : 'Lag husplan for uka')+ic('chevR','xs')+'</button></section>'); }; }
+{ const uk1 = ukmHTML; ukmHTML = function(){ const h = uk1(); return UKM.step===3 ? h.replace('<div class="ukm-nav">', '<button class="btn" data-act="hus-open" style="justify-self:start">'+ic('cal','sm')+'Lag husplan med tider i kalenderen</button><div class="ukm-nav">') : h; }; }
+{ const al5 = aiLocal; aiLocal = async function(text){ const low = ' '+text.toLowerCase()+' '; if (/(husplan|planlegg husarbeidet|plan for husarbeid(et)?|fordel husarbeidet på dagene)/.test(low)){ setTimeout(() => ACT['hus-open'](), 250); return {text:'Her er et forslag til husplan for de neste sju dagene.'}; } return al5(text); }; }
+AI_SUGG.splice(1, 0, 'Lag husplan for uka');
 
 document.addEventListener('click', e => {
   const el = e.target.closest('[data-act]'); if (!el) return;
