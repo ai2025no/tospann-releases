@@ -1,8 +1,8 @@
 {
-  "version": 25,
+  "version": 26,
   "url": "https://raw.githubusercontent.com/ai2025no/tospann-releases/main/index.html",
-  "sha256": "768ca8fa7156a30903b289581d081def3529086bfaf66a154bd9b89cb378bacb",
-  "notes": "Husplan for uka: appen fordeler husarbeidet på dag, person og klokkeslett ut fra vaktene, og legger det som små blokker i kalenderen.",
+  "sha256": "a5729d19fda86dffe7d40643ee5e95b04764847c33c214e77a94de1abe12c803",
+  "notes": "Penger før de er brukt: abonnementsjakt med hva dere sparer i året, spareutfordringer dere tar sammen, og Året i penger med måneder, kategorier mot i fjor og de største kjøpene.",
   "minNative": "2.0.0",
   "apk": "https://github.com/ai2025no/tospann-releases/raw/main/Tospann.apk"
 }

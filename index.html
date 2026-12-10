@@ -3256,6 +3256,40 @@ input[type=checkbox]{transition:transform .2s cubic-bezier(.3,1.6,.5,1)}input[ty
 .ai-whob[disabled]{cursor:default}
 .cr-plan{appearance:none;border:0;width:100%;margin-top:10px;display:flex;align-items:center;gap:8px;padding:11px 12px;border-radius:14px;background:var(--fill);color:var(--ink);font:600 13.5px/1.2 var(--f-ui);cursor:pointer;text-align:left}
 .cr-plan .ic:last-child{margin-left:auto;color:var(--ink-3)}
+/* ===== v26: penger ===== */
+.mt-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 14px}
+.mt{appearance:none;border:0;text-align:left;display:grid;gap:3px;align-content:start;padding:12px;border-radius:18px;background:var(--surface);box-shadow:var(--e1),inset 0 0 0 1px var(--gl-brd,var(--line));color:var(--ink);cursor:pointer;min-width:0;transition:transform .18s cubic-bezier(.3,1.3,.5,1)}
+.mt:active{transform:scale(.96)}
+.mt-ic{width:32px;height:32px;border-radius:11px;display:grid;place-items:center;background:var(--fill);margin-bottom:4px}
+.mt b{font:700 13.5px/1.2 var(--f-ui)}.mt small{font:500 11.5px/1.3 var(--f-ui);color:var(--ink-3)}
+.sub-l{display:grid;gap:8px;margin-top:12px}
+.sub-i{display:grid;gap:8px;padding:12px 14px;border-radius:16px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--line);animation:cardIn .35s cubic-bezier(.2,.8,.2,1) both}
+.sub-i.ask{box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--gold,#d6a028) 60%,transparent)}
+.sub-i.cut{background:color-mix(in srgb,var(--ok,#1f8a4c) 8%,var(--surface))}
+.sub-m{display:grid;gap:1px}.sub-m b{font:650 15px/1.25 var(--f-ui)}.sub-m small{font:500 12.5px var(--f-ui);color:var(--ink-3)}
+.sub-q{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font:600 13px var(--f-ui);color:var(--ink-2)}
+.sub-q>span:first-child{margin-right:auto}
+.cut-t,.ok-t{display:inline-flex;align-items:center;gap:5px;color:var(--ok,#1f8a4c);font:650 13px var(--f-ui)}
+.chal{display:grid;gap:10px;margin:0 0 10px;padding:14px;border-radius:20px;background:linear-gradient(135deg,color-mix(in srgb,var(--ok,#1f8a4c) 12%,var(--surface)),var(--surface));box-shadow:inset 0 0 0 1px var(--line)}
+.chal.broken{background:linear-gradient(135deg,color-mix(in srgb,var(--gold,#d6a028) 14%,var(--surface)),var(--surface))}
+.chal-h{display:flex;gap:12px;align-items:center}.chal-e{font-size:30px;line-height:1}
+.chal-h>div{display:grid;gap:2px}.chal-h b{font:700 15px/1.25 var(--f-ui)}.chal-h small{font:500 12.5px/1.35 var(--f-ui);color:var(--ink-2)}
+.chal-bar{height:10px;border-radius:99px;background:color-mix(in srgb,var(--ink) 9%,transparent);overflow:hidden}
+.chal-bar i{display:block;height:100%;width:var(--w);border-radius:99px;background:var(--ok,#1f8a4c);transform-origin:left;animation:barGrow .9s cubic-bezier(.2,.8,.2,1) both}
+.chal-f{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font:500 14px var(--f-ui)}.chal-f>span:first-child{margin-right:auto}
+.chal-tpls{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:8px}
+.chal-t{appearance:none;border:0;text-align:left;display:grid;gap:4px;padding:14px;border-radius:18px;background:var(--fill);color:var(--ink);cursor:pointer;transition:transform .18s cubic-bezier(.3,1.3,.5,1)}
+.chal-t:active{transform:scale(.97)}.chal-t>span{font-size:26px}.chal-t b{font:700 14.5px/1.25 var(--f-ui)}.chal-t small{font:500 12.5px/1.4 var(--f-ui);color:var(--ink-2)}
+.chal-past{display:flex;align-items:center;gap:10px;padding:8px 2px;border-bottom:1px solid var(--line);font:500 14px var(--f-ui)}.chal-past b{flex:1;font-weight:600}.chal-past small{color:var(--ink-3)}
+.yr-ch{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;height:130px;align-items:end;margin:8px 0 4px}
+.yr-m{display:grid;grid-template-rows:1fr auto;height:100%;gap:4px;text-align:center}
+.yr-m i{align-self:end;display:block;height:var(--h);min-height:2px;border-radius:5px 5px 2px 2px;background:var(--acc);transform-origin:bottom;animation:fairUp .7s cubic-bezier(.2,.8,.2,1) both}
+.yr-m.fut i{background:var(--line)}
+.yr-m small{font:600 10.5px/1 var(--f-ui);color:var(--ink-3)}
+.yr-cats{display:grid;gap:6px}
+.yr-c{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:14px;background:var(--fill)}
+.yr-pct{font:700 13px var(--f-ui);color:var(--ink-2)}
+@media(max-width:420px){.mt-row{grid-template-columns:1fr 1fr}.mt-row .mt:last-child{grid-column:1/-1}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 <style id="member-colors"></style>
@@ -9685,7 +9719,7 @@ document.addEventListener('pointerdown', e => {
 function qcCtaCards(){ return '<button class="qc-card hp" data-act="hp-open"><span class="qc-ic">'+ic('spark')+'</span><span><b>Lag husplan</b><small>Velg rom og dyr, få en ferdig plan</small></span>'+ic('chevR','xs')+'</button><button class="qc-card lb" data-act="lb-open"><span class="qc-ic">'+ic('grid')+'</span><span><b>Oppgavebanken</b><small>'+CHORE_LIB.length+' ferdige oppgaver med bilder</small></span>'+ic('chevR','xs')+'</button>'; }
 
 /* ================= v13: Enklere bruk og grunnmur ================= */
-const APP_VER = '25';
+const APP_VER = '26';
 
 /* ---- Én «Legg til» som forstår alt ---- */
 const BILL_RX = /(\d[\d\s ]*(?:[.,]\d+)?)\s*(?:kr\b|kroner|,-)/i;
@@ -9824,6 +9858,9 @@ document.addEventListener('touchend', async () => {
 
 /* ---- Nytt i appen ---- */
 const NEWS13 = [
+  ['repeat','Abonnementer','Appen finner abonnementene blant de faste regningene og spør om dere bruker dem. Svarer dere nei, ser dere hva dere sparer i året, og «si opp» blir en oppgave.'],
+  ['piggy','Spareutfordringer','Ingen takeaway i 30 dager, spis fra kjøleskapet en uke, spar 50 kr om dagen. Appen følger med på kjøpene og regner ut hva dere sparer.'],
+  ['chart','Året i penger','Hva dere brukte måned for måned, per kategori mot i fjor, hvem som betalte og de største kjøpene.'],
   ['cal','Husplan for uka','Appen fordeler alt husarbeid som blir på tide de neste sju dagene på dag, person og klokkeslett, ut fra vaktene og hvem som har gjort mest. Med små blokker i kalenderen.'],
   ['home','Hva har vi hjemme','Varer dere krysser av på handlelista, havner i «Hjemme nå». Appen sier fra før noe går ut, foreslår middag av det, og handlelista hopper over det dere har.'],
   ['pot','Rester','Etter middagen kan dere lagre restene med ett trykk, og få en påminnelse før de blir for gamle.'],
@@ -11181,7 +11218,7 @@ window.__tospannDev = () => ({S, put, render, LV, FX, liveStop});
 { const h0 = hubHTML; hubHTML = function(){ const h = h0(), ps = petList(); if (!ps.length) return h; return h.replace('<div class="tiles"', '<div class="hub-pets">'+ps.map(p => petRowHTML(p)).join('')+'</div><div class="tiles"'); }; }
 
 /* ================= v17: oppdatering i appen, ukeplan og smarte hint ================= */
-const WEB_VER = 25;
+const WEB_VER = 26;
 const UPD = {base:'https://raw.githubusercontent.com/ai2025no/tospann-releases/main/', st:'idle', info:null, err:'', pct:0};
 function updOn(){ return nat('updSave'); }
 function nativeVer(){ try { return NATIVE && NATIVE.appVersion ? String(NATIVE.appVersion()) : ''; } catch(e){ return ''; } }
@@ -12606,6 +12643,126 @@ Object.assign(CH, { 'hus-cal': el => { HUS.cal = el.checked; } });
 { const uk1 = ukmHTML; ukmHTML = function(){ const h = uk1(); return UKM.step===3 ? h.replace('<div class="ukm-nav">', '<button class="btn" data-act="hus-open" style="justify-self:start">'+ic('cal','sm')+'Lag husplan med tider i kalenderen</button><div class="ukm-nav">') : h; }; }
 { const al5 = aiLocal; aiLocal = async function(text){ const low = ' '+text.toLowerCase()+' '; if (/(husplan|planlegg husarbeidet|plan for husarbeid(et)?|fordel husarbeidet på dagene)/.test(low)){ setTimeout(() => ACT['hus-open'](), 250); return {text:'Her er et forslag til husplan for de neste sju dagene.'}; } return al5(text); }; }
 AI_SUGG.splice(1, 0, 'Lag husplan for uka');
+
+/* ================= v26: penger før de er brukt – abonnementer, spareutfordringer og året ================= */
+if (!S.chal) S.chal = new Map();
+try { if (!BK_COLS.includes('chal')) BK_COLS.push('chal'); } catch(e){}
+{ const sub3 = subscribe; subscribe = function(){ sub3(); try { DB.db.collection('chal').onSnapshot(q => { S.chal = new Map(q.docs.map(d => [d.id, Object.assign({}, d.data(), {id:d.id})])); dirty(); }, () => {}); } catch(e){} }; }
+
+/* ======================= Abonnementsjakt ======================= */
+const SUBQ = {open:null};
+const SUB_NOT = /^(strøm|nettleie)\b|husleie|(?<![a-zæøå])lån|forsikring|kommunal|barnehage|(?<![a-zæøå])sfo|felleskost|kontingent/i;
+function subList(){ return [...S.bills.values()].filter(b => !b.ended && SUB_RX.test(b.name) && !SUB_NOT.test(b.name)).sort((a, b) => (+b.amount || 0) - (+a.amount || 0)); }
+function subDue(b){ return !b.subCancel && (!b.subChk || diffDays(b.subChk, today()) >= 90); }
+function subSheetHTML(){
+  const l = subList(), tot = l.reduce((a, b) => a + (+b.amount || 0), 0), cut = l.filter(b => b.subCancel), cutSum = cut.reduce((a, b) => a + (+b.amount || 0), 0), due = l.filter(subDue);
+  return SECT('Abonnementer', 'Faste trekk som ser ut som abonnementer. Svar på om dere bruker dem, så ser dere hva dere kan spare.')
+   + '<div class="bg-top"><div><span class="eyebrow">I måneden</span><b>'+kr(tot)+'</b><small>'+l.length+' abonnementer</small></div><div><span class="eyebrow">I året</span><b>'+kr(tot*12)+'</b><small>'+(cutSum ? 'Spar '+kr(cutSum*12)+' ved å si opp' : due.length ? due.length+' å sjekke' : 'Alt er sjekket')+'</small></div></div>'
+   + (l.length ? '<div class="sub-l">'+l.map(b => { const st = b.subCancel ? 'cut' : subDue(b) ? 'ask' : 'ok';
+       return '<div class="sub-i '+st+'"><div class="sub-m"><b>'+esc(b.name)+'</b><small>'+kr(b.amount)+' i måneden · '+kr((+b.amount || 0)*12)+' i året</small></div>'
+        + (st==='ask' ? '<div class="sub-q"><span>Bruker dere den?</span><button class="btn small" data-act="sub-yes" data-id="'+esc(b.id)+'">Ja</button><button class="btn small danger" data-act="sub-no" data-id="'+esc(b.id)+'">Nei, si opp</button></div>'
+          : st==='cut' ? '<div class="sub-q"><span class="cut-t">'+ic('check','xs')+'Skal sies opp</span><button class="btn small" data-act="sub-gone" data-id="'+esc(b.id)+'">Er sagt opp</button><button class="linkbtn muted" data-act="sub-yes" data-id="'+esc(b.id)+'">Angre</button></div>'
+          : '<div class="sub-q"><span class="muted small">Sjekket '+esc(relDay(b.subChk))+'</span></div>')+'</div>'; }).join('')+'</div>'
+     : '<div class="ukm-box"><b>Fant ingen abonnementer</b><small>Legg inn faste regninger som Netflix, Spotify eller treningssenter under Økonomi, så dukker de opp her.</small></div>')
+   + '<p class="muted small">Appen spør igjen etter tre måneder. Gjenkjenner den ikke et abonnement, gi regningen et tydeligere navn.</p>';
+}
+function subRefresh(){ if (SHEET==='subs') setSheet(subSheetHTML()); render(true); }
+Object.assign(ACT, {
+  'subs-open': () => openSheet('subs', subSheetHTML(), subSheetHTML),
+  'sub-yes': async el => { await patch('bills', el.dataset.id, {subChk:today(), subCancel:false}); subRefresh(); },
+  'sub-no': async el => { const b = S.bills.get(el.dataset.id); if (!b) return; await patch('bills', b.id, {subChk:today(), subCancel:true}); if (S.me) await put('chores', {id:uid(), title:'Si opp '+b.name, points:5, every:0, icon:'money', assignee:S.me, start:addDays(today(), 1), by:S.me, created:Date.now()}); try { burstAt(el); } catch(e){} toast('Spar '+kr((+b.amount || 0)*12)+' i året. «Si opp '+b.name+'» er lagt inn som oppgave i morgen.'); subRefresh(); },
+  'sub-gone': async el => { const b = S.bills.get(el.dataset.id); if (!b) return; await patch('bills', b.id, {ended:today()}); for (const c of S.chores.values()) if (c.title==='Si opp '+b.name && !c.lastDone) await completeChore(c.id); toast(b.name+' er sagt opp. Godt jobbet!'); subRefresh(); },
+});
+
+/* ======================= Spareutfordringer ======================= */
+const CHAL_TPL = [
+  {k:'ute30', e:'🥡', t:'Ingen takeaway i 30 dager', cat:'ute', days:30, d:'Ingen kjøp av restaurant og takeaway.'},
+  {k:'fritid14', e:'🛍️', t:'Ingen impulskjøp i 14 dager', cat:'fritid', days:14, d:'Ingen kjøp av fritid og gaver som ikke er planlagt.'},
+  {k:'mat7', e:'🥪', t:'Spis fra kjøleskapet en uke', cat:null, pantry:true, days:7, d:'Bruk det dere har hjemme før dere handler mer. Appen teller ned kjøp av mat.'},
+  {k:'spar50', e:'🐷', t:'Spar 50 kr om dagen i 30 dager', cat:null, daily:50, days:30, d:'Trykk «Spart i dag» hver dag. Pengene går til et sparemål.'},
+];
+function chalActive(){ return [...S.chal.values()].filter(c => !c.ended && c.to >= today()).sort((a, b) => a.from.localeCompare(b.from)); }
+function chalAvg(cat, from){ let s = 0; const a = addDays(from, -60); for (const e of S.expenses.values()) if (!e.settle && e.date >= a && e.date < from && bgCatOf(e)===cat) s += +e.amount || 0; return s/60; }
+function chalState(c){
+  const t = today(), end = c.to < t ? c.to : t, gone = diffDays(c.from, end) + 1, total = diffDays(c.from, c.to) + 1;
+  if (c.daily){ const n = (c.checks || []).length; return {gone, total, ok:n, saved:n*c.daily, broken:false, pct:Math.round(n/total*100)}; }
+  const cat = c.cat || 'mat', buys = [...S.expenses.values()].filter(e => !e.settle && e.date >= c.from && e.date <= end && bgCatOf(e)===cat);
+  const spent = buys.reduce((a, e) => a + (+e.amount || 0), 0), avg = c.avg || 0, saved = Math.max(0, Math.round(avg*gone - spent));
+  return {gone, total, buys:buys.length, spent:Math.round(spent), saved, broken:!c.pantry && buys.length > 0, pct:Math.round(gone/total*100)};
+}
+function chalCardHTML(c){
+  const s = chalState(c), left = Math.max(0, diffDays(today(), c.to));
+  return '<div class="chal'+(s.broken ? ' broken' : '')+'"><div class="chal-h"><span class="chal-e">'+esc(c.e)+'</span><div><b>'+esc(c.t)+'</b><small>'+(s.broken ? 'Brutt med '+s.buys+(s.buys===1 ? ' kjøp' : ' kjøp')+', men det er ikke for sent å fortsette' : 'Dag '+Math.min(s.gone, s.total)+' av '+s.total+' · '+left+(left===1 ? ' dag' : ' dager')+' igjen')+'</small></div></div>'
+   + '<div class="chal-bar"><i style="--w:'+Math.min(100, s.pct)+'%"></i></div>'
+   + '<div class="chal-f"><span>'+(c.daily ? 'Spart <b>'+kr(s.saved)+'</b>' : 'Spart ca. <b>'+kr(s.saved)+'</b>')+'</span>'
+   + (c.daily ? ((c.checks || []).includes(today()) ? '<span class="ok-t">'+ic('check','xs')+'Spart i dag</span>' : '<button class="btn small primary" data-act="chal-check" data-id="'+esc(c.id)+'">'+ic('piggy','xs')+'Spart i dag</button>') : '')
+   + (c.to <= today() || s.gone >= s.total ? '<button class="btn small primary" data-act="chal-done" data-id="'+esc(c.id)+'">Fullfør</button>' : '<button class="linkbtn muted" data-act="chal-stop" data-id="'+esc(c.id)+'">Avslutt</button>')+'</div></div>';
+}
+function chalSheetHTML(){
+  const act = chalActive(), past = [...S.chal.values()].filter(c => c.ended).sort((a, b) => (b.ended || '').localeCompare(a.ended || '')).slice(0, 5);
+  return SECT('Spareutfordringer', 'Små utfordringer dere tar sammen. Appen følger med på kjøpene og regner ut hva dere sparer.')
+   + (act.length ? act.map(chalCardHTML).join('') : '')
+   + '<h4 class="v19-sub">'+(act.length ? 'Start en til' : 'Velg en utfordring')+'</h4><div class="chal-tpls">'+CHAL_TPL.filter(t => !act.some(c => c.k===t.k)).map(t => { const avg = t.cat ? chalAvg(t.cat, today()) : 0; return '<button class="chal-t" data-act="chal-start" data-v="'+t.k+'"><span>'+t.e+'</span><b>'+esc(t.t)+'</b><small>'+esc(t.d)+(avg > 5 ? ' Dere bruker ca. '+kr(Math.round(avg*t.days))+' på dette over '+t.days+' dager.' : '')+'</small></button>'; }).join('')+'</div>'
+   + (past.length ? '<h4 class="v19-sub">Tidligere</h4>'+past.map(c => '<div class="chal-past"><span>'+esc(c.e)+'</span><b>'+esc(c.t)+'</b><small>'+(c.result ? 'Spart '+kr(c.result) : 'Avsluttet')+'</small></div>').join('') : '');
+}
+function chalRefresh(){ if (SHEET==='chal') setSheet(chalSheetHTML()); render(true); }
+Object.assign(ACT, {
+  'chal-open': () => openSheet('chal', chalSheetHTML(), chalSheetHTML),
+  'chal-start': async el => { if (!S.me){ openWho(); return; } const t = CHAL_TPL.find(x => x.k===el.dataset.v); if (!t) return; const from = today(); await put('chal', {id:uid(), k:t.k, e:t.e, t:t.t, cat:t.cat || (t.pantry ? 'mat' : null), pantry:!!t.pantry, daily:t.daily || 0, avg:t.cat ? chalAvg(t.cat, from) : t.pantry ? chalAvg('mat', from)*0.35 : 0, from, to:addDays(from, t.days - 1), checks:[], by:S.me, created:Date.now()}); try { burstAt(el); } catch(e){} toast('Utfordringen er i gang. Lykke til, dere to!'); if (S.me) try { await sendMessage('Jeg har startet spareutfordringen «'+t.t+'». Er du med?'); } catch(e){} chalRefresh(); },
+  'chal-check': async el => { const c = S.chal.get(el.dataset.id); if (!c) return; await patch('chal', c.id, {checks:(c.checks || []).concat([today()])}); try { burstAt(el); } catch(e){} toast('+'+kr(c.daily)+' spart i dag'); chalRefresh(); },
+  'chal-stop': async el => { if (!armed(el, 'Trykk igjen for å avslutte')) return; const c = S.chal.get(el.dataset.id); if (!c) return; await patch('chal', c.id, {ended:today(), result:chalState(c).saved}); chalRefresh(); },
+  'chal-done': async el => { const c = S.chal.get(el.dataset.id); if (!c) return; const s = chalState(c); await patch('chal', c.id, {ended:today(), result:s.saved}); try { confetti(); } catch(e){}
+    const sv = [...S.savings.values()].filter(x => !x.done).sort((a, b) => (b.created || 0) - (a.created || 0))[0];
+    if (sv && s.saved > 0) toast('Dere sparte '+kr(s.saved)+'!', {label:'Til '+sv.name, fn:async () => { const cur = S.savings.get(sv.id); await put('savings', Object.assign({}, cur, {deposits:(cur.deposits || []).concat({amt:s.saved, by:S.me, at:new Date().toISOString(), note:c.t})})); toast(kr(s.saved)+' lagt til '+sv.name); }});
+    else toast('Fullført! Dere sparte '+kr(s.saved)+'.'); chalRefresh(); },
+});
+
+/* ======================= Året i penger ======================= */
+const YR = {y:null};
+function yrData(y){
+  const ys = String(y), months = Array.from({length:12}, () => 0), by = {}, prev = {}, who = {}; BCATS.forEach(c => { by[c[0]] = 0; prev[c[0]] = 0; }); members().forEach(m => who[m.id] = 0);
+  const big = [];
+  for (const e of S.expenses.values()){ if (e.settle || !e.date) continue; const a = +e.amount || 0, yy = e.date.slice(0, 4);
+    if (yy===ys){ months[+e.date.slice(5, 7) - 1] += a; by[bgCatOf(e)] += a; if (who[e.paidBy] != null) who[e.paidBy] += a; big.push(e); }
+    else if (yy===String(y - 1)) prev[bgCatOf(e)] += a; }
+  let saved = 0; for (const s of S.savings.values()) for (const d of (s.deposits || [])) if ((d.at || '').slice(0, 4)===ys) saved += +d.amt || 0;
+  const trips = tripList().filter(t => t.from.slice(0, 4)===ys), tot = months.reduce((a, b) => a + b, 0), ptot = Object.values(prev).reduce((a, b) => a + b, 0);
+  return {months, by, prev, who, saved, trips, tot, ptot, big:big.sort((a, b) => (+b.amount || 0) - (+a.amount || 0)).slice(0, 5)};
+}
+function yrSheetHTML(){
+  const y = YR.y || +today().slice(0, 4), D = yrData(y), mx = Math.max(1, ...D.months), nowM = y===+today().slice(0, 4) ? +today().slice(5, 7) : 12, ms = members();
+  const cats = BCATS.map(c => [c, D.by[c[0]], D.prev[c[0]]]).filter(x => x[1] || x[2]).sort((a, b) => b[1] - a[1]);
+  const MS = ['jan','feb','mar','apr','mai','jun','jul','aug','sep','okt','nov','des'];
+  return '<div class="uk-h"><button class="icon-btn" data-act="yr-y" data-v="'+(y - 1)+'" aria-label="Året før">'+ic('chevL','sm')+'</button><div><h3 class="sh-t">Året i penger</h3><p class="muted">'+y+'</p></div><button class="icon-btn" data-act="yr-y" data-v="'+(y + 1)+'"'+(y >= +today().slice(0, 4) ? ' disabled' : '')+' aria-label="Året etter">'+ic('chevR','sm')+'</button></div>'
+   + '<div class="bg-top"><div><span class="eyebrow">Brukt</span><b>'+kr(D.tot)+'</b><small>'+(D.ptot ? (D.tot > D.ptot ? kr(D.tot - D.ptot)+' mer' : kr(D.ptot - D.tot)+' mindre')+' enn i '+(y - 1) : 'snitt '+kr(Math.round(D.tot/Math.max(1, nowM)))+' i måneden')+'</small></div><div><span class="eyebrow">Spart</span><b>'+kr(D.saved)+'</b><small>'+(D.trips.length ? D.trips.length+(D.trips.length===1 ? ' tur' : ' turer') : 'til sparemål')+'</small></div></div>'
+   + '<div class="yr-ch">'+D.months.map((v, i) => '<div class="yr-m'+(i + 1 > nowM ? ' fut' : '')+'"><i style="--h:'+Math.round(v/mx*100)+'%;animation-delay:'+(i*35)+'ms" title="'+kr(v)+'"></i><small>'+MS[i]+'</small></div>').join('')+'</div>'
+   + '<h4 class="v19-sub">Hvor pengene gikk</h4><div class="yr-cats">'+cats.map(([c, a, p]) => '<div class="yr-c"><span class="bg-ic">'+ic(c[2],'sm')+'</span><span class="bg-m"><b>'+esc(c[1])+'</b><small>'+kr(a)+(p ? ' · '+(a >= p ? '+' : '−')+Math.abs(Math.round((a - p)/p*100))+' % fra '+(y - 1) : '')+'</small></span><span class="yr-pct">'+(D.tot ? Math.round(a/D.tot*100) : 0)+' %</span></div>').join('')+'</div>'
+   + (ms.length > 1 && D.tot ? '<h4 class="v19-sub">Hvem betalte</h4><div class="hus-split" style="height:10px;margin:0 0 6px">'+ms.map(m => '<i class="p-'+m.id+'" style="flex:'+Math.max(1, D.who[m.id])+'"></i>').join('')+'</div><div class="fair-leg">'+ms.map(m => '<span class="p-'+m.id+'"><i></i>'+esc(m.name)+' <b>'+kr(D.who[m.id])+'</b> ('+Math.round(D.who[m.id]/D.tot*100)+' %)</span>').join('')+'</div>' : '')
+   + (D.big.length ? '<h4 class="v19-sub">Største kjøp</h4><div class="tr-exps">'+D.big.map(e => '<div><span>'+esc(e.title)+'<small>'+esc(fmtShort(e.date))+' · '+esc(nameOf(e.paidBy))+'</small></span><b>'+kr(e.amount)+'</b></div>').join('')+'</div>' : '');
+}
+Object.assign(ACT, { 'yr-open': () => { YR.y = null; openSheet('year', yrSheetHTML(), yrSheetHTML); }, 'yr-y': el => { YR.y = +el.dataset.v; setSheet(yrSheetHTML()); } });
+
+/* ======================= Inngangene ======================= */
+function moneyToolsHTML(){
+  const subs = subList(), due = subs.filter(subDue).length, ch = chalActive();
+  return '<div class="mt-row"><button class="mt" data-act="subs-open"><span class="mt-ic">'+ic('repeat','sm')+'</span><b>Abonnementer</b><small>'+(due ? due+' å sjekke' : subs.length ? kr(subs.reduce((a, b) => a + (+b.amount || 0), 0)*12)+' i året' : 'Finn de dere ikke bruker')+'</small></button>'
+   + '<button class="mt" data-act="chal-open"><span class="mt-ic">'+ic('piggy','sm')+'</span><b>Spareutfordring</b><small>'+(ch.length ? 'Spart ca. '+kr(ch.reduce((a, c) => a + chalState(c).saved, 0)) : 'Start en sammen')+'</small></button>'
+   + '<button class="mt" data-act="yr-open"><span class="mt-ic">'+ic('chart','sm')+'</span><b>Året i penger</b><small>'+today().slice(0, 4)+' så langt</small></button></div>';
+}
+{ const bs1 = bgSheetHTML; bgSheetHTML = function(){ return bs1().replace('<div class="bg-top">', moneyToolsHTML()+'<div class="bg-top">'); }; }
+{ const hm1 = homeMoney; homeMoney = function(){ return hm1().replace('<button class="bg-mini"', moneyToolsHTML()+'<button class="bg-mini"'); }; }
+{ const vm6 = vMore; vMore = function(){ return vm6().replace('<h2>Penger</h2><div class="s13-list">', '<h2>Penger</h2><div class="s13-list">'+setRow('subs-open', 'repeat', 'Abonnementer', 'Finn de dere ikke bruker')+setRow('chal-open', 'piggy', 'Spareutfordringer', chalActive().length ? chalActive().length+' i gang' : 'Spar mer sammen')+setRow('yr-open', 'chart', 'Året i penger', 'Hvor pengene gikk i år')); }; }
+{ const sh5 = smartHintsHTML; smartHintsHTML = function(){
+  let h = sh5(); const ch = chalActive().find(c => c.daily && !(c.checks || []).includes(today()));
+  if (ch && new Date().getHours() >= 17) h = '<section class="nudge hint"><span class="nudge-ic">'+ic('piggy')+'</span><div><b>'+esc(ch.t)+'</b><small>Har dere lagt bort '+kr(ch.daily)+' i dag?</small><div class="row-btns"><button class="btn small primary" data-act="chal-check" data-id="'+esc(ch.id)+'">Spart i dag</button></div></div></section>' + h;
+  const due = subList().filter(subDue), mk = 'm'+today().slice(0, 7);
+  if (due.length && new Date().getDate() <= 7 && lsGet('tospann.sub.x')!==mk) h += '<section class="nudge hint"><span class="nudge-ic">'+ic('repeat')+'</span><div><b>Bruker dere fortsatt '+esc(due[0].name)+'?</b><small>'+(due.length > 1 ? due.length+' abonnementer koster '+kr(due.reduce((a, b) => a + (+b.amount || 0), 0)*12)+' i året. ' : kr((+due[0].amount || 0)*12)+' i året. ')+'Ett minutt å sjekke.</small><div class="row-btns"><button class="btn small primary" data-act="subs-open">Sjekk abonnementene</button></div></div><button class="icon-btn sm" data-act="hint-x" data-k="tospann.sub.x" data-v="'+mk+'" aria-label="Skjul">'+ic('x','xs')+'</button></section>';
+  return h; }; }
+{ const al6 = aiLocal; aiLocal = async function(text){ const low = ' '+text.toLowerCase()+' ';
+  if (/(abonnement)/.test(low)){ const l = subList(); setTimeout(() => ACT['subs-open'](), 400); return {text:l.length ? 'Dere har '+l.length+' abonnementer for '+kr(l.reduce((a, b) => a + (+b.amount || 0), 0))+' i måneden: '+joinOg(l.slice(0, 6).map(b => b.name))+'.' : 'Jeg finner ingen abonnementer blant de faste regningene.'}; }
+  if (/(spareutfordring|spare mer|utfordring)/.test(low)){ setTimeout(() => ACT['chal-open'](), 400); const a = chalActive(); return {text:a.length ? 'Dere har '+a.length+' i gang og har spart ca. '+kr(a.reduce((s, c) => s + chalState(c).saved, 0))+'.' : 'Velg en utfordring, så følger jeg med på kjøpene.'}; }
+  if (/(i år|hele året|årsoversikt|året i penger)/.test(low) && /(brukt|penger|årsoversikt|året)/.test(low)){ const D = yrData(+today().slice(0, 4)); setTimeout(() => ACT['yr-open'](), 400); return {text:'I år har dere brukt '+kr(D.tot)+' og spart '+kr(D.saved)+'.'}; }
+  return al6(text); }; }
 
 document.addEventListener('click', e => {
   const el = e.target.closest('[data-act]'); if (!el) return;
