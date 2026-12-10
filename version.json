@@ -1,8 +1,8 @@
 {
-  "version": 18,
+  "version": 19,
   "url": "https://raw.githubusercontent.com/ai2025no/tospann-releases/main/index.html",
-  "sha256": "83c5ff70de7fedbe86c18f659d552093d3e0ae05b49c519dfab5174149fe5853",
-  "notes": "Ukemøtet: planlegg uka sammen i fem korte steg – se tilbake, kalender, middager og husarbeid. Appen finner kveldene dere begge er ledige, fyller tomme middagsdager og fordeler husarbeidet rettferdig.",
+  "sha256": "53de92e189d795e9e042c6dd33526e92811dcde5b7948a32db12dc5b8cfcbf3a",
+  "notes": "Hjemmets tilstand: appen husker når badet ble vasket, når det ble støvsugd og mer, og sier fra når det er på tide. Ferie og turer med nedtelling, pakkeliste og budsjett. Budsjett per kategori og kobling til Hvelv. Ukemøtet viser hvor partneren er, og minner dere på søndag kveld.",
   "minNative": "2.0.0",
   "apk": "https://github.com/ai2025no/tospann-releases/raw/main/Tospann.apk"
 }

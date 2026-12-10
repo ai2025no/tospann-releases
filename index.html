@@ -2993,6 +2993,93 @@ img.kav{width:1.2em;height:1.2em;border-radius:50%;object-fit:cover;object-posit
 .ukm-send{display:flex;align-items:center;gap:10px;font:500 14px/1.3 var(--f-ui);color:var(--ink-2);padding:4px 2px}
 .ukm-send input{width:20px;height:20px;accent-color:var(--acc)}
 .ukm-nav{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:16px 0 4px;position:sticky;bottom:0;padding:10px 0 calc(4px + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--sheet-bg,var(--surface)) 30%)}
+/* ===== v19 ===== */
+.v19-h{margin:0 0 12px}.v19-h .sh-t{margin:0 0 4px}.v19-sub{font:700 15px/1.3 var(--f-ui);margin:18px 0 8px}
+.linkbtn{appearance:none;border:0;background:none;padding:0;color:var(--acc);font:600 inherit;font-size:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:2px}.linkbtn.muted{color:var(--ink-3);font-size:13px;margin-top:4px}
+.fld{display:grid;gap:6px;margin:0 0 12px}.fld>span{font:600 13px/1.2 var(--f-ui);color:var(--ink-2)}
+.fld input,.tr-exp-add input{font:500 16px/1.3 var(--f-ui);padding:12px 14px;border-radius:13px;border:0;background:var(--input);color:var(--ink);width:100%;min-width:0;box-shadow:inset 0 0 0 1px var(--line);height:auto;text-align:left;accent-color:auto;position:static;opacity:1}
+.fld2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.chip.emo{font-size:20px;padding:6px 10px}
+.cr-bar{display:block;height:6px;border-radius:99px;background:var(--line);overflow:hidden}
+.cr-bar i{display:block;height:100%;width:var(--w);border-radius:99px;background:var(--ok,#1f8a4c);transition:width .6s cubic-bezier(.3,.8,.3,1)}
+.cr-bar.over i{background:var(--warn,#c0504d)}
+/* Hjemmets tilstand */
+.cr-hub{margin:14px 0 4px;padding:14px;border-radius:24px;background:var(--surface);box-shadow:var(--e1),inset 0 0 0 1px var(--gl-brd,var(--line))}
+.cr-hub-h{appearance:none;border:0;background:none;width:100%;display:flex;align-items:center;gap:14px;text-align:left;color:var(--ink);cursor:pointer;padding:0}
+.cr-hub-h>span:nth-child(2){flex:1;min-width:0;display:grid;gap:3px}.cr-hub-h b{font:700 16px/1.25 var(--f-ui)}.cr-hub-h small{font:500 13px/1.35 var(--f-ui);color:var(--ink-2)}
+.cr-ring{position:relative;width:58px;height:58px;flex:none;display:grid;place-items:center}.cr-ring svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.cr-ring svg circle{fill:none;stroke-width:7;stroke-linecap:round}.cr-ring b{position:relative;font:750 18px/1 var(--f-display)}
+.cr-ring.big{width:76px;height:76px}.cr-ring.big b{font-size:24px}
+.ok .cr-ring .val{stroke:var(--ok,#1f8a4c)}.mid .cr-ring .val{stroke:var(--gold,#d6a028)}.low .cr-ring .val{stroke:var(--warn,#c0504d)}
+.cr-rooms{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:12px}
+.cr-room{appearance:none;border:0;text-align:left;display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;gap:6px 10px;align-items:center;padding:10px 12px;border-radius:16px;background:var(--fill);color:var(--ink);cursor:pointer;min-width:0}
+.cr-room .cr-bar{grid-column:1/-1}.cr-ri{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;background:var(--surface)}
+.cr-rm{min-width:0;display:grid;gap:1px}.cr-rm b{font:700 13.5px/1.2 var(--f-ui)}.cr-rm small{font:500 11.5px/1.25 var(--f-ui);color:var(--ink-3);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cr-room.mid .cr-bar i{background:var(--gold,#d6a028)}.cr-room.low .cr-bar i{background:var(--warn,#c0504d)}.cr-room.none .cr-bar i{width:0}
+.cr-top{display:flex;gap:14px;align-items:center}.cr-top .sh-t{margin:0 0 4px}.cr-top p{margin:0;font-size:13.5px}
+.cr-filter{margin:14px 0 8px;flex-wrap:wrap}
+.cr-list{display:grid;gap:8px}
+.cr-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;padding:10px 10px 10px 12px;border-radius:16px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--gl-brd,var(--line))}
+.cr-rh{appearance:none;border:0;background:none;padding:0;text-align:left;display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto;gap:4px 10px;align-items:center;color:var(--ink);cursor:pointer;min-width:0}
+.cr-rh .cr-meter{grid-column:1/-1}
+.cr-pill{font:700 11px/1 var(--f-ui);padding:5px 8px;border-radius:99px;background:var(--fill);color:var(--ink-2);white-space:nowrap}
+.cr-rt{min-width:0;display:grid;gap:1px}.cr-rt b{font:650 14.5px/1.2 var(--f-ui)}.cr-rt small{font:500 12px/1.3 var(--f-ui);color:var(--ink-3)}
+.cr-meter{display:block;height:4px;border-radius:99px;background:var(--line);overflow:hidden}.cr-meter i{display:block;height:100%;width:var(--w);background:var(--ink-3);border-radius:99px}
+.cr-row.fint .cr-pill{background:color-mix(in srgb,var(--ok,#1f8a4c) 15%,var(--surface));color:var(--ok,#1f8a4c)}.cr-row.fint .cr-meter i{background:var(--ok,#1f8a4c)}
+.cr-row.snart .cr-pill{background:color-mix(in srgb,var(--gold,#d6a028) 18%,var(--surface));color:color-mix(in srgb,var(--gold,#d6a028) 70%,var(--ink))}.cr-row.snart .cr-meter i{background:var(--gold,#d6a028)}
+.cr-row.tide .cr-pill,.cr-row.lenge .cr-pill{background:color-mix(in srgb,var(--warn,#c0504d) 15%,var(--surface));color:var(--warn,#c0504d)}.cr-row.tide .cr-meter i,.cr-row.lenge .cr-meter i{background:var(--warn,#c0504d)}
+.cr-row.lenge{box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--warn,#c0504d) 45%,transparent)}
+.cr-more{grid-column:1/-1;display:grid;gap:10px;padding-top:6px;border-top:1px solid var(--line)}.cr-more .chips{flex-wrap:wrap}
+.cr-learn{margin:0;display:flex;gap:6px;align-items:center;flex-wrap:wrap;font:500 13px/1.35 var(--f-ui);color:var(--ink-2)}
+.cr-every{display:flex;align-items:center;justify-content:space-between;gap:10px;font:600 13.5px/1.2 var(--f-ui);color:var(--ink-2)}
+.cr-every .stepper{display:flex;align-items:center;gap:8px}.cr-every .stepper b{min-width:92px;text-align:center;color:var(--ink)}
+.cr-add{display:grid;gap:10px;padding:12px;border-radius:16px;background:var(--fill);margin-top:10px}.cr-add .chips{flex-wrap:wrap}
+.nudge.care .nudge-ic{background:color-mix(in srgb,var(--warn,#c0504d) 16%,var(--surface));color:var(--warn,#c0504d)}
+.nudge.live{box-shadow:0 0 0 2px var(--acc),var(--e1)}
+/* Ukemøtet sammen */
+.ukm-live{display:flex;align-items:center;gap:10px;margin:10px 0 0;padding:8px 10px;border-radius:14px;background:var(--cs,var(--fill));font:600 13px/1.3 var(--f-ui);color:var(--ink)}
+.ukm-live>span:nth-child(2){flex:1;min-width:0}.ukm-live .av{width:26px;height:26px;font-size:11px}
+.ukm-pulse{width:10px;height:10px;border-radius:50%;background:var(--ok,#1f8a4c);animation:twp 1.4s ease-in-out infinite}
+.ukm-story{margin:0;display:flex;gap:10px;padding:14px;border-radius:18px;background:linear-gradient(135deg,color-mix(in srgb,var(--acc) 10%,var(--surface)),var(--surface));box-shadow:inset 0 0 0 1px var(--line);font:500 14.5px/1.5 var(--f-ui);color:var(--ink)}
+.ukm-story .ic{flex:none;margin-top:3px;color:var(--acc)}
+/* Ferie */
+.tr-today{margin:0 0 16px}
+.tr-list{display:grid;gap:8px;margin:0 0 12px}
+.tr-card{appearance:none;border:0;width:100%;text-align:left;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:20px;background:linear-gradient(135deg,color-mix(in srgb,#2f8fd8 14%,var(--surface)),var(--surface));box-shadow:var(--e1),inset 0 0 0 1px var(--gl-brd,var(--line));color:var(--ink);cursor:pointer}
+.tr-card.big{padding:16px}.tr-e{font-size:28px;line-height:1;flex:none}.tr-e.big{font-size:44px}
+.tr-m{flex:1;min-width:0;display:grid;gap:2px}.tr-m .eyebrow{margin:0}.tr-m b{font:700 16px/1.25 var(--f-ui)}.tr-m small{font:500 12.5px/1.35 var(--f-ui);color:var(--ink-2)}
+.tr-hero{display:flex;gap:14px;align-items:center}.tr-hero .sh-t{margin:2px 0}.tr-hero p{margin:0}
+.tr-count{display:flex;align-items:baseline;gap:8px;justify-content:center;margin:16px 0;padding:14px;border-radius:20px;background:var(--fill)}
+.tr-count b{font:800 48px/1 var(--f-display);letter-spacing:-.02em}.tr-count span{font:600 15px/1 var(--f-ui);color:var(--ink-2)}
+.tr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}
+.tr-box{appearance:none;border:0;text-align:left;display:grid;gap:6px;align-content:start;padding:12px;border-radius:18px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--line);color:var(--ink);cursor:pointer;font:inherit}
+.tr-box .eyebrow{margin:0;display:flex;align-items:center;gap:5px}.tr-box b{font:750 18px/1.15 var(--f-display)}.tr-box b small{font:500 12px var(--f-ui);color:var(--ink-3)}.tr-box>small{font:500 12px/1.3 var(--f-ui);color:var(--ink-3)}
+.tr-exp-add{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:8px;align-items:center}
+.tr-exps{display:grid;gap:2px;margin-top:8px}
+.tr-exps>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding:9px 2px;border-bottom:1px solid var(--line);font:500 14px/1.3 var(--f-ui)}
+.tr-exps>div>span{min-width:0;display:grid}.tr-exps small{font-size:12px;color:var(--ink-3)}.tr-exps b{font-weight:700}
+.tr-exps select{grid-column:1/-1;padding:6px 10px;font-size:13px;border-radius:10px}
+.tr-form .chips{flex-wrap:wrap;margin:0 0 12px}
+/* Budsjett */
+.bg-top{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0 8px}
+.bg-top>div{display:grid;gap:2px;padding:12px;border-radius:16px;background:var(--fill)}.bg-top .eyebrow{margin:0}.bg-top b{font:750 22px/1.1 var(--f-display)}.bg-top small{font:500 12px/1.3 var(--f-ui);color:var(--ink-3)}
+.bg-bar{position:relative;height:10px;border-radius:99px;background:var(--line);margin:4px 0 14px;overflow:visible}
+.bg-bar i{display:block;height:100%;width:var(--w);border-radius:99px;background:var(--acc)}
+.bg-bar em{position:absolute;top:-4px;bottom:-4px;left:var(--p);width:2px;border-radius:2px;background:var(--ink)}
+.bg-cats{display:grid;gap:8px}
+.bg-c{padding:10px 12px;border-radius:16px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--line);display:grid;gap:8px}
+.bg-ch{appearance:none;border:0;background:none;padding:0;display:flex;align-items:center;gap:10px;text-align:left;color:var(--ink);cursor:pointer;width:100%}
+.bg-ic{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;background:var(--fill);flex:none}
+.bg-m{flex:1;min-width:0;display:grid;gap:1px}.bg-m b{font:650 14.5px/1.2 var(--f-ui)}.bg-m small{font:500 12px/1.3 var(--f-ui);color:var(--ink-3)}.bg-m .eyebrow{margin:0}
+.bg-pct{font:700 13px/1 var(--f-ui);color:var(--ink-2)}
+.bg-c.ahead .cr-bar i{background:var(--gold,#d6a028)}.bg-c.over .cr-bar i{background:var(--warn,#c0504d)}.bg-c.over .bg-pct{color:var(--warn,#c0504d)}
+.bg-c .cr-bar i{background:var(--acc)}
+.bg-more{display:grid;gap:6px;padding-top:6px;border-top:1px solid var(--line)}
+.bg-mini{appearance:none;border:0;width:100%;text-align:left;display:flex;align-items:center;gap:12px;margin:0 0 14px;padding:12px 14px;border-radius:20px;background:var(--surface);box-shadow:var(--e1),inset 0 0 0 1px var(--gl-brd,var(--line));color:var(--ink);cursor:pointer}
+.hv-box{display:flex;gap:12px;margin:16px 0 4px;padding:14px;border-radius:18px;background:linear-gradient(135deg,color-mix(in srgb,#16233a 12%,var(--surface)),var(--surface));box-shadow:inset 0 0 0 1px var(--line)}
+.hv-box>div{display:grid;gap:4px;min-width:0}.hv-box b{font:700 15px/1.2 var(--f-ui)}.hv-box small{font:500 12.5px/1.35 var(--f-ui);color:var(--ink-2)}
+.hv-ic{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;background:#16233a;color:#fff;flex:none}
+.hv-box label.btn{position:relative;overflow:hidden}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 <style id="member-colors"></style>
@@ -9422,7 +9509,7 @@ document.addEventListener('pointerdown', e => {
 function qcCtaCards(){ return '<button class="qc-card hp" data-act="hp-open"><span class="qc-ic">'+ic('spark')+'</span><span><b>Lag husplan</b><small>Velg rom og dyr, få en ferdig plan</small></span>'+ic('chevR','xs')+'</button><button class="qc-card lb" data-act="lb-open"><span class="qc-ic">'+ic('grid')+'</span><span><b>Oppgavebanken</b><small>'+CHORE_LIB.length+' ferdige oppgaver med bilder</small></span>'+ic('chevR','xs')+'</button>'; }
 
 /* ================= v13: Enklere bruk og grunnmur ================= */
-const APP_VER = '18';
+const APP_VER = '19';
 
 /* ---- Én «Legg til» som forstår alt ---- */
 const BILL_RX = /(\d[\d\s ]*(?:[.,]\d+)?)\s*(?:kr\b|kroner|,-)/i;
@@ -9561,6 +9648,10 @@ document.addEventListener('touchend', async () => {
 
 /* ---- Nytt i appen ---- */
 const NEWS13 = [
+  ['broom','Hjemmets tilstand','Appen husker når badet ble vasket, når det ble støvsugd og mye mer, og sier fra når det er på tide. Rom for rom, med poeng for alt dere gjør.'],
+  ['globe','Ferie og turer','Nedtelling, pakkeliste, sparemål og budsjett for hver tur. Utgifter på turen telles med.'],
+  ['wallet','Budsjett og Hvelv','Se hvor pengene går per kategori, sett grenser, og send økonomien til Hvelv eller hent kjøp derfra.'],
+  ['users','Ukemøtet sammen','Se hvor partneren er i ukemøtet, få en liten fortelling om uka som gikk, og et varsel søndag kveld.'],
   ['users','Ukemøtet','Planlegg uka sammen i fem korte steg: se tilbake, kalender, middager og husarbeid. Dukker opp i helgene, og ligger under Mer.'],
   ['heart','Ledige kvelder sammen','Ukemøtet finner kveldene dere begge er ledige, så en kveld for dere to er ett trykk unna.'],
   ['download','Oppdaterer seg selv','Android-appen henter nye versjoner automatisk. Mer → Oppdateringer viser status.'],
@@ -10899,7 +10990,7 @@ window.__tospannDev = () => ({S, put, render, LV, FX, liveStop});
 { const h0 = hubHTML; hubHTML = function(){ const h = h0(), ps = petList(); if (!ps.length) return h; return h.replace('<div class="tiles"', '<div class="hub-pets">'+ps.map(p => petRowHTML(p)).join('')+'</div><div class="tiles"'); }; }
 
 /* ================= v17: oppdatering i appen, ukeplan og smarte hint ================= */
-const WEB_VER = 18;
+const WEB_VER = 19;
 const UPD = {base:'https://raw.githubusercontent.com/ai2025no/tospann-releases/main/', st:'idle', info:null, err:'', pct:0};
 function updOn(){ return nat('updSave'); }
 function nativeVer(){ try { return NATIVE && NATIVE.appVersion ? String(NATIVE.appVersion()) : ''; } catch(e){ return ''; } }
@@ -11123,6 +11214,349 @@ Object.assign(ACT, {
   return h; }; }
 { const u0 = ukaHTML; ukaHTML = function(){ return u0().replace('<div class="sheet-acts uk-acts">', '<div class="sheet-acts uk-acts"><button class="btn primary" data-act="ukm-open">'+ic('users','sm')+'Ukemøtet</button>'); }; }
 { const vm0 = vMore; vMore = function(){ const h = vm0(), i = h.indexOf('<section'); const mine = '<section class="card set-card"><h2>Planlegg sammen</h2><div class="s13-list">'+setRow('ukm-open', 'users', 'Ukemøtet', ukmDone() ? 'Gjort denne uka' : 'Planlegg uka sammen på fem minutter')+setRow('uka-open', 'cal', 'Uka vår', 'Hele uka på ett ark')+'</div></section>'; return i < 0 ? h + mine : h.slice(0, i) + mine + h.slice(i); }; }
+
+/* ================= v19: hjemmets tilstand, ferie, budsjett, Hvelv og et dypere ukemøte ================= */
+/* ---------- Nye samlinger ---------- */
+['care', 'trips', 'budgets', 'ukm'].forEach(c => { if (!S[c]) S[c] = new Map(); });
+try { ['care', 'trips', 'budgets', 'ukm'].forEach(c => { if (!BK_COLS.includes(c)) BK_COLS.push(c); }); TRASH_COLS.add('trips'); } catch(e){}
+{ const sub0 = subscribe; subscribe = function(){ sub0(); try { const db = DB.db, toMap = q => new Map(q.docs.map(d => [d.id, Object.assign({}, d.data(), {id:d.id})])); for (const c of ['care', 'trips', 'budgets', 'ukm']) db.collection(c).onSnapshot(q => { S[c] = toMap(q); dirty(); }, () => {}); } catch(e){} }; }
+const SECT = (t, sub) => '<div class="v19-h"><h3 class="sh-t">'+esc(t)+'</h3>'+(sub ? '<p class="muted">'+sub+'</p>' : '')+'</div>';
+function dagerTxt(n){ return n===0 ? 'i dag' : n===1 ? 'i går' : n+' dager siden'; }
+
+/* ======================= Hjemmets tilstand ======================= */
+const CARE_ROOMS = [['kjokken','Kjøkken','pot'], ['bad','Bad','drop'], ['stue','Stue','home'], ['sove','Soverom','sun'], ['klaer','Klesvask','repeat'], ['hele','Hele huset','broom']];
+const CARE_DEF = [
+  ['bad', 'Vaske badet', 'bad', 7, 'Badet ble vasket', ['vaske badet','hele badet','vaske bad','toalett','servant','dusj','storvask av badet']],
+  ['stovsug', 'Støvsuge', 'hele', 7, 'Det ble støvsugd', ['støvsug']],
+  ['gulv', 'Vaske gulvene', 'hele', 14, 'Gulvene ble vasket', ['vaske gulv','vaske gulvet','vaske gulvene','moppe']],
+  ['soppel', 'Ta ut søppel', 'kjokken', 3, 'Søppelet ble tatt ut', ['søppel','pant','tømme søppel']],
+  ['klaer', 'Vaske klær', 'klaer', 4, 'Det ble vasket klær', ['vaske klær','klesvask','tøyvask','vaske tøy']],
+  ['seng', 'Skifte sengetøy', 'sove', 14, 'Sengetøyet ble skiftet', ['sengetøy']],
+  ['hand', 'Skifte håndklær', 'bad', 7, 'Håndklærne ble skiftet', ['håndklær']],
+  ['stov', 'Tørke støv', 'stue', 14, 'Det ble tørket støv', ['tørke støv','støvtørk']],
+  ['kjol', 'Rydde kjøleskapet', 'kjokken', 14, 'Kjøleskapet ble ryddet', ['kjøleskap']],
+  ['komfyr', 'Vaske komfyren', 'kjokken', 14, 'Komfyren ble vasket', ['komfyr','stekeovn','platetopp']],
+  ['planter', 'Vanne planter', 'stue', 7, 'Plantene ble vannet', ['vanne']],
+  ['vindu', 'Vaske vinduer', 'hele', 90, 'Vinduene ble vasket', ['vindu']],
+];
+const CR = {open:null, add:false, title:'', room:'hele', every:7};
+function careDoc(id){ return S.care.get('care_'+id) || null; }
+function careTasks(){
+  const out = [];
+  for (const [id, title, room, every, past, al] of CARE_DEF){ const d = careDoc(id) || {}; out.push({id, title, room, every:+d.every || every, def:every, past, al:al.map(normT), off:!!d.off, snooze:d.snooze || null, manual:d.last || null}); }
+  for (const d of S.care.values()) if (d.custom && !d.deleted) out.push({id:d.id.slice(5), title:d.title, room:d.room || 'hele', every:+d.every || 7, def:+d.every || 7, past:'«'+d.title+'» ble gjort', al:[normT(d.title)], off:!!d.off, snooze:d.snooze || null, manual:d.last || null, custom:true});
+  return out;
+}
+function careMatch(t, title){ const n = normT(title); return n && t.al.some(a => a && (n===a || n.includes(a))); }
+let CARE_CACHE = null, CARE_KEY = '', CARE_GEN = 0;
+{ const d0 = dirty; dirty = function(){ CARE_GEN++; return d0(); }; }
+function careHist(t){
+  const key = CARE_GEN+':'+today();
+  if (CARE_KEY !== key){ CARE_CACHE = new Map(); CARE_KEY = key; }
+  if (CARE_CACHE.has(t.id)) return CARE_CACHE.get(t.id);
+  const ev = [];
+  for (const c of S.completions.values()) if (c.date && careMatch(t, c.title)) ev.push({date:c.date, by:c.by});
+  for (const c of S.chores.values()) if (c.lastDone && careMatch(t, c.title)) ev.push({date:c.lastDone, by:c.lastBy});
+  if (S.sessions) for (const s of S.sessions.values()) for (const it of (s.items || [])) if (it.done && careMatch(t, it.t)) ev.push({date:s.date, by:typeof it.done==='string' && M(it.done) ? it.done : s.by});
+  if (t.manual) ev.push({date:t.manual, by:null});
+  const dates = [...new Set(ev.map(e => e.date))].filter(d => d <= today()).sort();
+  const last = dates[dates.length - 1] || null, lastBy = last ? (ev.filter(e => e.date===last && e.by).map(e => e.by)[0] || null) : null;
+  const gaps = []; for (let i=1; i<dates.length; i++) gaps.push(diffDays(dates[i-1], dates[i]));
+  const learned = gaps.length >= 3 ? Math.max(1, Math.round(median(gaps.slice(-8)))) : null;
+  const h = {last, lastBy, learned, n:dates.length}; CARE_CACHE.set(t.id, h); return h;
+}
+function careState(t){
+  const h = careHist(t), tday = today();
+  if (!h.last) return Object.assign({}, h, {since:null, ratio:null, st:'ukjent', health:null});
+  const since = diffDays(h.last, tday), ratio = since/Math.max(1, t.every);
+  const st = ratio < 0.7 ? 'fint' : ratio < 1 ? 'snart' : ratio < 1.5 ? 'tide' : 'lenge';
+  return Object.assign({}, h, {since, ratio, st, health:Math.max(0, Math.min(1, 1 - (ratio - 0.6)/1.2))});
+}
+const CARE_ST = {fint:'Fint', snart:'Snart', tide:'På tide', lenge:'Lenge siden', ukjent:'Ikke registrert'};
+function careAll(){ return careTasks().filter(t => !t.off).map(t => Object.assign(t, {s:careState(t)})); }
+function careScore(list){ const k = (list || careAll()).filter(t => t.s.health != null); return k.length ? Math.round(k.reduce((a, t) => a + t.s.health, 0)/k.length*100) : null; }
+function careDue(){ const t = today(); return careAll().filter(x => x.s.ratio != null && x.s.ratio >= 1 && !(x.snooze && x.snooze > t)).sort((a, b) => b.s.ratio - a.s.ratio); }
+function careTone(p){ return p == null ? 'none' : p >= 75 ? 'ok' : p >= 45 ? 'mid' : 'low'; }
+function careRoomsHTML(all){
+  return '<div class="cr-rooms">'+CARE_ROOMS.map(([k, l, i]) => { const list = all.filter(t => t.room===k); if (!list.length) return ''; const p = careScore(list), worst = list.filter(t => t.s.ratio != null).sort((a, b) => b.s.ratio - a.s.ratio)[0];
+    return '<button class="cr-room '+careTone(p)+'" data-act="care-room" data-v="'+k+'"><span class="cr-ri">'+ic(i,'sm')+'</span><span class="cr-rm"><b>'+esc(l)+'</b><small>'+(worst && worst.s.ratio >= 1 ? esc(worst.title)+' · '+dagerTxt(worst.s.since) : p == null ? 'Ikke registrert ennå' : 'Ser bra ut')+'</small></span><span class="cr-bar"><i style="--w:'+(p == null ? 0 : p)+'%"></i></span></button>'; }).join('')+'</div>';
+}
+function careHubHTML(){
+  const all = careAll(), p = careScore(all), due = careDue();
+  return '<section class="cr-hub '+careTone(p)+'"><button class="cr-hub-h" data-act="care-open"><span class="cr-ring">'+ringSVG(p || 0)+'<b>'+(p == null ? '–' : p)+'</b></span><span><span class="eyebrow">Hjemmets tilstand</span><b>'+(p == null ? 'Kom i gang' : p >= 75 ? 'Huset er i fin form' : p >= 45 ? 'Noen ting begynner å bli på tide' : 'Huset trenger litt kjærlighet')+'</b><small>'+(due.length ? due.length+(due.length===1 ? ' ting er' : ' ting er')+' på tide: '+esc(due.slice(0, 3).map(x => x.title.toLowerCase()).join(', ')) : p == null ? 'Registrer når dere sist gjorde de vanligste tingene.' : 'Ingenting er på overtid.')+'</small></span>'+ic('chevR','sm')+'</button>'
+   + (p != null ? careRoomsHTML(all) : '')+'</section>';
+}
+function careRowHTML(t){
+  const s = t.s, open = CR.open===t.id, op = M(other(S.me || 'a')) ? nameOf(other(S.me || 'a')) : 'partneren';
+  const sub = s.last ? dagerTxt(s.since)+(s.lastBy ? ' av '+esc(nameOf(s.lastBy)) : '')+' · hver '+(t.every===1 ? 'dag' : t.every+'. dag') : 'Ikke registrert · hver '+(t.every===1 ? 'dag' : t.every+'. dag');
+  return '<div class="cr-row '+s.st+(open ? ' open' : '')+'"><button class="cr-rh" data-act="care-tog" data-v="'+esc(t.id)+'"><span class="cr-pill">'+CARE_ST[s.st]+'</span><span class="cr-rt"><b>'+esc(t.title)+'</b><small>'+sub+'</small></span><span class="cr-meter"><i style="--w:'+(s.ratio == null ? 0 : Math.min(100, Math.round(s.ratio*100)))+'%"></i></span></button>'
+   + '<button class="btn small '+(s.ratio != null && s.ratio >= 1 ? 'primary' : '')+'" data-act="care-done" data-v="'+esc(t.id)+'">'+ic('check','xs')+'Gjort</button>'
+   + (open ? '<div class="cr-more">'
+     + (s.learned && Math.abs(s.learned - t.every) >= 2 ? '<p class="cr-learn">'+ic('spark','xs')+'Dere pleier å gjøre dette hver '+s.learned+'. dag. <button class="linkbtn" data-act="care-every" data-v="'+esc(t.id)+'" data-n="'+s.learned+'">Bruk det</button></p>' : '')
+     + '<div class="chips"><button class="chip" data-act="care-done" data-v="'+esc(t.id)+'" data-d="1">Gjorde det i går</button><button class="chip" data-act="care-snooze" data-v="'+esc(t.id)+'">Ta det i morgen</button>'+(S.me ? '<button class="chip" data-act="care-ask" data-v="'+esc(t.id)+'">Spør '+esc(op)+'</button>' : '')+'<button class="chip" data-act="care-chore" data-v="'+esc(t.id)+'">Gjør til fast oppgave</button></div>'
+     + '<div class="cr-every"><span>Hvor ofte</span><div class="stepper"><button class="icon-btn sm" data-act="care-every" data-v="'+esc(t.id)+'" data-n="'+Math.max(1, t.every - (t.every > 14 ? 7 : 1))+'" aria-label="Oftere">'+ic('minus','xs')+'</button><b>'+(t.every===1 ? 'hver dag' : 'hver '+t.every+'. dag')+'</b><button class="icon-btn sm" data-act="care-every" data-v="'+esc(t.id)+'" data-n="'+(t.every + (t.every >= 14 ? 7 : 1))+'" aria-label="Sjeldnere">'+ic('plus','xs')+'</button></div></div>'
+     + '<button class="linkbtn muted" data-act="care-off" data-v="'+esc(t.id)+'">'+(t.custom ? 'Slett' : 'Skjul denne')+'</button></div>' : '')
+   + '</div>';
+}
+function careSheetHTML(){
+  const all = careAll(), p = careScore(all), order = {lenge:0, tide:1, snart:2, ukjent:3, fint:4};
+  const list = all.filter(t => !CR.room || t.room===CR.room).sort((a, b) => order[a.s.st] - order[b.s.st] || (b.s.ratio||0) - (a.s.ratio||0));
+  const hidden = careTasks().filter(t => t.off && !t.custom);
+  return '<div class="cr-top '+careTone(p)+'"><span class="cr-ring big">'+ringSVG(p || 0)+'<b>'+(p == null ? '–' : p)+'</b></span><div><h3 class="sh-t">Hjemmets tilstand</h3><p class="muted">Appen husker når ting sist ble gjort, fra oppgaver, ryddeøkter og det dere trykker her, og sier fra når det er på tide.</p></div></div>'
+   + careRoomsHTML(all)
+   + '<div class="chips cr-filter"><button class="chip'+(!CR.room ? ' on' : '')+'" data-act="care-room" data-v="">Alt</button>'+CARE_ROOMS.map(([k, l]) => all.some(t => t.room===k) ? '<button class="chip'+(CR.room===k ? ' on' : '')+'" data-act="care-room" data-v="'+k+'">'+esc(l)+'</button>' : '').join('')+'</div>'
+   + '<div class="cr-list">'+list.map(careRowHTML).join('')+'</div>'
+   + (CR.add ? '<div class="cr-add"><input id="cr-title" placeholder="For eksempel «Rense sluket»" value="'+esc(CR.title)+'" data-in="cr-f" data-f="title" maxlength="50"><div class="chips">'+CARE_ROOMS.map(([k, l]) => '<button class="chip'+(CR.room2===k || (!CR.room2 && k==='hele') ? ' on' : '')+'" data-act="cr-room2" data-v="'+k+'">'+esc(l)+'</button>').join('')+'</div><div class="chips">'+[[3,'Hver 3. dag'],[7,'Hver uke'],[14,'Annenhver uke'],[30,'Hver måned'],[90,'Hvert kvartal']].map(([n, l]) => '<button class="chip'+(CR.every===n ? ' on' : '')+'" data-act="cr-every2" data-v="'+n+'">'+l+'</button>').join('')+'</div><div class="row-btns"><button class="btn primary" data-act="cr-save">Legg til</button><button class="btn ghost" data-act="cr-add">Avbryt</button></div></div>'
+     : '<button class="btn small" data-act="cr-add">'+ic('plus','xs')+'Legg til noe eget</button>')
+   + (hidden.length ? '<p class="muted small" style="margin-top:14px">Skjult: '+hidden.map(t => '<button class="linkbtn" data-act="care-off" data-v="'+t.id+'">'+esc(t.title)+'</button>').join(', ')+'</p>' : '')
+   + '<label class="ukm-send"><input type="checkbox" data-ch="care-push"'+(lsGet('tospann.care.push')!=='off' ? ' checked' : '')+'> Varsle meg kl. 17.30 når noe har gått lenge</label>';
+}
+function careNudgeHTML(){
+  const due = careDue(); if (!due.length) return '';
+  const x = due[0], op = nameOf(other(S.me || 'a'));
+  if (lsGet('tospann.care.x')===today()+x.id) return '';
+  return '<section class="nudge hint care"><span class="nudge-ic">'+ic(CARE_ROOMS.find(r => r[0]===x.room)[2])+'</span><div><b>På tide: '+esc(x.title.toLowerCase())+'?</b><small>'+esc(x.past)+' for '+x.s.since+' dager siden'+(x.s.lastBy ? ' ('+esc(nameOf(x.s.lastBy))+')' : '')+'.'+(due.length > 1 ? ' '+(due.length - 1)+' andre ting er også på tide.' : '')+'</small><div class="row-btns"><button class="btn small primary" data-act="care-done" data-v="'+esc(x.id)+'">'+ic('check','xs')+'Gjort</button><button class="btn small" data-act="care-snooze" data-v="'+esc(x.id)+'">I morgen</button>'+(S.me ? '<button class="btn small" data-act="care-ask" data-v="'+esc(x.id)+'">Spør '+esc(op)+'</button>' : '')+(due.length > 1 ? '<button class="btn small ghost" data-act="care-open">Se alt</button>' : '')+'</div></div><button class="icon-btn sm" data-act="hint-x" data-k="tospann.care.x" data-v="'+esc(today()+x.id)+'" aria-label="Skjul">'+ic('x','xs')+'</button></section>';
+}
+async function careSet(id, part){ const cur = S.care.get('care_'+id); if (cur) return patch('care', 'care_'+id, part); return put('care', Object.assign({id:'care_'+id}, part)); }
+function careRefresh(){ if (SHEET==='care'){ const sh = $('#sheet-root .sheet'), y = sh ? sh.scrollTop : 0; setSheet(careSheetHTML()); if (sh) sh.scrollTop = y; } render(true); }
+Object.assign(ACT, {
+  'care-open': () => { CR.open = null; CR.room = null; CR.add = false; openSheet('care', careSheetHTML(), careSheetHTML); },
+  'care-room': el => { CR.room = el.dataset.v || null; if (SHEET!=='care'){ CR.open = null; openSheet('care', careSheetHTML(), careSheetHTML); } else setSheet(careSheetHTML()); },
+  'care-tog': el => { CR.open = CR.open===el.dataset.v ? null : el.dataset.v; setSheet(careSheetHTML()); },
+  'care-done': async el => {
+    if (!S.me){ openWho(); return; }
+    const t = careTasks().find(x => x.id===el.dataset.v); if (!t) return;
+    const d = el.dataset.d ? addDays(today(), -(+el.dataset.d)) : today();
+    const ch = !el.dataset.d && [...S.chores.values()].find(c => careMatch(t, c.title) && !(c.every===0 && c.lastDone));
+    if (ch){ await completeChore(ch.id, null, el); }
+    else { const pts = Math.max(3, Math.min(15, Math.round(t.every/2) + 3)); await put('completions', {id:uid(), choreId:null, title:t.title, by:S.me, points:pts, base:pts, care:t.id, date:d, at:new Date().toISOString()}); try { burstAt(el); fly(el, '+'+pts); } catch(e){} toast(t.title+' er registrert'+(d===today() ? '' : ' for i går')+' · +'+pts+' poeng'); }
+    if ((careDoc(t.id) || {}).snooze) await careSet(t.id, {snooze:null});
+    careRefresh();
+  },
+  'care-snooze': async el => { await careSet(el.dataset.v, {snooze:addDays(today(), 1)}); toast('Greit, vi minner om det i morgen'); careRefresh(); },
+  'care-ask': async el => { const t = careTasks().find(x => x.id===el.dataset.v); if (!t) return; const s = careState(t); const ok = await sendMessage('Kan du ta «'+t.title.toLowerCase()+'» i dag eller i morgen?'+(s.since != null ? ' Det er '+s.since+' dager siden sist.' : '')); if (ok){ await careSet(t.id, {snooze:addDays(today(), 1)}); toast('Sendt til '+nameOf(other(S.me))); careRefresh(); } },
+  'care-every': async el => { await careSet(el.dataset.v, {every:Math.max(1, Math.min(365, +el.dataset.n))}); careRefresh(); },
+  'care-off': async el => { const t = careTasks().find(x => x.id===el.dataset.v); if (!t) return; if (t.custom){ await del('care', 'care_'+t.id); } else await careSet(t.id, {off:!t.off}); CR.open = null; careRefresh(); },
+  'care-chore': async el => { const t = careTasks().find(x => x.id===el.dataset.v); if (!t) return; if ([...S.chores.values()].some(c => careMatch(t, c.title))){ toast('Det finnes allerede en oppgave for dette'); return; } await put('chores', {id:uid(), title:t.title, points:Math.max(3, Math.min(15, Math.round(t.every/2) + 3)), every:t.every, icon:'broom', assignee:'any', start:today(), created:Date.now()}); toast('«'+t.title+'» er nå en fast oppgave hver '+(t.every===1 ? 'dag' : t.every+'. dag')); careRefresh(); },
+  'cr-add': () => { CR.add = !CR.add; CR.title = ''; setSheet(careSheetHTML()); const i = $('#cr-title'); if (i) i.focus(); },
+  'cr-room2': el => { CR.room2 = el.dataset.v; setSheet(careSheetHTML()); },
+  'cr-every2': el => { CR.every = +el.dataset.v; setSheet(careSheetHTML()); },
+  'cr-save': async () => { const v = (CR.title || '').trim(); if (!v){ toast('Skriv hva det gjelder'); return; } const id = 'c'+uid().slice(-8); await put('care', {id:'care_'+id, custom:true, title:cap(v.slice(0, 50)), room:CR.room2 || 'hele', every:CR.every || 7, by:S.me, created:Date.now()}); CR.add = false; CR.title = ''; careRefresh(); },
+});
+Object.assign(IN, { 'cr-f': el => { CR[el.dataset.f] = el.value; } });
+Object.assign(CH, { 'care-push': el => { lsSet('tospann.care.push', el.checked ? 'on' : 'off'); try { remSync(); } catch(e){} } });
+{ const h0 = hubHTML; hubHTML = function(){ const h = h0(), i = h.indexOf('<div class="tiles"'); const c = careHubHTML(); return i < 0 ? h + c : h.slice(0, i) + c + h.slice(i); }; }
+
+/* ======================= Ferie og turer ======================= */
+const TRIP_E = ['✈️','🏖️','🏔️','⛺','🚗','🏙️','⛷️','🚢'];
+const TR = {id:null, edit:false, f:{}};
+function tripList(){ return [...S.trips.values()].filter(t => !t.deleted && t.from).sort((a, b) => a.from.localeCompare(b.from)); }
+function tripNext(){ const t = today(); return tripList().find(x => (x.to || x.from) >= t) || null; }
+function tripSpent(tr){ let s = 0; for (const e of S.expenses.values()) if (!e.settle && (e.trip===tr.id || (!e.trip && e.cat==='reise' && e.date >= tr.from && e.date <= (tr.to || tr.from)))) s += +e.amount || 0; return Math.round(s); }
+function tripPack(tr){ const p = tr.pack && S.packlists ? S.packlists.get(tr.pack) : null; if (!p) return null; const it = p.items || []; return {p, n:it.length, d:it.filter(x => x.done).length}; }
+function tripSave(tr){ return [...S.savings.values()].find(s => s.trip===tr.id) || null; }
+function tripLine(tr){ const t = today(), n = diffDays(t, tr.from), len = diffDays(tr.from, tr.to || tr.from) + 1; if (n > 0) return n===1 ? 'I morgen!' : 'Om '+n+' dager'; if ((tr.to || tr.from) >= t) return 'Dag '+(diffDays(tr.from, t) + 1)+' av '+len; return 'Ferdig'; }
+function tripCardHTML(tr, big){
+  const pk = tripPack(tr), sp = tripSpent(tr), b = +tr.budget || 0, len = diffDays(tr.from, tr.to || tr.from) + 1;
+  return '<button class="tr-card'+(big ? ' big' : '')+'" data-act="trip-open" data-id="'+esc(tr.id)+'"><span class="tr-e">'+esc(tr.e || '✈️')+'</span><span class="tr-m"><span class="eyebrow">'+esc(tripLine(tr))+'</span><b>'+esc(tr.name)+'</b><small>'+esc(fmtShort(tr.from))+(tr.to && tr.to!==tr.from ? ' – '+esc(fmtShort(tr.to)) : '')+' · '+len+(len===1 ? ' dag' : ' dager')+(pk ? ' · '+pk.d+'/'+pk.n+' pakket' : '')+(b ? ' · '+kr(sp)+' av '+kr(b) : '')+'</small></span>'+ic('chevR','sm')+'</button>';
+}
+function tripTodayHTML(){
+  const tr = tripNext(); if (!tr) return '';
+  const n = diffDays(today(), tr.from); if (n > 60) return '';
+  if (lsGet('tospann.trip.x')===tr.id+today()) return '';
+  return '<div class="tr-today">'+tripCardHTML(tr)+'</div>';
+}
+function tripsSheetHTML(){
+  const t = today(), list = tripList(), up = list.filter(x => (x.to || x.from) >= t), past = list.filter(x => (x.to || x.from) < t).reverse();
+  return SECT('Ferie og turer', 'Nedtelling, pakkeliste og budsjett for hver tur, samlet på ett sted.')
+   + (up.length ? '<div class="tr-list">'+up.map(x => tripCardHTML(x, true)).join('')+'</div>' : '<div class="ukm-box"><b>Ingen turer planlagt</b><small>Legg inn neste ferie, så teller appen ned, lager pakkeliste og holder styr på budsjettet.</small></div>')
+   + '<button class="btn primary" data-act="trip-new">'+ic('plus','sm')+'Ny tur</button>'
+   + (past.length ? '<h4 class="v19-sub">Tidligere turer</h4><div class="tr-list">'+past.slice(0, 6).map(x => tripCardHTML(x)).join('')+'</div>' : '');
+}
+function tripFormHTML(){
+  const f = TR.f;
+  return SECT(TR.id ? 'Endre tur' : 'Ny tur')
+   + '<div class="tr-form"><div class="chips">'+TRIP_E.map(e => '<button class="chip emo'+(f.e===e ? ' on' : '')+'" data-act="trip-f" data-f="e" data-v="'+e+'">'+e+'</button>').join('')+'</div>'
+   + '<label class="fld"><span>Hvor skal dere?</span><input id="tr-name" data-in="trip-in" data-f="name" value="'+esc(f.name || '')+'" placeholder="For eksempel Gran Canaria" maxlength="50"></label>'
+   + '<div class="fld2"><label class="fld"><span>Fra</span><input type="date" data-in="trip-in" data-f="from" value="'+esc(f.from || '')+'"></label><label class="fld"><span>Til</span><input type="date" data-in="trip-in" data-f="to" value="'+esc(f.to || '')+'"></label></div>'
+   + '<label class="fld"><span>Budsjett for turen (kr)</span><input type="number" inputmode="numeric" data-in="trip-in" data-f="budget" value="'+esc(f.budget || '')+'" placeholder="15000"></label>'
+   + (TR.id ? '' : '<div class="fld"><span>Pakkeliste</span><div class="chips">'+PK_TPL.map((p, i) => '<button class="chip'+(f.tpl===i ? ' on' : '')+'" data-act="trip-f" data-f="tpl" data-v="'+i+'">'+p[0]+' '+esc(p[1])+'</button>').join('')+'<button class="chip'+(f.tpl===-1 ? ' on' : '')+'" data-act="trip-f" data-f="tpl" data-v="-1">Ingen</button></div></div>'
+     + '<label class="ukm-send"><input type="checkbox" id="tr-cal" checked> Legg avreise og hjemreise i kalenderen</label><label class="ukm-send"><input type="checkbox" id="tr-sav"> Lag et sparemål for turen</label>')
+   + '<div class="row-btns"><button class="btn primary" data-act="trip-save">'+(TR.id ? 'Lagre' : 'Lag turen')+'</button><button class="btn ghost" data-act="trip-cancel">Avbryt</button></div></div>';
+}
+function tripSheetHTML(){
+  const tr = S.trips.get(TR.id); if (!tr) return '<p class="muted">Fant ikke turen.</p>';
+  if (TR.edit) return tripFormHTML();
+  const t = today(), n = diffDays(t, tr.from), len = diffDays(tr.from, tr.to || tr.from) + 1, b = +tr.budget || 0, sp = tripSpent(tr), pk = tripPack(tr), sv = tripSave(tr);
+  const svd = sv ? (sv.deposits || []).reduce((a, d) => a + (+d.amt || +d.amount || 0), 0) : 0;
+  const exps = [...S.expenses.values()].filter(e => e.trip===tr.id).sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+  return '<div class="tr-hero"><span class="tr-e big">'+esc(tr.e || '✈️')+'</span><div><span class="eyebrow">'+esc(tripLine(tr))+'</span><h3 class="sh-t">'+esc(tr.name)+'</h3><p class="muted">'+esc(cap(fmtDay(tr.from)))+(tr.to && tr.to!==tr.from ? ' – '+esc(fmtDay(tr.to)) : '')+' · '+len+(len===1 ? ' dag' : ' dager')+'</p></div></div>'
+   + (n > 0 ? '<div class="tr-count"><b>'+n+'</b><span>'+(n===1 ? 'dag' : 'dager')+' igjen</span></div>' : '')
+   + '<div class="tr-grid">'
+   + '<button class="tr-box" data-act="'+(pk ? 'pk-open' : 'trip-pack')+'"'+(pk ? ' data-id="'+esc(pk.p.id)+'"' : '')+'><span class="eyebrow">'+ic('list','xs')+'Pakkeliste</span>'+(pk ? '<b>'+pk.d+' av '+pk.n+'</b><span class="cr-bar"><i style="--w:'+(pk.n ? Math.round(pk.d/pk.n*100) : 0)+'%"></i></span>' : '<b>Lag liste</b>')+'</button>'
+   + '<div class="tr-box"><span class="eyebrow">'+ic('wallet','xs')+'Budsjett</span>'+(b ? '<b>'+kr(sp)+' <small>av '+kr(b)+'</small></b><span class="cr-bar '+(sp > b ? 'over' : '')+'"><i style="--w:'+Math.min(100, Math.round(sp/b*100))+'%"></i></span><small>'+(sp <= b ? kr(Math.round((b - sp)/Math.max(1, n > 0 ? len : diffDays(t, tr.to || tr.from) + 1)))+' per dag igjen' : kr(sp - b)+' over')+'</small>' : '<b>'+kr(sp)+'</b><small>brukt</small>')+'</div>'
+   + (sv ? '<button class="tr-box" data-act="sv-open" data-id="'+esc(sv.id)+'"><span class="eyebrow">'+ic('spark','xs')+'Spart</span><b>'+kr(svd)+' <small>av '+kr(+sv.target || 0)+'</small></b><span class="cr-bar"><i style="--w:'+(+sv.target ? Math.min(100, Math.round(svd/+sv.target*100)) : 0)+'%"></i></span></button>' : (b ? '<button class="tr-box" data-act="trip-sav"><span class="eyebrow">'+ic('spark','xs')+'Sparing</span><b>Lag sparemål</b><small>'+(n > 30 ? kr(Math.ceil(b/Math.max(1, Math.round(n/30))))+' i måneden' : 'Spar opp '+kr(b))+'</small></button>' : ''))
+   + '</div>'
+   + '<h4 class="v19-sub">Utgifter på turen</h4><div class="tr-exp-add"><input id="tr-amt" type="number" inputmode="decimal" placeholder="Beløp"><input id="tr-txt" placeholder="Hva (middag, taxi …)" maxlength="40"><button class="btn small primary" data-act="trip-exp">'+ic('plus','xs')+'Legg til</button></div>'
+   + (exps.length ? '<div class="tr-exps">'+exps.slice(0, 12).map(e => '<div><span>'+esc(e.title)+'<small>'+esc(relDay(e.date))+' · '+esc(nameOf(e.paidBy))+'</small></span><b>'+kr(e.amount)+'</b></div>').join('')+'</div>' : '<p class="muted small">Utgifter dere legger inn her, telles mot budsjettet og havner i det felles regnskapet.</p>')
+   + '<div class="sheet-acts"><button class="btn" data-act="trip-edit">'+ic('sliders','sm')+'Endre</button><button class="btn danger" data-act="trip-del">Slett turen</button></div>';
+}
+Object.assign(ACT, {
+  'trips-open': () => openSheet('trips', tripsSheetHTML(), tripsSheetHTML),
+  'trip-open': el => { TR.id = el.dataset.id; TR.edit = false; openSheet('trip', tripSheetHTML(), tripSheetHTML); },
+  'trip-new': () => { TR.id = null; TR.edit = true; TR.f = {e:'✈️', tpl:1, from:addDays(today(), 30), to:addDays(today(), 37)}; openSheet('tripnew', tripFormHTML()); },
+  'trip-edit': () => { const tr = S.trips.get(TR.id); if (!tr) return; TR.edit = true; TR.f = {e:tr.e, name:tr.name, from:tr.from, to:tr.to, budget:tr.budget || ''}; setSheet(tripFormHTML()); },
+  'trip-cancel': () => { if (TR.id){ TR.edit = false; setSheet(tripSheetHTML()); } else closeSheet(true); },
+  'trip-f': el => { TR.f[el.dataset.f] = el.dataset.f==='tpl' ? +el.dataset.v : el.dataset.v; setSheet(tripFormHTML()); },
+  'trip-save': async () => {
+    const f = TR.f, name = (f.name || '').trim(); if (!name){ toast('Skriv hvor dere skal'); return; } if (!f.from){ toast('Velg når turen starter'); return; }
+    const to = f.to && f.to >= f.from ? f.to : f.from, budget = Math.max(0, Math.round(+f.budget || 0));
+    if (TR.id){ await patch('trips', TR.id, {name:name.slice(0, 50), e:f.e || '✈️', from:f.from, to, budget}); TR.edit = false; setSheet(tripSheetHTML()); return; }
+    if (!S.me){ openWho(); return; }
+    const id = uid(), doc = {id, name:name.slice(0, 50), e:f.e || '✈️', from:f.from, to, budget, by:S.me, created:Date.now()};
+    if (f.tpl != null && f.tpl >= 0 && PK_TPL[f.tpl]){ const p = PK_TPL[f.tpl], pid = uid(); await put('packlists', {id:pid, e:f.e || p[0], title:'Pakkeliste · '+name.slice(0, 40), items:p[2].map(x => ({t:x, done:false})), by:S.me, created:Date.now(), trip:id}); doc.pack = pid; }
+    const cal = $('#tr-cal'), sav = $('#tr-sav');
+    if (cal && cal.checked){ const both = members().map(m => m.id); await put('events', {id:uid(), title:(f.e || '✈️')+' '+name.slice(0, 40)+' – avreise', date:f.from, startMin:0, endMin:1440, allDay:true, who:both, kind:'reise', trip:id, by:S.me, created:Date.now()}); if (to !== f.from) await put('events', {id:uid(), title:'Hjem fra '+name.slice(0, 40), date:to, startMin:0, endMin:1440, allDay:true, who:both, kind:'reise', trip:id, by:S.me, created:Date.now()}); }
+    if (sav && sav.checked && budget) await put('savings', {id:uid(), name:name.slice(0, 50), emoji:f.e || '✈️', target:budget, due:f.from, by:S.me, created:Date.now(), deposits:[], trip:id});
+    await put('trips', doc); TR.id = id; TR.edit = false; closeSheet(true); openSheet('trip', tripSheetHTML(), tripSheetHTML); confetti(); toast('Turen er lagt inn. God planlegging!');
+  },
+  'trip-pack': async () => { const tr = S.trips.get(TR.id); if (!tr) return; const p = PK_TPL[1], pid = uid(); await put('packlists', {id:pid, e:tr.e || p[0], title:'Pakkeliste · '+tr.name, items:p[2].map(x => ({t:x, done:false})), by:S.me, created:Date.now(), trip:tr.id}); await patch('trips', tr.id, {pack:pid}); PL2.id = pid; openSheet('pk', pkSheetHTML(), pkSheetHTML); },
+  'trip-sav': async () => { const tr = S.trips.get(TR.id); if (!tr || !+tr.budget) return; await put('savings', {id:uid(), name:tr.name, emoji:tr.e || '✈️', target:+tr.budget, due:tr.from, by:S.me, created:Date.now(), deposits:[], trip:tr.id}); toast('Sparemålet er laget'); setSheet(tripSheetHTML()); },
+  'trip-exp': async () => { const tr = S.trips.get(TR.id), a = $('#tr-amt'), x = $('#tr-txt'), amt = a ? +String(a.value).replace(',', '.') : 0; if (!tr || !(amt > 0)){ toast('Skriv inn et beløp'); return; } if (!S.me){ openWho(); return; } await put('expenses', {id:uid(), title:((x && x.value.trim()) || tr.name).slice(0, 60), amount:Math.round(amt*100)/100, paidBy:S.me, shareA:.5, date:today() < tr.from ? today() : today() > (tr.to || tr.from) ? (tr.to || tr.from) : today(), at:new Date().toISOString(), by:S.me, trip:tr.id, cat:'reise'}); toast(kr(amt)+' lagt til'); setSheet(tripSheetHTML()); },
+  'trip-del': async el => { if (!armed(el, 'Trykk igjen for å slette')) return; await del('trips', TR.id); closeSheet(true); toast('Turen er slettet'); },
+});
+Object.assign(IN, { 'trip-in': el => { TR.f[el.dataset.f] = el.value; } });
+
+/* ======================= Budsjett og økonomi ======================= */
+const BCATS = [
+  ['mat','Mat og dagligvarer','cart',['rema','kiwi','coop','meny','extra','bunnpris','joker','spar','dagligvar','mat ','matbutikk','handlet','oda']],
+  ['ute','Restaurant og takeaway','pot',['restaurant','pizza','sushi','burger','kafe','café','takeaway','foodora','wolt','mcdonald','kebab','middag ute','lunsj']],
+  ['hjem','Hjem og husholdning','home',['ikea','jysk','clas','biltema','maling','jernia','møbel','vaskemiddel','husholdning','strøm','internett']],
+  ['barn','Barn','users',['barnehage','sfo','bleie','leke','barn']],
+  ['transport','Transport','car',['bensin','diesel','lading','parkering','bom','ruter','tog','buss','taxi','uber','circle k','esso','shell','uno x','verksted','dekk']],
+  ['reise','Reise og ferie','globe',['fly','hotell','ferie','airbnb','norwegian','sas','widerøe','reise','hytte']],
+  ['fritid','Fritid og gaver','gift',['kino','gave','konsert','trening','bok','spill','netflix','spotify','frisør']],
+  ['annet','Annet','wallet',[]],
+];
+const BG = {ym:null, open:null};
+function bgCatOf(e){ if (e.cat && BCATS.some(c => c[0]===e.cat)) return e.cat; if (e.trip) return 'reise'; const n = ' '+normT(e.title)+' '; for (const c of BCATS) if (c[3].some(k => n.includes(k.includes(' ') ? k : k))) return c[0]; return 'annet'; }
+function bgDoc(){ return S.budgets.get('b_main') || {id:'b_main', cats:{}}; }
+function bgMonth(ym){ const by = {}; BCATS.forEach(c => by[c[0]] = {sum:0, list:[]}); for (const e of S.expenses.values()) if (!e.settle && (e.date || '').slice(0, 7)===ym){ const k = bgCatOf(e); by[k].sum += +e.amount || 0; by[k].list.push(e); } return by; }
+function bgBillsMonth(ym){ let s = 0; for (const b of S.bills.values()) if (!b.ended) s += +b.amount || 0; return Math.round(s); }
+function bgSheetHTML(){
+  const t = today(), ym = BG.ym || t.slice(0, 7), by = bgMonth(ym), lim = bgDoc().cats || {}, d = toDate(ym+'-01');
+  const tot = Object.values(by).reduce((a, x) => a + x.sum, 0), totLim = BCATS.reduce((a, c) => a + (+lim[c[0]] || 0), 0), bills = bgBillsMonth(ym);
+  const dim = new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate(), dayN = ym===t.slice(0, 7) ? +t.slice(8) : dim, pace = dayN/dim;
+  const prevYm = (() => { const x = new Date(d.getFullYear(), d.getMonth() - 1, 1); return x.getFullYear()+'-'+pad(x.getMonth() + 1); })(), nextYm = (() => { const x = new Date(d.getFullYear(), d.getMonth() + 1, 1); return x.getFullYear()+'-'+pad(x.getMonth() + 1); })();
+  return '<div class="uk-h"><button class="icon-btn" data-act="bg-ym" data-v="'+prevYm+'" aria-label="Forrige måned">'+ic('chevL','sm')+'</button><div><h3 class="sh-t">Budsjett</h3><p class="muted">'+esc(cap(MONTHS[d.getMonth()]))+' '+d.getFullYear()+'</p></div><button class="icon-btn" data-act="bg-ym" data-v="'+nextYm+'" aria-label="Neste måned"'+(ym >= t.slice(0, 7) ? ' disabled' : '')+'>'+ic('chevR','sm')+'</button></div>'
+   + '<div class="bg-top"><div><span class="eyebrow">Brukt</span><b>'+kr(tot)+'</b>'+(totLim ? '<small>av '+kr(totLim)+' · '+(tot <= totLim*pace + 1 ? 'i rute' : kr(tot - totLim*pace)+' foran planen')+'</small>' : '<small>Sett grenser under for å følge med</small>')+'</div><div><span class="eyebrow">Faste regninger</span><b>'+kr(bills)+'</b><small>per måned</small></div></div>'
+   + (totLim ? '<div class="bg-bar"><i style="--w:'+Math.min(100, Math.round(tot/totLim*100))+'%"></i><em style="--p:'+Math.round(pace*100)+'%"></em></div>' : '')
+   + '<div class="bg-cats">'+BCATS.map(([k, l, i]) => { const x = by[k], L = +lim[k] || 0, over = L && x.sum > L, ahead = L && !over && x.sum > L*pace*1.15; if (!x.sum && !L && k==='annet') return '';
+       return '<div class="bg-c'+(over ? ' over' : ahead ? ' ahead' : '')+(BG.open===k ? ' open' : '')+'"><button class="bg-ch" data-act="bg-tog" data-v="'+k+'"><span class="bg-ic">'+ic(i,'sm')+'</span><span class="bg-m"><b>'+esc(l)+'</b><small>'+kr(x.sum)+(L ? ' av '+kr(L) : '')+(x.list.length ? ' · '+x.list.length+(x.list.length===1 ? ' kjøp' : ' kjøp') : '')+'</small></span>'+(L ? '<span class="bg-pct">'+Math.round(x.sum/L*100)+' %</span>' : '')+'</button>'
+        + (L ? '<span class="cr-bar"><i style="--w:'+Math.min(100, Math.round(x.sum/L*100))+'%"></i></span>' : '')
+        + (BG.open===k ? '<div class="bg-more"><label class="fld"><span>Grense per måned (kr)</span><input type="number" inputmode="numeric" value="'+(L || '')+'" placeholder="Ingen grense" data-ch="bg-lim" data-k="'+k+'"></label>'
+          + (x.list.length ? '<div class="tr-exps">'+x.list.sort((a, b) => (b.amount||0) - (a.amount||0)).slice(0, 8).map(e => '<div><span>'+esc(e.title)+'<small>'+esc(relDay(e.date))+' · '+esc(nameOf(e.paidBy))+'</small></span><b>'+kr(e.amount)+'</b><select data-ch="bg-cat" data-id="'+esc(e.id)+'" aria-label="Kategori">'+BCATS.map(c => '<option value="'+c[0]+'"'+(c[0]===k ? ' selected' : '')+'>'+esc(c[1])+'</option>').join('')+'</select></div>').join('')+'</div>' : '<p class="muted small">Ingen kjøp i denne kategorien.</p>')+'</div>' : '')+'</div>'; }).join('')+'</div>'
+   + '<p class="muted small">Kategorien gjettes ut fra teksten på utgiften. Åpne en kategori for å flytte et kjøp eller sette en grense.</p>'
+   + '<div class="hv-box"><span class="hv-ic">'+ic('sync','sm')+'</span><div><b>Hvelv</b><small>Send utgifter, regninger, sparemål, budsjett og turer til Hvelv, eller hent kjøp fra Hvelv hit.</small><div class="row-btns"><button class="btn small" data-act="hv-export">'+ic('upload','xs')+'Send til Hvelv</button><label class="btn small">'+ic('download','xs')+'Hent fra Hvelv<input type="file" accept="application/json,.json" data-ch="hv-import" hidden></label></div></div></div>';
+}
+function hvelvJSON(){
+  const ms = members(), nm = id => nameOf(id);
+  return JSON.stringify({format:'tospann-okonomi', versjon:1, app:'Tospann', eksportert:new Date().toISOString(), valuta:'NOK', husstand:ms.map(m => ({id:m.id, navn:m.name})),
+    utgifter:[...S.expenses.values()].filter(e => !e.settle).map(e => ({id:'tospann_'+e.id, dato:e.date, belop:+e.amount || 0, tekst:e.title, kategori:bgCatOf(e), betaltAv:nm(e.paidBy), andel:{[ms[0].name]:e.shareA==null ? .5 : +e.shareA, [ms[1].name]:1 - (e.shareA==null ? .5 : +e.shareA)}, tur:e.trip ? (S.trips.get(e.trip) || {}).name || null : null})),
+    regninger:[...S.bills.values()].map(b => ({id:'tospann_'+b.id, navn:b.name, belop:+b.amount || 0, forfallsdag:+b.day || 1, hvem:whoArr(b.who).map(nm)})),
+    sparemal:[...S.savings.values()].map(s => ({id:'tospann_'+s.id, navn:s.name, mal:+s.target || 0, frist:s.due || null, spart:(s.deposits || []).reduce((a, d) => a + (+d.amt || +d.amount || 0), 0)})),
+    budsjett:Object.entries(bgDoc().cats || {}).filter(x => +x[1]).map(([k, v]) => ({kategori:k, navn:(BCATS.find(c => c[0]===k) || [k, k])[1], grense:+v})),
+    turer:tripList().map(t => ({id:'tospann_'+t.id, navn:t.name, fra:t.from, til:t.to, budsjett:+t.budget || 0, brukt:tripSpent(t)})),
+  }, null, 2);
+}
+async function hvelvImport(txt){
+  const d = JSON.parse(txt), rows = d.transaksjoner || d.transactions || d.utgifter || d.expenses || [];
+  if (!Array.isArray(rows) || !rows.length) throw new Error('Fant ingen kjøp i filen');
+  const ms = members(), me = S.me || ms[0].id, isA = me===ms[0].id; let n = 0, skip = 0;
+  for (const r of rows){
+    const rid = String(r.id || r.uuid || ''), date = String(r.dato || r.date || '').slice(0, 10), amt = Math.abs(+String(r.belop != null ? r.belop : r.beløp != null ? r.beløp : r.amount != null ? r.amount : 0).replace(',', '.'));
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !(amt > 0) || /^tospann_/.test(rid)) { skip++; continue; }
+    if ((r.type && /inn|income|inntekt/i.test(r.type)) || (+r.belop > 0 && r.retning==='inn')) { skip++; continue; }
+    const id = 'hv_'+(rid || (date+'_'+amt+'_'+normT(r.tekst || r.text || r.title || '')).replace(/\s/g, '').slice(0, 40));
+    if (S.expenses.has(id)) { skip++; continue; }
+    const cat = String(r.kategori || r.category || '').toLowerCase(), ck = (BCATS.find(c => c[0]===cat || normT(c[1])===normT(cat)) || [null])[0];
+    await put('expenses', {id, title:String(r.tekst || r.text || r.title || r.beskrivelse || 'Fra Hvelv').slice(0, 60), amount:Math.round(amt*100)/100, paidBy:me, shareA:isA ? 1 : 0, date, at:new Date().toISOString(), by:me, src:'hvelv', cat:ck || undefined});
+    n++;
+  }
+  return {n, skip};
+}
+Object.assign(ACT, {
+  'bg-open': () => { BG.ym = today().slice(0, 7); BG.open = null; openSheet('budget', bgSheetHTML(), bgSheetHTML); },
+  'bg-ym': el => { BG.ym = el.dataset.v; setSheet(bgSheetHTML()); },
+  'bg-tog': el => { BG.open = BG.open===el.dataset.v ? null : el.dataset.v; setSheet(bgSheetHTML()); },
+  'hv-export': async () => { await saveOut('tospann-til-hvelv-'+today()+'.json', 'application/json', {text:hvelvJSON(), share:true, shareText:'Økonomien vår fra Tospann'}); },
+});
+Object.assign(CH, {
+  'bg-lim': async el => { const d = bgDoc(), cats = Object.assign({}, d.cats || {}, {[el.dataset.k]:Math.max(0, Math.round(+el.value || 0))}); await put('budgets', {id:'b_main', cats, by:S.me, at:new Date().toISOString()}); setSheet(bgSheetHTML()); },
+  'bg-cat': async el => { await patch('expenses', el.dataset.id, {cat:el.value}); setSheet(bgSheetHTML()); },
+  'hv-import': el => { const f = el.files && el.files[0]; if (!f) return; const rd = new FileReader(); rd.onload = async () => { try { const r = await hvelvImport(rd.result); toast(r.n+' kjøp hentet fra Hvelv'+(r.skip ? ' · '+r.skip+' hoppet over' : '')); setSheet(bgSheetHTML()); } catch(e){ toast(e.message || 'Klarte ikke å lese filen'); } }; rd.readAsText(f); },
+});
+function bgMiniHTML(){
+  const t = today(), ym = t.slice(0, 7), by = bgMonth(ym), lim = bgDoc().cats || {}, tot = Object.values(by).reduce((a, x) => a + x.sum, 0), totLim = BCATS.reduce((a, c) => a + (+lim[c[0]] || 0), 0);
+  const over = BCATS.filter(c => +lim[c[0]] && by[c[0]].sum > +lim[c[0]]);
+  return '<button class="bg-mini" data-act="bg-open"><span class="bg-ic">'+ic('wallet','sm')+'</span><span class="bg-m"><span class="eyebrow">Budsjett · '+esc(MONTHS[toDate(t).getMonth()])+'</span><b>'+kr(tot)+(totLim ? ' av '+kr(totLim) : ' brukt')+'</b><small>'+(over.length ? esc(over.map(c => c[1]).join(', '))+' er over grensen' : totLim ? 'Alt innenfor grensene' : 'Sett grenser per kategori')+'</small></span>'+ic('chevR','sm')+'</button>';
+}
+{ const m0 = homeMoney; homeMoney = function(){ return bgMiniHTML() + m0(); }; }
+
+/* ======================= Ukemøtet: fortelling, varsel og sammen ======================= */
+function ukmStory(){
+  const r = ukmRange(), [a, b] = ukmPrevRange(r), ms = members(); if (ms.length < 2) return '';
+  const comps = [...S.completions.values()].filter(c => c.date >= a && c.date <= b), cnt = ms.map(m => comps.filter(c => c.by===m.id).length), pts = ms.map(m => comps.filter(c => c.by===m.id).reduce((x, y) => x + (y.points||0), 0));
+  const parts = [];
+  if (cnt[0] + cnt[1]){ const hi = pts[0] >= pts[1] ? 0 : 1, share = (pts[0] + pts[1]) ? pts[hi]/(pts[0] + pts[1]) : .5;
+    parts.push(share > .62 ? ms[hi].name+' dro mest av lasset hjemme ('+cnt[hi]+' oppgaver mot '+cnt[1-hi]+'). Kanskje '+ms[1-hi].name+' kan ta litt ekstra nå?' : 'Dere delte husarbeidet fint, '+cnt[0]+' mot '+cnt[1]+' oppgaver.'); }
+  else parts.push('Ingen oppgaver ble registrert, så her er det rom for en liten ryddeøkt.');
+  const meals = []; for (let d = a; d <= b; d = addDays(d, 1)){ const m = mealOn(d); if (m) meals.push(m.title.toLowerCase()); }
+  if (meals.length) parts.push('På middagsbordet: '+joinOg([...new Set(meals)].slice(0, 3))+(meals.length > 3 ? ' og mer' : '')+'.');
+  const tog = []; for (let d = a; d <= b; d = addDays(d, 1)) for (const o of eventsNP(d)) if (!o.cont && !o.ev.pseudo && o.ev.kind!=='jobb' && (o.ev.who||[]).length >= 2) tog.push(o.ev.title.toLowerCase());
+  parts.push(tog.length ? 'Sammen fikk dere til '+joinOg([...new Set(tog)].slice(0, 2))+'.' : 'Dere hadde ingenting sammen i kalenderen – det kan vi gjøre noe med.');
+  const due = careDue(); if (due.length) parts.push(cap(joinOg(due.slice(0, 2).map(x => x.title.toLowerCase())))+' begynner å bli på tide.');
+  let busy = null; for (const d of r.days){ const n = eventsNP(d).filter(o => !o.ev.pseudo && !o.cont).length; if (!busy || n > busy[1]) busy = [d, n]; }
+  if (busy && busy[1] >= 3) parts.push((r.next ? 'Neste uke' : 'Resten av uka')+' er travlest på '+DAYS[wdIdx(busy[0])]+'.');
+  return parts.join(' ');
+}
+function ukmLiveDoc(){ return S.ukm.get('ukm_'+ukmRange().ws) || null; }
+function ukmPartnerLive(){ const d = ukmLiveDoc(); if (!d || !S.me) return null; const op = other(S.me), at = d.at && d.at[op]; if (!at || Date.now() - at > 15*60000) return null; return {id:op, step:(d.step || {})[op] || 0, done:!!(d.done || {})[op]}; }
+async function ukmPing(){ if (!S.me) return; const r = ukmRange(), id = 'ukm_'+r.ws, cur = S.ukm.get(id); const step = Object.assign({}, cur && cur.step, {[S.me]:UKM.step}), at = Object.assign({}, cur && cur.at, {[S.me]:Date.now()}); try { if (cur) await patch('ukm', id, {step, at}); else await put('ukm', {id, ws:r.ws, step, at, done:{}}); } catch(e){} }
+{ const h0 = ukmHTML; ukmHTML = function(){
+  let h = h0();
+  const pl = ukmPartnerLive();
+  if (pl){ const bar = '<div class="ukm-live p-'+pl.id+'"><span class="av p-'+pl.id+'">'+esc(initial(nameOf(pl.id)))+'</span><span>'+esc(nameOf(pl.id))+(pl.done ? ' er ferdig med ukemøtet' : ' er med nå · på «'+esc(UKM_STEPS[pl.step] || '')+'»')+'</span>'+(!pl.done && pl.step !== UKM.step ? '<button class="btn small" data-act="ukm-go" data-v="'+pl.step+'">Bli med dit</button>' : '<i class="ukm-pulse"></i>')+'</div>'; h = h.replace('<div class="ukm-b">', bar+'<div class="ukm-b">'); }
+  if (UKM.step===0){ const st = ukmStory(); if (st) h = h.replace('<p class="muted small">Si én ting', '<blockquote class="ukm-story">'+ic('spark','xs')+'<span>'+esc(st)+'</span></blockquote><p class="muted small">Si én ting'); }
+  if (UKM.step===3){ const r = ukmRange(), soon = careAll().filter(t => t.s.since != null && t.s.since + diffDays(r.t, r.end) >= t.every && ![...S.chores.values()].some(c => careMatch(t, c.title) && !(c.every===0 && c.lastDone)));
+    if (soon.length) h = h.replace('<div class="ukm-nav">', '<div class="ukm-box"><b>'+ic('broom','xs')+'Blir på tide i løpet av uka</b><small>'+esc(soon.slice(0, 6).map(t => t.title+' ('+dagerTxt(t.s.since)+')').join(', '))+'</small><button class="btn small" data-act="ukm-care">'+ic('plus','xs')+'Gjør dem til oppgaver denne uka</button><small class="muted">Etterpå kan dere fordele dem rettferdig.</small></div><div class="ukm-nav">'); }
+  return h; }; }
+{ const go0 = ACT['ukm-go'], op0 = ACT['ukm-open'], fin0 = ACT['ukm-finish'];
+  ACT['ukm-go'] = el => { go0(el); ukmPing(); };
+  ACT['ukm-open'] = el => { op0(el); ukmPing(); };
+  ACT['ukm-finish'] = async el => { const r = ukmRange(), id = 'ukm_'+r.ws, cur = S.ukm.get(id); if (S.me){ try { if (cur) await patch('ukm', id, {done:Object.assign({}, cur.done, {[S.me]:true})}); else await put('ukm', {id, ws:r.ws, step:{}, at:{}, done:{[S.me]:true}}); } catch(e){} } return fin0(el); };
+  ACT['ukm-care'] = async () => { const r = ukmRange(), soon = careAll().filter(t => t.s.since != null && t.s.since + diffDays(r.t, r.end) >= t.every && ![...S.chores.values()].some(c => careMatch(t, c.title) && !(c.every===0 && c.lastDone))); for (const t of soon.slice(0, 6)) await put('chores', {id:uid(), title:t.title, points:Math.max(3, Math.min(15, Math.round(t.every/2) + 3)), every:0, icon:'broom', assignee:'any', start:r.start, created:Date.now()}); toast(soon.length+' oppgaver lagt til'); if (SHEET==='ukm') setSheet(ukmHTML()); };
+}
+{ const sh0 = smartHintsHTML; smartHintsHTML = function(){
+  let h = sh0();
+  const pl = ukmPartnerLive();
+  if (pl && !pl.done && SHEET!=='ukm' && !ukmDone()) h = '<section class="nudge hint live"><span class="nudge-ic">'+ic('users')+'</span><div><b>'+esc(nameOf(pl.id))+' har startet ukemøtet</b><small>Er på «'+esc(UKM_STEPS[pl.step] || '')+'». Bli med, så ser dere det samme.</small><div class="row-btns"><button class="btn small primary" data-act="ukm-join" data-v="'+pl.step+'">Bli med</button></div></div></section>' + h;
+  return careNudgeHTML() + h; }; }
+ACT['ukm-join'] = el => { UKM.step = +el.dataset.v || 0; openSheet('ukm', ukmHTML(), ukmHTML); ukmPing(); };
+{ const r0 = reminders; reminders = function(){
+  const out = r0(); try {
+    const t = today(), me = S.me; if (!me) return out;
+    for (let i=0; i<8; i++){ const d = addDays(t, i); if (wdIdx(d)===6){ const ws = addDays(weekStart(d), 7); if (lsGet('tospann.ukm.'+ws)!=='1') out.push({id:'ukm-'+ws, at:remAt(d, 19*60), title:'Tid for ukemøtet?', body:'Fem minutter sammen: kalender, middager og husarbeid for neste uke.', route:'#/i-dag'}); break; } }
+    if (lsGet('tospann.care.push')!=='off'){ const lg = careAll().filter(x => x.s.ratio != null && x.s.ratio >= 1.5 && !(x.snooze && x.snooze > t)); if (lg.length) out.push({id:'care-'+t, at:remAt(t, 17*60 + 30), title:'På tide: '+lg[0].title.toLowerCase(), body:lg[0].past+' for '+lg[0].s.since+' dager siden.'+(lg.length > 1 ? ' '+(lg.length - 1)+' andre ting venter også.' : ''), route:'#/hjemme'}); }
+  } catch(e){}
+  return out; }; }
+
+/* ---------- I dag: nedtelling til tur ---------- */
+{ const v0 = vToday8; vToday8 = function(){ const h = v0(), tr = tripTodayHTML(); if (!tr) return h; const i = h.indexOf('<section class="nudge'); return i < 0 ? h + tr : h.slice(0, i) + tr + h.slice(i); }; }
+/* ---------- Mer: samle alt under «Planlegg sammen» ---------- */
+{ const vm1 = vMore; vMore = function(){ return vm1().replace(setRow('uka-open', 'cal', 'Uka vår', 'Hele uka på ett ark'), setRow('uka-open', 'cal', 'Uka vår', 'Hele uka på ett ark')+setRow('care-open', 'broom', 'Hjemmets tilstand', (() => { const p = careScore(); const n = careDue().length; return p == null ? 'Få beskjed når ting er på tide' : p+' av 100'+(n ? ' · '+n+' på tide' : ''); })())+setRow('trips-open', 'globe', 'Ferie og turer', (() => { const tr = tripNext(); return tr ? tr.name+' · '+tripLine(tr).toLowerCase() : 'Nedtelling, pakkeliste og budsjett'; })())+setRow('bg-open', 'wallet', 'Budsjett og Hvelv', 'Hvor pengene går, grenser per kategori')); }; }
+{ const lr1 = refreshLiveSheet; refreshLiveSheet = function(){ lr1(); const keep = f => { const sh = $('#sheet-root .sheet'), y = sh ? sh.scrollTop : 0; setSheet(f()); if (sh) sh.scrollTop = y; };
+  if (SHEET==='care') keep(careSheetHTML); else if (SHEET==='trips') keep(tripsSheetHTML); else if (SHEET==='trip' && !TR.edit) keep(tripSheetHTML); else if (SHEET==='budget' && !(document.activeElement && document.activeElement.matches('input,select'))) keep(bgSheetHTML); }; }
 
 document.addEventListener('click', e => {
   const el = e.target.closest('[data-act]'); if (!el) return;
