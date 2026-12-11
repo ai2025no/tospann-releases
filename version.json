@@ -1,8 +1,9 @@
 {
-  "version": 26,
+  "version": 27,
   "url": "https://raw.githubusercontent.com/ai2025no/tospann-releases/main/index.html",
-  "sha256": "a5729d19fda86dffe7d40643ee5e95b04764847c33c214e77a94de1abe12c803",
-  "notes": "Penger før de er brukt: abonnementsjakt med hva dere sparer i året, spareutfordringer dere tar sammen, og Året i penger med måneder, kategorier mot i fjor og de største kjøpene.",
+  "sha256": "1c757f114ea49d79b36eb1d895c8b2cdc1001b347c6aa41ac00e6628fe37d439",
+  "notes": "Alle de nye bildene er på plass: himmelen på I dag følger tid, årstid og vær med snø, regn og stjerner som beveger seg. Tomme sider, velkomsten, Sammen, barna og middagen har egne bilder, med medaljer og feiring når dere vinner uka eller når et mål. Roligere meny og den nye logoen.",
   "minNative": "2.0.0",
-  "apk": "https://github.com/ai2025no/tospann-releases/raw/main/Tospann.apk"
+  "apk": "https://github.com/ai2025no/tospann-releases/raw/main/Tospann.apk",
+  "apkVersion": "2.0.1"
 }

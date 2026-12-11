@@ -3290,6 +3290,99 @@ input[type=checkbox]{transition:transform .2s cubic-bezier(.3,1.6,.5,1)}input[ty
 .yr-c{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:14px;background:var(--fill)}
 .yr-pct{font:700 13px var(--f-ui);color:var(--ink-2)}
 @media(max-width:420px){.mt-row{grid-template-columns:1fr 1fr}.mt-row .mt:last-child{grid-column:1/-1}}
+/* ===== v27: levende himmel, bilder overalt, rolig og stilrent ===== */
+:root.v27-photo #skyimg{background:none!important;opacity:1}
+:root.v27-photo:not([data-tab="today"]) #skyimg{opacity:.62}
+:root.v27-photo[data-tab="today"] body::after{content:none!important}
+:root.v27-photo[data-mode="dark"] #skyimg{filter:none!important;opacity:.88}
+:root.v27-photo[data-mode="dark"]:not([data-tab="today"]) #skyimg{opacity:.5}
+:root.v27-photo[data-mode="dark"][data-skyl="1"] .v27-sk>i{filter:brightness(.56) saturate(.88)}
+.v27-sk{position:absolute;inset:0;overflow:hidden}
+.v27-sk>i{position:absolute;inset:-4%;background:center 34%/cover no-repeat;opacity:0;transition:opacity 1.9s ease;will-change:transform,opacity;animation:v27kb 56s ease-in-out infinite alternate}
+.v27-sk>i.on{opacity:1}
+@keyframes v27kb{from{transform:scale(1) translate3d(0,0,0)}to{transform:scale(1.07) translate3d(-1.2%,1.2%,0)}}
+/* Tekst over mørke bilder */
+:root.v27-ondark:not([data-mode="dark"])[data-tab="today"] .t8-head h1,:root.v27-ondark:not([data-mode="dark"])[data-tab="today"] .t8-ring b{color:#fff!important;text-shadow:0 1px 14px rgba(0,10,30,.35)}
+:root.v27-ondark:not([data-mode="dark"])[data-tab="today"] .t8-date,:root.v27-ondark:not([data-mode="dark"])[data-tab="today"] .t8-ring small{color:rgba(255,255,255,.88);text-shadow:0 1px 14px rgba(0,10,30,.5)}
+:root.v27-ondark:not([data-mode="dark"])[data-tab="today"] .tb-title .wm{color:#fff}
+:root.v27-ondark:not([data-mode="dark"])[data-tab="today"] #skyimg{-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 46%,rgba(0,0,0,.72) 68%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,#000 46%,rgba(0,0,0,.72) 68%,transparent 100%)}
+/* Vær som beveger seg: snø, regn og stjerner */
+.v27-fx{position:absolute;inset:0;pointer-events:none}
+.fx-snow::before,.fx-snow::after{content:"";position:absolute;inset:-10% 0 0;background-image:radial-gradient(2.2px 2.2px at 22px 34px,#fff 50%,transparent 60%),radial-gradient(1.6px 1.6px at 96px 128px,#fff 50%,transparent 60%),radial-gradient(2px 2px at 150px 60px,#fff 50%,transparent 60%),radial-gradient(1.4px 1.4px at 58px 160px,#fff 50%,transparent 60%),radial-gradient(1.8px 1.8px at 132px 176px,#fff 50%,transparent 60%);background-size:190px 190px;--fy:190px;--fx:36px;animation:v27fall 13s linear infinite;opacity:.85}
+.fx-snow::after{background-size:270px 270px;--fy:270px;--fx:-40px;animation-duration:21s;opacity:.55;filter:blur(.7px);transform:scale(1.3)}
+.fx-rain::before,.fx-rain::after{content:"";position:absolute;inset:-10% -10% 0;background-image:linear-gradient(176deg,transparent 46%,rgba(255,255,255,.34) 50%,transparent 54%),linear-gradient(176deg,transparent 46%,rgba(255,255,255,.22) 50%,transparent 54%);background-size:23px 70px,37px 110px;background-position:0 0,11px 40px;--fy:220px;--fx:-14px;animation:v27fall .9s linear infinite;opacity:.32}
+.fx-rain::after{background-size:31px 90px,53px 140px;--fy:280px;animation-duration:1.3s;opacity:.2}
+@keyframes v27fall{to{background-position:var(--fx) var(--fy),calc(var(--fx) + 11px) calc(var(--fy) + 40px),var(--fx) var(--fy),var(--fx) var(--fy),var(--fx) var(--fy)}}
+.fx-stars::before{content:"";position:absolute;inset:0 0 40%;background-image:radial-gradient(1.4px 1.4px at 30px 40px,#fff 50%,transparent 60%),radial-gradient(1.2px 1.2px at 140px 90px,#fff 50%,transparent 60%),radial-gradient(1.6px 1.6px at 210px 30px,#fff 50%,transparent 60%),radial-gradient(1px 1px at 90px 150px,#fff 50%,transparent 60%),radial-gradient(1.3px 1.3px at 250px 170px,#fff 50%,transparent 60%);background-size:280px 200px;animation:v27tw 4.5s ease-in-out infinite alternate}
+.fx-stars::after{content:"";position:absolute;inset:-10% -20% 30%;background:radial-gradient(42% 26% at 38% 30%,rgba(90,230,170,.2),transparent 70%),radial-gradient(30% 18% at 64% 18%,rgba(120,200,255,.12),transparent 70%);animation:v27aur 18s ease-in-out infinite alternate;mix-blend-mode:screen}
+@keyframes v27tw{from{opacity:.25}to{opacity:.85}}
+@keyframes v27aur{from{transform:translate3d(-4%,0,0) scale(1)}to{transform:translate3d(5%,2%,0) scale(1.12)}}
+/* Tomme sider med stemningsbilder */
+.v27e{flex-wrap:nowrap!important;gap:14px!important}
+.v27e .v27e-im{width:58px;height:58px;border-radius:16px;flex:none}
+.v27e .v27e-t{min-width:0;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+.v27e-b{display:grid!important;justify-items:center;text-align:center;padding:22px 16px!important}
+.v27e-b .v27e-im{width:min(260px,78%);aspect-ratio:4/3;border-radius:22px;margin-bottom:6px}
+.v27e-im{display:block;background:center/cover no-repeat var(--fill);box-shadow:0 10px 24px -16px rgba(20,30,50,.5);animation:v27in .7s var(--eo,cubic-bezier(.2,.8,.2,1)) both}
+.v27e-im.wide{width:min(280px,84%);aspect-ratio:3/2;border-radius:22px;margin:0 auto 6px}
+.v27-svx{min-height:0!important;padding-top:12px!important}
+.v27-svx .v27e-im.wide{width:100%;border-radius:16px}
+.v27-band{display:block;height:148px;border-radius:24px;background:center/cover no-repeat var(--fill);margin:0 0 12px;box-shadow:0 18px 34px -24px rgba(20,30,50,.55);animation:v27in .8s var(--eo,cubic-bezier(.2,.8,.2,1)) both}
+.v27-band.short{height:112px;margin-top:6px}
+.ukm-box .v27-band{margin:-2px 0 10px}
+@keyframes v27in{from{opacity:0;transform:translateY(8px) scale(.985)}to{opacity:1;transform:none}}
+/* Medaljer, lys og feiring */
+.v27-med{display:inline-block;width:18px;height:18px;border-radius:50%;vertical-align:-3px;background:center/270% no-repeat;box-shadow:0 2px 6px -2px rgba(120,80,0,.6),inset 0 0 0 1px rgba(255,255,255,.4);animation:v27pop .7s cubic-bezier(.3,1.5,.5,1) both}
+.v27-med.lg{width:26px;height:26px}
+.crown .v27-med{margin-right:3px}
+.ar-p b .v27-med{margin-right:2px}
+.v27-nim{background:none!important;padding:0;overflow:hidden}
+.v27-nim i{width:100%;height:100%;background:center/250% no-repeat;border-radius:inherit;animation:v27pop .7s cubic-bezier(.3,1.5,.5,1) both}
+.v27-cel{width:112px!important;height:112px!important;border-radius:50%!important;background:none!important;padding:0;overflow:hidden;box-shadow:0 18px 36px -14px rgba(214,128,10,.55),0 0 0 4px color-mix(in srgb,var(--gold) 45%,transparent)!important}
+.v27-cel i{width:100%;height:100%;background:center/cover no-repeat;animation:v27pop .8s cubic-bezier(.3,1.5,.5,1) both}
+.v27-stk{display:inline-block;width:14px;height:14px;border-radius:50%;background:60% 72%/240% no-repeat;vertical-align:-2px;margin-right:4px;box-shadow:0 0 8px rgba(255,170,60,.7);animation:v27glow 2.6s ease-in-out infinite alternate}
+@keyframes v27pop{0%{opacity:0;transform:scale(.4) rotate(-14deg)}60%{opacity:1;transform:scale(1.08) rotate(3deg)}100%{transform:none}}
+@keyframes v27glow{from{box-shadow:0 0 5px rgba(255,170,60,.45)}to{box-shadow:0 0 11px rgba(255,170,60,.85)}}
+.v27-win{position:fixed;inset:0;z-index:9000;display:grid;place-items:center;padding:24px;background:color-mix(in srgb,var(--bg,#0d1320) 40%,transparent);-webkit-backdrop-filter:blur(10px) saturate(1.2);backdrop-filter:blur(10px) saturate(1.2);animation:v27fade .35s ease both;cursor:pointer}
+.v27-win.out{animation:v27fadeO .38s ease both}
+.v27-wc{display:grid;justify-items:center;gap:8px;text-align:center;max-width:320px;padding:28px 24px 20px;border-radius:30px;background:var(--surface);box-shadow:var(--e2,0 30px 60px -20px rgba(0,0,0,.5));animation:v27rise .55s cubic-bezier(.2,.9,.25,1.15) both}
+.v27-wc i{width:132px;height:132px;border-radius:50%;background:center/cover no-repeat;margin-bottom:8px;box-shadow:0 0 0 5px color-mix(in srgb,var(--gold,#e0a530) 35%,transparent),0 20px 40px -18px rgba(150,100,0,.7);animation:v27pop .9s .1s cubic-bezier(.3,1.5,.5,1) both}
+.v27-wc b{font:700 21px/1.2 var(--f-display);letter-spacing:-.02em;color:var(--ink)}
+.v27-wc small{font:500 14px/1.4 var(--f-ui);color:var(--ink-2)}
+.v27-wt{font:500 11.5px/1 var(--f-ui);color:var(--ink-3);margin-top:8px}
+@keyframes v27fade{from{opacity:0}to{opacity:1}}
+@keyframes v27fadeO{to{opacity:0}}
+@keyframes v27rise{from{opacity:0;transform:translateY(24px) scale(.94)}to{opacity:1;transform:none}}
+/* Assistentkula */
+.v27-orb{width:24px;height:24px;border-radius:50%;background:center/118% no-repeat;display:block;box-shadow:0 0 10px -2px rgba(230,120,110,.6);animation:v27breath 4s ease-in-out infinite}
+@keyframes v27breath{0%,100%{transform:scale(1);filter:saturate(1)}50%{transform:scale(1.08);filter:saturate(1.25)}}
+/* Logo og velkomst */
+.v27-logo{width:72px;height:72px;display:block;margin:0 auto 4px;animation:v27logo 2.8s ease-in-out infinite;filter:drop-shadow(0 12px 18px rgba(60,50,120,.22))}
+.onb-h .v27-logo{width:56px;height:56px;animation:v27in .8s ease both}
+@keyframes v27logo{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-4px) scale(1.03)}}
+.v27-onb{position:relative;aspect-ratio:4/5;max-height:62vh;border-radius:30px;overflow:hidden;box-shadow:var(--e2,var(--e1));background:var(--fill)}
+.v27-sl{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease}
+.v27-sl.on{opacity:1}
+.v27-sl>i{position:absolute;inset:0;background:center/cover no-repeat;transform:scale(1.08);transition:transform 6s ease-out}
+.v27-sl.on>i{transform:scale(1)}
+.v27-sl>div{position:absolute;left:0;right:0;bottom:0;padding:60px 22px 34px;display:grid;gap:4px;color:#fff;background:linear-gradient(transparent,rgba(10,14,24,.62));transform:translateY(10px);opacity:0;transition:transform .9s .25s ease,opacity .9s .25s ease}
+.v27-sl.on>div{transform:none;opacity:1}
+.v27-sl b{font:700 24px/1.15 var(--f-display);letter-spacing:-.025em}
+.v27-sl small{font:500 14px/1.4 var(--f-ui);opacity:.9;max-width:300px}
+.v27-dots{position:absolute;left:0;right:0;bottom:14px;display:flex;justify-content:center;gap:6px}
+.v27-dots i{width:6px;height:6px;border-radius:3px;background:rgba(255,255,255,.5);transition:width .4s ease,background .4s ease}
+.v27-dots i.on{width:18px;background:#fff}
+/* Ny Android-app */
+.v27-apk{display:flex;gap:14px;align-items:flex-start;margin-top:16px;padding:14px;border-radius:20px;background:var(--fill)}
+.v27-apk img{flex:none;border-radius:12px}
+.v27-apk b{display:block;font:650 15px/1.25 var(--f-ui)}
+.v27-apk small{display:block;color:var(--ink-3);font:500 13px/1.4 var(--f-ui);margin:2px 0 8px}
+/* Rolig og stilrent: mindre støy, samme rytme overalt */
+.nav-dot{min-width:16px;height:16px;padding:0 4px;border-radius:8px;font:700 9.5px/16px var(--f-ui);background:color-mix(in srgb,var(--danger) 86%,#fff)}
+.sec-h h2{letter-spacing:-.015em}
+.empty{border-radius:20px;line-height:1.4}
+.nudge{border-radius:22px}
+img{-webkit-user-drag:none}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 <style id="member-colors"></style>
@@ -9719,7 +9812,7 @@ document.addEventListener('pointerdown', e => {
 function qcCtaCards(){ return '<button class="qc-card hp" data-act="hp-open"><span class="qc-ic">'+ic('spark')+'</span><span><b>Lag husplan</b><small>Velg rom og dyr, få en ferdig plan</small></span>'+ic('chevR','xs')+'</button><button class="qc-card lb" data-act="lb-open"><span class="qc-ic">'+ic('grid')+'</span><span><b>Oppgavebanken</b><small>'+CHORE_LIB.length+' ferdige oppgaver med bilder</small></span>'+ic('chevR','xs')+'</button>'; }
 
 /* ================= v13: Enklere bruk og grunnmur ================= */
-const APP_VER = '26';
+const APP_VER = '27';
 
 /* ---- Én «Legg til» som forstår alt ---- */
 const BILL_RX = /(\d[\d\s ]*(?:[.,]\d+)?)\s*(?:kr\b|kroner|,-)/i;
@@ -9858,6 +9951,9 @@ document.addEventListener('touchend', async () => {
 
 /* ---- Nytt i appen ---- */
 const NEWS13 = [
+  ['camera','Egne bilder overalt','Himmelen på I dag følger tid, årstid og vær, med snø, regn og stjerner som beveger seg. Tomme sider, velkomsten, Sammen, barna og middagen har fått egne bilder.'],
+  ['trophy','Medaljer og feiring','Gull og sølv i ligaen, lys når noen holder streken, og en liten feiring når dere når et mål eller fullfører en utfordring.'],
+  ['spark','Roligere og renere','Mindre støy i menyen, mykere overganger og den nye logoen i oppstarten.'],
   ['repeat','Abonnementer','Appen finner abonnementene blant de faste regningene og spør om dere bruker dem. Svarer dere nei, ser dere hva dere sparer i året, og «si opp» blir en oppgave.'],
   ['piggy','Spareutfordringer','Ingen takeaway i 30 dager, spis fra kjøleskapet en uke, spar 50 kr om dagen. Appen følger med på kjøpene og regner ut hva dere sparer.'],
   ['chart','Året i penger','Hva dere brukte måned for måned, per kategori mot i fjor, hvem som betalte og de største kjøpene.'],
@@ -11218,7 +11314,7 @@ window.__tospannDev = () => ({S, put, render, LV, FX, liveStop});
 { const h0 = hubHTML; hubHTML = function(){ const h = h0(), ps = petList(); if (!ps.length) return h; return h.replace('<div class="tiles"', '<div class="hub-pets">'+ps.map(p => petRowHTML(p)).join('')+'</div><div class="tiles"'); }; }
 
 /* ================= v17: oppdatering i appen, ukeplan og smarte hint ================= */
-const WEB_VER = 26;
+const WEB_VER = 27;
 const UPD = {base:'https://raw.githubusercontent.com/ai2025no/tospann-releases/main/', st:'idle', info:null, err:'', pct:0};
 function updOn(){ return nat('updSave'); }
 function nativeVer(){ try { return NATIVE && NATIVE.appVersion ? String(NATIVE.appVersion()) : ''; } catch(e){ return ''; } }
@@ -12763,6 +12859,173 @@ function moneyToolsHTML(){
   if (/(spareutfordring|spare mer|utfordring)/.test(low)){ setTimeout(() => ACT['chal-open'](), 400); const a = chalActive(); return {text:a.length ? 'Dere har '+a.length+' i gang og har spart ca. '+kr(a.reduce((s, c) => s + chalState(c).saved, 0))+'.' : 'Velg en utfordring, så følger jeg med på kjøpene.'}; }
   if (/(i år|hele året|årsoversikt|året i penger)/.test(low) && /(brukt|penger|årsoversikt|året)/.test(low)){ const D = yrData(+today().slice(0, 4)); setTimeout(() => ACT['yr-open'](), 400); return {text:'I år har dere brukt '+kr(D.tot)+' og spart '+kr(D.saved)+'.'}; }
   return al6(text); }; }
+
+/* ================= v27: alle bildene på plass, levende himmel, rolig og stilrent ================= */
+const V27 = {onbT:0, onbI:0, raf:0, fx:''};
+const V27_LOGO = 'data:image/webp;base64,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';
+const IMG_REV = 27;
+['bg-vinterdag','tom-kalender','tom-handleliste','tom-oppgaver','tom-chat','tom-sparing','tom-minner','barn','start-1','start-2','start-3','splash','widget-lys','widget-mork','medalje-solv','mal-nadd','streak','ikon-t'].forEach(x => { const f = x+'.webp'; if (!IMG_LIST.includes(f)) IMG_LIST.push(f); });
+/* Bildene som ligger i img-mappa nå regnes som tilgjengelige med en gang, så de vises fra første start */
+if (lsGet('tospann.img.rev') !== String(IMG_REV)){
+  IMG.have = new Set(IMG_LIST.filter(f => f !== 'bg-morgen.webp')); IMG.at = 0;
+  try { lsSet('tospann.img', JSON.stringify({have:[...IMG.have], at:0})); lsSet('tospann.img.rev', String(IMG_REV)); } catch(e){}
+}
+/* Fast adresse per bildeversjon, så telefonen kan bruke bildene den allerede har lastet ned */
+imgUrl = function(f){ return IMG.have.has(f) ? IMG_BASE+f+'?v='+IMG_REV : null; };
+/* Sjekker med små HEAD-kall i stedet for å laste ned alle bildene, og glemmer ingenting når nettet er borte */
+imgProbe = function(force){
+  if (IMG.busy || (!force && IMG.at && Date.now() - IMG.at < 12*3600e3)) return; IMG.busy = true;
+  const at = Date.now(), have = new Set(IMG.have); let left = IMG_LIST.length, off = 0;
+  const done = () => { if (--left) return; IMG.busy = false; if (off >= IMG_LIST.length) return;
+    const ch = have.size !== IMG.have.size || [...have].some(f => !IMG.have.has(f)); IMG.have = have; IMG.at = at;
+    try { lsSet('tospann.img', JSON.stringify({have:[...have], at})); } catch(e){} if (ch){ imgApply(); render(true); } };
+  IMG_LIST.forEach(f => {
+    const u = IMG_BASE+f+'?v='+IMG_REV, ok = () => { have.add(f); done(); }, miss = () => { have.delete(f); done(); }, no = () => { off++; done(); };
+    if (typeof fetch==='function') fetch(u, {method:'HEAD', cache:'no-cache'}).then(r => r.ok ? ok() : r.status===404 ? miss() : no()).catch(no);
+    else { const im = new Image(); im.onload = ok; im.onerror = no; im.src = u; }
+  });
+};
+
+/* ---------- Himmelen: riktig bilde for tid, årstid og vær ---------- */
+const V27_SUNSET = [950, 1020, 1090, 1215, 1290, 1360, 1340, 1260, 1170, 1080, 960, 915];
+const V27_DARKIMG = /bg-(natt|jul|vinter)\./;
+function v27Sunset(){
+  try { const d = WX.data && WX.data.daily; if (d && d.sunset && d.time){ const i = d.time.indexOf(today()); if (i >= 0 && d.sunset[i]){ const s = String(d.sunset[i]).slice(11, 16).split(':'); return +s[0]*60 + +s[1]; } } } catch(e){}
+  return V27_SUNSET[new Date().getMonth()];
+}
+imgSky = function(){
+  const now = new Date(), h = now.getHours(), mi = h*60 + now.getMinutes(), m = now.getMonth() + 1, ss = v27Sunset();
+  const w = (typeof wxNow==='function' && wxNow()) || null, k = w ? wxKind(w.code) : '';
+  const winter = m >= 11 || m <= 2 || (m===3 && now.getDate() < 20);
+  const season = winter ? 'bg-vinterdag.webp' : m >= 3 && m <= 5 ? 'bg-var.webp' : m >= 6 && m <= 8 ? 'bg-dag.webp' : 'bg-host.webp';
+  const late = h >= 22 || h < 5, dark = late || mi > ss + 45 || h < (m >= 4 && m <= 9 ? 5 : 7), golden = !dark && mi >= ss - 100;
+  const pick = (...fs) => fs.map(imgUrl).find(Boolean) || null;
+  if ((k==='rain' || k==='bolt') && !dark) return pick('bg-regn.webp', season);
+  if (dark){
+    if (m===12 && !(h < 5)) return pick('bg-jul.webp', 'bg-vinter.webp', 'bg-natt.webp');
+    if (k==='snow') return pick('bg-vinter.webp', 'bg-natt.webp');
+    if (late || m >= 4 && m <= 9) return pick('bg-natt.webp', 'bg-kveld.webp');
+    return pick(m===11 || m <= 3 ? 'bg-vinter.webp' : 'bg-natt.webp', 'bg-natt.webp');
+  }
+  if (k==='snow') return pick('bg-vinter.webp', season);
+  if (golden) return pick(m >= 5 && m <= 8 ? 'bg-sommer.webp' : winter ? 'bg-vinter.webp' : 'bg-kveld.webp', 'bg-kveld.webp', season);
+  if (h < 10 && !winter) return pick('bg-morgen.webp', season, 'bg-dag.webp');
+  return pick(season, 'bg-vinter.webp', 'bg-dag.webp');
+};
+function v27FxFor(u){
+  const w = (typeof wxNow==='function' && wxNow()) || null, k = w ? wxKind(w.code) : '';
+  if (/bg-regn\./.test(u) || k==='rain' || k==='bolt') return 'rain';
+  if (/bg-(jul|vinter)\./.test(u) || k==='snow') return 'snow';
+  if (/bg-natt\./.test(u)) return 'stars';
+  return '';
+}
+function v27Sky(){
+  const el = document.getElementById('skyimg'), r = document.documentElement;
+  const u = looks().bg==='bilde' ? imgSky() : null;
+  if (!el || !u){ if (el){ const L = el.querySelector('.v27-sk'); if (L) L.remove(); } r.classList.remove('v27-photo', 'v27-ondark'); return; }
+  let L = el.querySelector('.v27-sk');
+  if (!L){ L = document.createElement('div'); L.className = 'v27-sk'; L.innerHTML = '<i class="a"></i><i class="b"></i><span class="v27-fx"></span>'; el.appendChild(L); }
+  el.style.backgroundImage = 'none'; r.dataset.sky = 'photo'; r.classList.add('v27-photo');
+  r.classList.toggle('v27-ondark', V27_DARKIMG.test(u)); r.dataset.skyl = /bg-(dag|var|sommer|host|regn|morgen|vinterdag)\./.test(u) ? '1' : '0';
+  if (L.dataset.u !== u){
+    L.dataset.u = u; const cur = L.querySelector('i.on'), nxt = cur && cur.classList.contains('a') ? L.querySelector('i.b') : L.querySelector('i.a');
+    const show = () => { nxt.style.backgroundImage = 'url("'+u+'")'; requestAnimationFrame(() => { nxt.classList.add('on'); if (cur && cur !== nxt) cur.classList.remove('on'); }); };
+    const im = new Image(); im.onload = show; im.onerror = () => {}; im.src = u; if (im.complete && im.naturalWidth) { im.onload = null; show(); }
+  }
+  const fx = v27FxFor(u), F = L.querySelector('.v27-fx'); if (F && F.dataset.k !== fx){ F.dataset.k = fx; F.className = 'v27-fx'+(fx ? ' fx-'+fx : ''); }
+}
+{ const sa0 = skyApply; skyApply = function(){ sa0(); try { v27Sky(); } catch(e){} }; }
+setInterval(() => { try { v27Sky(); } catch(e){} }, 5*60000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden){ try { v27Sky(); } catch(e){} } });
+
+/* ---------- Små hjelpere ---------- */
+function v27Bg(f){ const u = imgUrl(f); return u ? 'background-image:url(\''+u+'\')' : ''; }
+function v27Win(f, t, s, noConf){
+  const u = imgUrl(f); if (!u || document.querySelector('.v27-win')) return;
+  const d = document.createElement('div'); d.className = 'v27-win'; d.setAttribute('role', 'status');
+  d.innerHTML = '<div class="v27-wc"><i style="background-image:url(\''+u+'\')"></i><b>'+esc(t)+'</b>'+(s ? '<small>'+esc(s)+'</small>' : '')+'<span class="v27-wt">Trykk for å lukke</span></div>';
+  const close = () => { if (!d.isConnected) return; d.classList.add('out'); setTimeout(() => d.remove(), 380); };
+  d.addEventListener('click', close); document.body.appendChild(d);
+  if (!noConf){ try { confetti(true); } catch(e){} }
+  setTimeout(close, 4200);
+}
+
+/* ---------- Pynter det som tegnes: tomme sider, medaljer, bånd og logo ---------- */
+function v27Decorate(root){
+  root = root || document;
+  root.querySelectorAll('.empty:not([data-v27])').forEach(el => {
+    el.dataset.v27 = '1'; if (el.querySelector('use[href="#i-spark"]')) return;
+    const t = el.textContent || ''; let f = null, big = false;
+    if (el.classList.contains('chat-empty')){ f = 'tom-chat.webp'; big = true; }
+    else if (/Bilder dere sender/.test(t)){ f = 'tom-minner.webp'; big = true; }
+    else if (/Ingen avtaler|Ingenting i kalenderen|Ingenting denne dagen|Ingen bursdager/.test(t)) f = 'tom-kalender.webp';
+    else if (/Alt er gjort|Ingenting haster|Ingen oppgaver/.test(t)) f = 'tom-oppgaver.webp';
+    else if (/Ingen lapper/.test(t)) f = 'tom-kalender.webp';
+    const st = f && v27Bg(f); if (!st) return;
+    el.classList.add(big ? 'v27e-b' : 'v27e'); el.innerHTML = '<i class="v27e-im" style="'+st+'"></i><span class="v27e-t">'+el.innerHTML+'</span>';
+  });
+  root.querySelectorAll('.ill-empty img:not([data-v27])').forEach(im => { im.dataset.v27 = '1'; const u = imgUrl('tom-handleliste.webp'); if (u) im.src = u; });
+  root.querySelectorAll('.chores-empty .ce-art:not([data-v27])').forEach(im => { im.dataset.v27 = '1'; const u = imgUrl('tom-oppgaver.webp'); if (u) im.src = u; });
+  root.querySelectorAll('.mem-empty > span:first-child:not([data-v27])').forEach(sp => { sp.dataset.v27 = '1'; const st = v27Bg('tom-minner.webp'); if (st) sp.outerHTML = '<i class="v27e-im wide" style="'+st+'"></i>'; });
+  root.querySelectorAll('.sv[data-act="sv-open"][data-id=""]:not([data-v27])').forEach(b => { b.dataset.v27 = '1'; if (b.parentElement && b.parentElement.querySelectorAll('.sv').length===1){ const st = v27Bg('tom-sparing.webp'); if (st){ b.classList.add('v27-svx'); b.insertAdjacentHTML('afterbegin', '<i class="v27e-im wide" style="'+st+'"></i>'); } } });
+  root.querySelectorAll('.ukm-box:not([data-v27])').forEach(bx => { bx.dataset.v27 = '1'; if (/Ingen turer planlagt/.test(bx.textContent)){ const st = v27Bg('tur-strand.webp'); if (st) bx.insertAdjacentHTML('afterbegin', '<i class="v27-band short" style="'+st+'"></i>'); } });
+  /* Medaljer */
+  const gold = v27Bg('medalje-gull.webp'), silver = v27Bg('medalje-solv.webp');
+  if (gold){
+    root.querySelectorAll('.crown:not([data-v27])').forEach(c => { c.dataset.v27 = '1'; c.innerHTML = '<i class="v27-med" style="'+gold+'"></i>'; });
+    root.querySelectorAll('.ar-p > b > svg').forEach(s => { if (s.querySelector('use[href="#i-trophy"]')) s.outerHTML = '<i class="v27-med" style="'+gold+'"></i>'; });
+    root.querySelectorAll('.lg-r .pos:not([data-v27])').forEach(p => { p.dataset.v27 = '1'; const t = p.textContent.trim(), st = t==='🏆' ? gold : t==='2' ? silver : ''; if (st) p.innerHTML = '<i class="v27-med lg" style="'+st+'"></i>'; });
+    root.querySelectorAll('.nudge-ic:not([data-v27])').forEach(n => { n.dataset.v27 = '1'; if (!n.querySelector('use[href="#i-trophy"]')) return; n.classList.add('v27-nim'); n.innerHTML = '<i style="'+gold+'"></i>';
+      const card = n.closest('.nudge'), b = card && card.querySelector('b'), tt = b ? b.textContent : '';
+      if (/^Uka som gikk: .+ vant/.test(tt) && lsGet('tospann.v27.win') !== tt){ lsSet('tospann.v27.win', tt); setTimeout(() => v27Win('medalje-gull.webp', tt.replace('Uka som gikk: ', ''), 'Ny uke, nye poeng.'), 900); } });
+  }
+  root.querySelectorAll('.cel-ic:not([data-v27])').forEach(c => { c.dataset.v27 = '1'; const st = v27Bg('mal-nadd.webp'); if (st){ c.classList.add('v27-cel'); c.innerHTML = '<i style="'+st+'"></i>'; } });
+  const stk = v27Bg('streak.webp');
+  if (stk) root.querySelectorAll('.rp small:not([data-v27])').forEach(s => { s.dataset.v27 = '1'; const n = /(\d+) dager på rad/.exec(s.textContent); if (n && +n[1] >= 3) s.insertAdjacentHTML('afterbegin', '<i class="v27-stk" style="'+stk+'"></i>'); });
+  /* Bildebånd: Sammen og Barna */
+  root.querySelectorAll('.hero.h-sam:not([data-v27])').forEach(h => { h.dataset.v27 = '1'; const st = v27Bg('sammen.webp'); if (st) h.insertAdjacentHTML('afterbegin', '<i class="v27-band" style="'+st+'"></i>'); });
+  root.querySelectorAll('.sec-h > h2').forEach(h2 => { if (h2.textContent==='Barna' && !h2.parentElement.dataset.v27){ h2.parentElement.dataset.v27 = '1'; const st = v27Bg('barn.webp'); if (st) h2.parentElement.insertAdjacentHTML('beforebegin', '<i class="v27-band short" style="'+st+'"></i>'); } });
+  /* Assistenten som en liten kule i skrivelinja */
+  const orb = v27Bg('assistent.webp');
+  if (orb) root.querySelectorAll('.t8-ai:not([data-v27])').forEach(b => { b.dataset.v27 = '1'; b.innerHTML = '<i class="v27-orb" style="'+orb+'"></i>'; });
+  /* Logoen */
+  root.querySelectorAll('.splash:not([data-v27]), .onb-h:not([data-v27])').forEach(s => { s.dataset.v27 = '1'; s.insertAdjacentHTML('afterbegin', '<img class="v27-logo" src="'+V27_LOGO+'" alt="" width="72" height="72">'); });
+}
+new MutationObserver(() => { if (V27.raf) return; V27.raf = requestAnimationFrame(() => { V27.raf = 0; try { v27Decorate(document); } catch(e){} }); }).observe(document.documentElement, {childList:true, subtree:true});
+try { v27Decorate(document); } catch(e){}
+
+/* ---------- Velkomst: tre bilder som glir over i hverandre ---------- */
+const V27_ONB = [['start-1.webp','Velkommen hjem','Kalender, husarbeid, mat og penger for dere to, samlet på ett sted.'],['start-2.webp','Koble sammen','Inviter den andre, så deler dere kalender, lister og husarbeid med en gang.'],['start-3.webp','Alt klart','Dere er i gang på et par minutter. Resten lærer appen underveis.']];
+{ const ro0 = renderOnboarding; renderOnboarding = function(){
+  ro0(); const sl = V27_ONB.filter(x => imgUrl(x[0])); if (sl.length < 3) return;
+  const i0 = V27.onbI % sl.length;
+  const h = '<div class="v27-onb" aria-hidden="true">'+sl.map((x, i) => '<div class="v27-sl'+(i===i0 ? ' on' : '')+'"><i style="background-image:url(\''+imgUrl(x[0])+'\')"></i><div><b>'+x[1]+'</b><small>'+x[2]+'</small></div></div>').join('')+'<div class="v27-dots">'+sl.map((x, i) => '<i'+(i===i0 ? ' class="on"' : '')+'></i>').join('')+'</div></div>';
+  const a = APP.querySelector('.onb-art'); if (a) a.outerHTML = h; else { const o = APP.querySelector('.onb'); if (o) o.insertAdjacentHTML('afterbegin', h); }
+  clearInterval(V27.onbT); V27.onbT = setInterval(() => {
+    const w = document.querySelector('.v27-onb'); if (!w){ clearInterval(V27.onbT); return; }
+    const s = [...w.querySelectorAll('.v27-sl')], d = [...w.querySelectorAll('.v27-dots i')]; V27.onbI = (V27.onbI + 1) % s.length;
+    s.forEach((x, j) => x.classList.toggle('on', j===V27.onbI)); d.forEach((x, j) => x.classList.toggle('on', j===V27.onbI));
+  }, 4200);
+}; }
+
+/* ---------- Middag uten bilde får et varmt bilde i stedet for tegning ---------- */
+{ const hf0 = homeFood; homeFood = function(){ let h = hf0(); try { const c = ill('cook'), u = imgUrl('middag.webp'); if (c && u) h = h.split(esc(c)).join(esc(u)).split(c).join(u); } catch(e){} return h; }; }
+
+/* ---------- Feiring når et mål er nådd eller en utfordring er fullført ---------- */
+{ const d0 = ACT['sv-dep']; if (d0) ACT['sv-dep'] = async el => {
+  const s = S.savings.get(SVS.id), tg = s ? +s.target || 0 : 0, before = s ? svSaved(s) : 0;
+  const amt = el && el.dataset && el.dataset.v ? +el.dataset.v : +(($('#sv-amt') || {}).value || 0);
+  await d0(el);
+  if (s && tg && amt && before < tg && before + amt >= tg) v27Win('mal-nadd.webp', 'Målet er nådd', s.name+' · '+kr(tg)+' spart sammen');
+}; }
+{ const c0 = ACT['chal-done']; if (c0) ACT['chal-done'] = async el => { const c = S.chal.get(el.dataset.id), st = c ? chalState(c) : null; await c0(el); if (c) v27Win('mal-nadd.webp', 'Utfordringen er fullført', c.t ? c.t+(st && st.saved ? ' · '+kr(st.saved)+' spart' : '') : '', true); }; }
+
+/* ---------- Nytt app-ikon: valgfri ny Android-app ---------- */
+{ const us0 = updSheetHTML; updSheetHTML = function(){
+  let h = us0(); const j = UPD.info, nv = nativeVer();
+  if (j && j.apkVersion && j.apk && nv && cmpVer(nv, j.apkVersion) < 0) h += '<div class="v27-apk"><img src="'+V27_LOGO+'" alt="" width="44" height="44"><div><b>Nytt app-ikon og widget</b><small>Android-appen '+esc(j.apkVersion)+' har det nye ikonet, ny widget og nytt oppstartsbilde. Valgfritt: alt annet oppdateres av seg selv.</small><a class="btn small" href="'+esc(j.apk)+'" target="_blank" rel="noopener">'+ic('download','xs')+'Last ned '+esc(j.apkVersion)+'</a></div></div>';
+  return h;
+}; }
 
 document.addEventListener('click', e => {
   const el = e.target.closest('[data-act]'); if (!el) return;
