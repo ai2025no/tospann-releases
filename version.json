@@ -1,8 +1,8 @@
 {
-  "version": 28,
+  "version": 29,
   "url": "https://raw.githubusercontent.com/ai2025no/tospann-releases/main/index.html",
-  "sha256": "ed5373384b2f8820d239c2ec3e22aaf492e189f34e1479ba87c517ded236e45f",
-  "notes": "Bibelleseplaner dere følger sammen eller hver for dere, med fremdrift for begge, heiarop, konkurranse om flest kapitler og felles mål. Pluss ønskeboksen, takkeloggen, månedens minne med årsbok og ferdige oppsett for I dag.",
+  "sha256": "677b9cf02e1215df8eaaa25694a243d2fd05b6d902e3846386b52f91b359f02a",
+  "notes": "Bibel har fått egen side med over 50 leseplaner og poeng for hver dag. Snaut 40 utfordringer med poeng og stilling. Oppgaver glir bort når de er gjort, du ser hvem som tok hva, og den andre får beskjed. Nytt kart «Hvor er vi?» og ryddigere I dag.",
   "minNative": "2.0.0",
   "apk": "https://github.com/ai2025no/tospann-releases/raw/main/Tospann.apk",
   "apkVersion": "2.0.1"

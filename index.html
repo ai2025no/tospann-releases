@@ -3528,6 +3528,146 @@ button.br-ck:active{transform:scale(.88)}
 .dt-row small{color:var(--ink-3);font:500 12px/1.3 var(--f-ui)}
 .dt-row b{font:600 14px/1.3 var(--f-ui)}
 .td-pre{display:grid;gap:6px;margin:4px 0 12px}
+/* ===== v29: Bibel-siden, utfordringer, oppgaver, kart og ryddigere I dag ===== */
+.bib-hero{position:relative;display:flex;gap:14px;align-items:center;padding:20px 18px;border-radius:28px;margin:2px 0 14px;color:#fff;overflow:hidden;background:radial-gradient(120% 140% at 0% 0%,#f0b46a 0%,transparent 55%),radial-gradient(120% 140% at 100% 100%,#5b4bb7 0%,transparent 60%),linear-gradient(135deg,#c76a4a,#7a4fa8);box-shadow:0 22px 40px -26px rgba(90,50,120,.8)}
+.bib-hero.qx{background:radial-gradient(120% 140% at 0% 0%,#ffd36b 0%,transparent 55%),radial-gradient(120% 140% at 100% 100%,#2f7d6b 0%,transparent 60%),linear-gradient(135deg,#e08a2e,#2c6e86)}
+.bib-hero::after{content:"";position:absolute;inset:-40% -10% auto auto;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.12);filter:blur(2px);animation:v29float 9s ease-in-out infinite alternate}
+@keyframes v29float{to{transform:translate(-30px,40px) scale(1.15)}}
+.bib-hi{font-size:34px;width:60px;height:60px;border-radius:20px;display:grid;place-items:center;background:rgba(255,255,255,.18);flex:none;backdrop-filter:blur(4px);animation:v27pop .7s cubic-bezier(.3,1.5,.5,1) both}
+.bib-hero h3{margin:0;font:800 26px/1.05 var(--f-display);letter-spacing:-.03em;color:#fff}
+.bib-hero p{margin:4px 0 0;font:500 13.5px/1.4 var(--f-ui);color:rgba(255,255,255,.9)}
+.bib-seg{margin-bottom:14px}
+.bib-cats{margin:8px 0 12px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.bib-cats::-webkit-scrollbar{display:none}
+.bib-cats .chip{flex:none}
+.bib-today{display:flex;gap:16px;align-items:center;padding:18px;border-radius:26px;margin-bottom:12px;background:linear-gradient(150deg,color-mix(in srgb,var(--acc) 10%,var(--surface)),var(--surface));box-shadow:var(--e1);animation:v27in .5s ease both}
+.bib-tm{flex:1;min-width:0;display:grid;gap:3px}
+.bib-tm small{color:var(--ink-3);font:600 12px/1.3 var(--f-ui)}
+.bib-tm>b{font:800 22px/1.15 var(--f-display);letter-spacing:-.02em}
+.bib-tm>span{color:var(--ink-2);font:500 13px/1.35 var(--f-ui)}
+.bib-op{display:flex;align-items:center}
+.bib-tm .row-btns{margin-top:8px}
+.bib-done{display:inline-flex;align-items:center;gap:5px;padding:0 12px;height:34px;border-radius:99px;background:color-mix(in srgb,var(--ok,#1f8a4c) 14%,transparent);color:var(--ok,#1f8a4c);font:650 13px/1 var(--f-ui)}
+.v29-ring{position:relative;width:64px;height:64px;flex:none;display:grid;place-items:center}
+.v29-ring.big{width:84px;height:84px}
+.v29-ring svg{position:absolute;inset:0;transform:rotate(-90deg)}
+.v29-ring circle{fill:none;stroke-width:6;stroke-linecap:round}
+.v29-ring .tr{stroke:var(--line)}
+.v29-ring .fg{stroke:var(--acc);transition:stroke-dashoffset 1s cubic-bezier(.3,.8,.3,1);animation:v29ring 1.1s cubic-bezier(.3,.8,.3,1) both}
+@keyframes v29ring{from{stroke-dashoffset:163.4}}
+.v29-ring b{position:relative;font:800 14px/1 var(--f-ui);letter-spacing:-.02em}
+.v29-ring.big b{font-size:17px}
+.bib-start{display:grid;gap:10px;padding:18px;border-radius:26px;background:var(--surface);box-shadow:var(--e1);margin-bottom:12px}
+.bib-start>b{font:800 20px/1.2 var(--f-display)}
+.bib-start>small{color:var(--ink-3);font:500 13.5px/1.45 var(--f-ui)}
+.brl-grid{display:grid;grid-template-columns:1fr;gap:10px}
+@media (min-width:560px){.brl-grid{grid-template-columns:1fr 1fr}}
+.brl{appearance:none;border:0;text-align:left;font:inherit;color:inherit;cursor:pointer;display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:22px;background:var(--surface);box-shadow:var(--e1);transition:transform .15s;animation:v27in .45s ease both}
+.brl:active{transform:scale(.98)}
+.brl-e{width:46px;height:46px;border-radius:16px;display:grid;place-items:center;font-size:24px;flex:none;background:linear-gradient(135deg,color-mix(in srgb,var(--acc) 16%,var(--surface)),color-mix(in srgb,var(--gold,#e0a530) 16%,var(--surface)))}
+.brl-t{display:grid;gap:3px;min-width:0}
+.brl-t b{font:700 15px/1.25 var(--f-ui)}
+.brl-t small{color:var(--ink-3);font:500 12.5px/1.35 var(--f-ui)}
+.brl-t em{font:650 11.5px/1.3 var(--f-ui);font-style:normal;color:var(--acc)}
+.bib-stats{display:grid;gap:8px}
+.bib-st{display:flex;align-items:center;gap:10px;padding:12px;border-radius:20px;background:var(--surface);box-shadow:var(--e1)}
+.bib-st .av{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;color:#fff;font:700 13px/1 var(--f-ui);flex:none}
+.bib-st>b{flex:1;font:650 14.5px/1.2 var(--f-ui);display:flex;align-items:center;gap:4px}
+.bib-st>span{display:grid;justify-items:center;min-width:52px}
+.bib-st em{font:800 18px/1 var(--f-display);font-style:normal;color:var(--c,var(--ink))}
+.bib-st small{font:500 10.5px/1.2 var(--f-ui);color:var(--ink-3);text-align:center}
+/* Utfordringer */
+.qx-stand{display:grid;gap:10px;padding:16px;border-radius:24px;background:var(--surface);box-shadow:var(--e1);margin-bottom:6px}
+.qx-sr{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.qx-sr>div{display:grid;justify-items:center;gap:3px;padding:14px 8px;border-radius:18px;background:var(--fill);text-align:center;transition:transform .3s}
+.qx-sr>div.lead{background:linear-gradient(160deg,color-mix(in srgb,var(--gold,#e0a530) 22%,var(--surface)),var(--surface));box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--gold,#e0a530) 50%,transparent)}
+.qx-sr .av{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;color:#fff;font:700 13px/1 var(--f-ui)}
+.qx-sr .v27-med.lg{width:34px;height:34px}
+.qx-sr b{font:650 14px/1.2 var(--f-ui)}
+.qx-sr em{font:800 30px/1 var(--f-display);font-style:normal;letter-spacing:-.03em}
+.qx-sr small{color:var(--ink-3);font:500 11px/1.3 var(--f-ui)}
+.qx-list{display:grid;gap:10px}
+.qx-card{display:grid;gap:12px;padding:14px;border-radius:24px;background:var(--surface);box-shadow:var(--e1);animation:v27in .45s ease both}
+.qx-card.sm{gap:10px;padding:12px}
+.qx-top{appearance:none;border:0;background:none;font:inherit;color:inherit;text-align:left;cursor:pointer;display:flex;gap:12px;align-items:center;padding:0}
+.qx-top>span:last-child{display:grid;gap:2px;min-width:0}
+.qx-top b{font:700 15px/1.25 var(--f-ui)}
+.qx-top small{color:var(--ink-3);font:500 12px/1.3 var(--f-ui)}
+.qx-e{width:42px;height:42px;border-radius:15px;display:grid;place-items:center;font-size:22px;flex:none;background:linear-gradient(135deg,color-mix(in srgb,var(--gold,#e0a530) 20%,var(--surface)),color-mix(in srgb,var(--acc) 14%,var(--surface)))}
+.qx-bars{display:grid;gap:8px}
+.qx-b{display:grid;grid-template-columns:auto 82px 1fr auto;gap:8px;align-items:center}
+.qx-b b{font:600 13px/1.2 var(--f-ui);display:flex;align-items:center;gap:3px;white-space:nowrap;overflow:hidden}
+.qx-b em{font:700 12.5px/1 var(--f-ui);font-style:normal;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.qx-b .av.xs{margin:0}
+.qx-team{display:flex;gap:12px;align-items:center}
+.qx-team .v29-ring{width:56px;height:56px}
+.qx-team .v29-ring b{font-size:12px}
+.qx-team>span{display:grid;gap:2px}
+.qx-team small{color:var(--ink-3);font:500 12.5px/1.3 var(--f-ui)}
+.qx-ck{appearance:none;border:0;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;height:44px;border-radius:14px;background:var(--fill);color:var(--ink);font:650 14px/1 var(--f-ui);box-shadow:inset 0 0 0 1.5px var(--line);transition:background .2s,color .2s,transform .15s}
+.qx-ck:active{transform:scale(.97)}
+.qx-ck.on{background:var(--ok,#1f8a4c);color:#fff;box-shadow:none}
+.qxt-list{display:grid;gap:8px}
+.qxt{appearance:none;border:0;font:inherit;color:inherit;text-align:left;cursor:pointer;display:flex;gap:12px;align-items:center;padding:12px;border-radius:20px;background:var(--surface);box-shadow:var(--e1);transition:transform .15s}
+.qxt:active{transform:scale(.98)}
+.qxt>span:nth-child(2){flex:1;min-width:0;display:grid;gap:2px}
+.qxt b{font:650 14.5px/1.25 var(--f-ui)}
+.qxt small{color:var(--ink-3);font:500 12px/1.3 var(--f-ui)}
+.qxt em{font:800 13px/1 var(--f-ui);font-style:normal;color:#9a6a00;background:color-mix(in srgb,var(--gold,#e0a530) 22%,transparent);padding:6px 9px;border-radius:99px}
+:root[data-mode="dark"] .qxt em{color:#ffd27a}
+.qx-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.qx-d{display:grid;justify-items:center;gap:4px;padding:6px 0;border-radius:12px}
+.qx-d.cur{background:color-mix(in srgb,var(--acc) 10%,transparent)}
+.qx-d.fut{opacity:.4}
+.qx-d small{font:600 10.5px/1 var(--f-ui);color:var(--ink-3);text-transform:capitalize}
+.qx-d .br-ck{width:26px;height:26px}
+.qx-d span.br-ck{width:18px;height:18px}
+/* Oppgaver: gjort i dag */
+.v29-out{animation:v29out .45s cubic-bezier(.4,0,.2,1) forwards!important;pointer-events:none}
+@keyframes v29out{to{opacity:0;transform:translateX(40px) scale(.94);filter:blur(2px)}}
+.v29-done{display:grid;gap:4px;margin-top:10px;padding:10px 12px;border-radius:20px;background:color-mix(in srgb,var(--ok,#1f8a4c) 7%,var(--surface));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ok,#1f8a4c) 18%,transparent)}
+.v29-done .eyebrow{margin-bottom:2px}
+.v29-dr{display:flex;align-items:center;gap:10px;padding:5px 0;animation:v27in .4s ease both}
+.v29-dr>span:nth-child(2){flex:1;min-width:0;display:grid;gap:1px}
+.v29-dr b{font:600 14px/1.25 var(--f-ui);text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--ink) 30%,transparent)}
+.v29-dr small{color:var(--ink-3);font:500 12px/1.3 var(--f-ui)}
+.v29-tick{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--c,var(--ok,#1f8a4c));color:#fff;flex:none}
+.v29-ty{font-size:18px}
+.v29-since{background:color-mix(in srgb,var(--acc) 8%,transparent)}
+/* Kart */
+.v29-map{height:min(52vh,420px)!important;border-radius:22px;margin-bottom:12px}
+.v29-mini{height:120px!important;border-radius:16px;margin:-2px 0 10px}
+.lv-mine.has-map{display:block}
+.v29-nomap{display:grid;justify-items:center;gap:6px;text-align:center;padding:30px 18px;border-radius:22px;background:var(--fill);margin-bottom:12px}
+.v29-nomap span{font-size:40px}
+.v29-nomap b{font:700 17px/1.2 var(--f-ui)}
+.v29-nomap small{color:var(--ink-3);max-width:300px}
+.v29-who{display:grid;gap:8px}
+.v29-who>div{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:18px;background:var(--fill)}
+.v29-who .av{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:#fff;font:700 13px/1 var(--f-ui);flex:none}
+.v29-who>div>span{flex:1;min-width:0;display:grid;gap:1px}
+.v29-who small{color:var(--ink-3);font:500 12px/1.3 var(--f-ui)}
+.v29-alw{display:flex;gap:12px;align-items:flex-start;margin-top:12px;padding:14px;border-radius:18px;background:var(--surface);box-shadow:var(--e1);cursor:pointer}
+.v29-alw input{width:22px;height:22px;margin-top:2px;accent-color:var(--acc);flex:none}
+.v29-alw span{display:grid;gap:3px}
+.v29-alw small{color:var(--ink-3);font:500 12.5px/1.4 var(--f-ui)}
+/* Inngangene */
+.v29-c{font-weight:650}
+.v29-disc{display:flex;gap:14px;align-items:center;padding:16px;border-radius:24px;margin:6px 0 14px;cursor:pointer;color:#fff;background:radial-gradient(120% 140% at 0% 0%,#f0b46a 0%,transparent 55%),linear-gradient(135deg,#c76a4a,#7a4fa8);box-shadow:0 18px 34px -24px rgba(90,50,120,.8);animation:v27in .6s ease both}
+.v29-disc>span{font-size:30px;width:52px;height:52px;border-radius:18px;display:grid;place-items:center;background:rgba(255,255,255,.18);flex:none}
+.v29-disc>div{flex:1;display:grid;gap:3px}
+.v29-disc b{font:750 17px/1.2 var(--f-ui)}
+.v29-disc small{font:500 12.5px/1.4 var(--f-ui);color:rgba(255,255,255,.88)}
+.v29-disc .icon-btn{color:#fff;background:rgba(255,255,255,.16)}
+.v29-more{appearance:none;border:0;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px;width:100%;height:46px;margin:6px 0 4px;border-radius:16px;background:var(--surface);box-shadow:var(--e1);color:var(--ink-2);font:650 14px/1 var(--f-ui)}
+.v29-more .ic{transform:rotate(90deg)}
+.bib-st .av,.qx-sr .av,.v29-who .av,.br-mr .av,.yb-p .av,.dt-row .av,.br-quote .av{padding:0!important;min-width:0!important;max-width:none;aspect-ratio:1/1;flex:none}
+.av.xs{padding:0!important;min-width:0!important;aspect-ratio:1/1}
+.v29-dm{appearance:none;border:0;font:inherit;color:inherit;cursor:pointer;display:flex;flex-wrap:wrap;gap:6px;align-items:center;width:100%;margin:10px 0 4px;padding:10px 12px;border-radius:18px;background:color-mix(in srgb,var(--ok,#1f8a4c) 8%,var(--surface));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ok,#1f8a4c) 18%,transparent);text-align:left;animation:v27in .5s ease both}
+.v29-dmh{display:inline-flex;align-items:center;gap:5px;font:700 12.5px/1 var(--f-ui);color:var(--ok,#1f8a4c);margin-right:2px}
+.v29-dmc{display:inline-flex;align-items:center;padding:4px 10px 4px 4px;border-radius:99px;background:var(--surface);font:600 12.5px/1.2 var(--f-ui);text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--ink) 30%,transparent)}
+.v29-dmc .av.xs{margin-right:5px}
+.v29-dmc.more{padding:4px 10px;text-decoration:none;color:var(--ink-3)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 <style id="member-colors"></style>
@@ -9957,7 +10097,7 @@ document.addEventListener('pointerdown', e => {
 function qcCtaCards(){ return '<button class="qc-card hp" data-act="hp-open"><span class="qc-ic">'+ic('spark')+'</span><span><b>Lag husplan</b><small>Velg rom og dyr, få en ferdig plan</small></span>'+ic('chevR','xs')+'</button><button class="qc-card lb" data-act="lb-open"><span class="qc-ic">'+ic('grid')+'</span><span><b>Oppgavebanken</b><small>'+CHORE_LIB.length+' ferdige oppgaver med bilder</small></span>'+ic('chevR','xs')+'</button>'; }
 
 /* ================= v13: Enklere bruk og grunnmur ================= */
-const APP_VER = '28';
+const APP_VER = '29';
 
 /* ---- Én «Legg til» som forstår alt ---- */
 const BILL_RX = /(\d[\d\s ]*(?:[.,]\d+)?)\s*(?:kr\b|kroner|,-)/i;
@@ -10096,6 +10236,10 @@ document.addEventListener('touchend', async () => {
 
 /* ---- Nytt i appen ---- */
 const NEWS13 = [
+  ['book','Bibel har fått sin egen side','Under Sammen, øverst på I dag og under Mer. Over 50 leseplaner: hele Bibelen, enkeltbøker, temaer, planer for par og høytider. Poeng for hver dag dere leser.'],
+  ['trophy','Utfordringer med poeng','Snaut 40 utfordringer for Bibel, samliv, hjemmet, hverdagen og penger. Duell eller sammen, med stilling for måneden. Poengene teller i uka deres.'],
+  ['check','Du ser hvem som gjorde hva','Oppgaver glir bort når de er gjort, «Gjort i dag» viser hvem som tok hva, og den andre får beskjed med en gang.'],
+  ['map','Hvor er vi?','Kart med dere begge, sist kjente posisjon og et valg for å alltid være synlig for hverandre.'],
   ['book','Bibelleseplaner','Les Bibelen sammen eller hver for dere: ferdige planer eller deres egen. Dere ser hvor langt den andre har kommet, kan heie, konkurrere om flest kapitler i uka eller ha et felles mål.'],
   ['gift','Ønskeboksen og takkeloggen','Legg små ønsker i boksen, så trekker den andre ett når det passer. Si takk med ett trykk, også for husarbeid den andre gjorde i dag.'],
   ['camera','Månedens minne og årsboka','Velg ett minne for hver måned. Årsboka viser dem sammen med året deres i tall.'],
@@ -11462,7 +11606,7 @@ window.__tospannDev = () => ({S, put, render, LV, FX, liveStop});
 { const h0 = hubHTML; hubHTML = function(){ const h = h0(), ps = petList(); if (!ps.length) return h; return h.replace('<div class="tiles"', '<div class="hub-pets">'+ps.map(p => petRowHTML(p)).join('')+'</div><div class="tiles"'); }; }
 
 /* ================= v17: oppdatering i appen, ukeplan og smarte hint ================= */
-const WEB_VER = 28;
+const WEB_VER = 29;
 const UPD = {base:'https://raw.githubusercontent.com/ai2025no/tospann-releases/main/', st:'idle', info:null, err:'', pct:0};
 function updOn(){ return nat('updSave'); }
 function nativeVer(){ try { return NATIVE && NATIVE.appVersion ? String(NATIVE.appVersion()) : ''; } catch(e){ return ''; } }
@@ -13522,6 +13666,425 @@ TOG_SEGS.splice(Math.max(0, TOG_SEGS.findIndex(s => s[0]==='oss')) + 1, 0, ['les
   if (/(årsbok|månedens minne)/.test(low)){ setTimeout(() => ACT['yb-open'](), 400); return {text:'Her er årsboka deres.'}; }
   return al7(text); }; }
 AI_SUGG.splice(2, 0, 'Jeg har lest dagens kapitler', 'Hvor langt har vi lest?');
+
+/* ================= v29: Bibel som egen side, utfordringer med poeng, beskjed når oppgaver gjøres, kart og ryddigere I dag ================= */
+const V29 = {cnt:0, hid:0, ann:new Set(), since:0, sweepAt:0};
+if (!S.quest) S.quest = new Map();
+try { if (!BK_COLS.includes('quest')) BK_COLS.push('quest'); } catch(e){}
+{ const sub5 = subscribe; subscribe = function(){ sub5(); try { DB.db.collection('quest').onSnapshot(q => { S.quest = new Map(q.docs.map(d => [d.id, Object.assign({}, d.data(), {id:d.id})])); dirty(); }, () => {}); } catch(e){} }; }
+function v29Me(){ return S.me || members()[0].id; }
+function v29Ring(pct, cls, label){ const r = 26, c = 2*Math.PI*r, o = c*(1 - Math.max(0, Math.min(1, pct))); return '<span class="v29-ring '+(cls || '')+'"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="'+r+'" class="tr"/><circle cx="32" cy="32" r="'+r+'" class="fg" stroke-dasharray="'+c.toFixed(1)+'" stroke-dashoffset="'+o.toFixed(1)+'"/></svg><b>'+(label != null ? label : Math.round(pct*100)+'%')+'</b></span>'; }
+
+/* ======================= Bibel: stort planbibliotek ======================= */
+const BIB_IX = new Map(BIB.map((b, i) => [b[0].toLowerCase(), i]));
+function brParse(s){ const out = []; String(s).split('·').forEach(part => { const m = /^\s*(\d?\s?[A-Za-zÆØÅæøå]+)\s+(\d+)(?:\s*[–-]\s*(\d+))?\s*$/.exec(part); if (!m) return; const b = BIB_IX.get(m[1].replace(/\s+/g, ' ').toLowerCase()); if (b == null) return; const a = +m[2], z = +(m[3] || m[2]); for (let c = a; c <= Math.min(z, BIB[b][2]); c++) out.push([b, c]); }); return out; }
+const BR_CATS = [['aktuelt', 'Aktuelt nå'], ['pop', 'Populære'], ['kort', 'Korte'], ['par', 'For par'], ['tema', 'Temaer'], ['bok', 'Bøker'], ['nt', 'Nye testamente'], ['hel', 'Hele Bibelen'], ['hoy', 'Høytider']];
+const BRR = brRange;
+const BR_LIB = [
+  {k:'bib365', e:'📖', t:'Hele Bibelen på ett år', d:'Litt fra Det gamle testamentet, Det nye testamentet og Salmene hver dag.', days:365, streams:[BRR(0, 38).filter(i => i!==18 && i!==19), BRR(39, 65), [18, 19]], c:['pop', 'hel']},
+  {k:'bib365s', e:'📚', t:'Hele Bibelen i rekkefølge på ett år', d:'Fra 1. Mosebok til Johannes’ åpenbaring.', days:365, streams:[BRR(0, 65)], c:['hel']},
+  {k:'bib2y', e:'🐢', t:'Hele Bibelen på to år', d:'Rolig tempo: under to kapitler om dagen.', days:730, streams:[BRR(0, 38).filter(i => i!==18 && i!==19), BRR(39, 65), [18, 19]], c:['hel']},
+  {k:'bib90', e:'🔥', t:'Hele Bibelen på 90 dager', d:'For de modige: rundt 13 kapitler om dagen.', days:90, streams:[BRR(0, 65)], c:['hel']},
+  {k:'gt365', e:'🏛️', t:'Det gamle testamentet på ett år', d:'Fra skapelsen til Malaki.', days:365, streams:[BRR(0, 38)], c:['hel']},
+  {k:'nt90', e:'✝️', t:'Det nye testamentet på 90 dager', d:'Rundt tre kapitler om dagen.', days:90, streams:[BRR(39, 65)], c:['pop', 'nt']},
+  {k:'nt30', e:'⚡', t:'Det nye testamentet på 30 dager', d:'Intenst: rundt ni kapitler om dagen.', days:30, streams:[BRR(39, 65)], c:['nt']},
+  {k:'nt180', e:'🌱', t:'Det nye testamentet på et halvt år', d:'Halvannet kapittel om dagen.', days:180, streams:[BRR(39, 65)], c:['nt']},
+  {k:'nt260', e:'🕯️', t:'Det nye testamentet, ett kapittel om dagen', d:'260 dager med ett kapittel hver dag.', days:260, streams:[BRR(39, 65)], c:['nt']},
+  {k:'evang30', e:'🌿', t:'Evangeliene på 30 dager', d:'Matteus, Markus, Lukas og Johannes.', days:30, streams:[[39, 40, 41, 42]], c:['pop', 'nt', 'bok']},
+  {k:'mark16', e:'🦁', t:'Markus på 16 dager', d:'Det korteste evangeliet. Perfekt start.', days:16, streams:[[40]], c:['pop', 'kort', 'bok', 'nt']},
+  {k:'joh21', e:'🕊️', t:'Johannes på 21 dager', d:'«I begynnelsen var Ordet.»', days:21, streams:[[42]], c:['pop', 'bok', 'nt']},
+  {k:'luk24', e:'🩺', t:'Lukas på 24 dager', d:'Legen Lukas forteller grundig om Jesu liv.', days:24, streams:[[41]], c:['bok', 'nt']},
+  {k:'matt28', e:'👑', t:'Matteus på 28 dager', d:'Med Bergprekenen og misjonsbefalingen.', days:28, streams:[[39]], c:['bok', 'nt']},
+  {k:'apg28', e:'🔥', t:'Apostlenes gjerninger på 28 dager', d:'Hvordan kirken begynte.', days:28, streams:[[43]], c:['bok', 'nt']},
+  {k:'rom16', e:'⚖️', t:'Romerbrevet på 16 dager', d:'Paulus om nåde, tro og håp.', days:16, streams:[[44]], c:['bok', 'nt']},
+  {k:'brev40', e:'✉️', t:'Paulus’ brev på 40 dager', d:'Fra Romerbrevet til Filemonbrevet.', days:40, streams:[BRR(44, 56)], c:['nt']},
+  {k:'hebr13', e:'⚓', t:'Hebreerbrevet på 13 dager', d:'Troens helter og et anker for sjelen.', days:13, streams:[[57]], c:['kort', 'bok', 'nt']},
+  {k:'jak5', e:'🛠️', t:'Jakobs brev på 5 dager', d:'Tro som synes i hverdagen.', days:5, streams:[[58]], c:['kort', 'bok', 'nt']},
+  {k:'ef6', e:'🛡️', t:'Efeserbrevet på 6 dager', d:'Om nåde, enhet og Guds rustning.', days:6, streams:[[48]], c:['kort', 'bok', 'nt']},
+  {k:'fil4', e:'😊', t:'Filipperbrevet på 4 dager', d:'Gledens brev.', days:4, streams:[[49]], c:['kort', 'bok', 'nt']},
+  {k:'johbr7', e:'💌', t:'Johannesbrevene på en uke', d:'«Gud er kjærlighet.»', days:7, streams:[[61, 62, 63]], c:['kort', 'bok', 'nt']},
+  {k:'ap22', e:'🌅', t:'Johannes’ åpenbaring på 22 dager', d:'Bibelens siste bok.', days:22, streams:[[65]], c:['bok', 'nt']},
+  {k:'sal30', e:'🎵', t:'Salmenes bok på 30 dager', d:'Fem salmer om dagen.', days:30, streams:[[18]], c:['pop', 'bok']},
+  {k:'sal150', e:'🎶', t:'Salmene, én om dagen', d:'150 dager med en salme hver dag.', days:150, streams:[[18]], c:['bok']},
+  {k:'ordsp31', e:'💡', t:'Ordspråkene på en måned', d:'Ett kapittel om dagen.', days:31, streams:[[19]], c:['bok']},
+  {k:'fork12', e:'🌬️', t:'Forkynneren på 12 dager', d:'«Alt har sin tid.»', days:12, streams:[[20]], c:['kort', 'bok']},
+  {k:'visdom', e:'🦉', t:'Visdomsbøkene på 60 dager', d:'Job, Salmene, Ordspråkene, Forkynneren og Høysangen.', days:60, streams:[[17, 18, 19, 20, 21]], c:['bok']},
+  {k:'gen50', e:'🌍', t:'Første Mosebok på 50 dager', d:'Skapelsen, Abraham, Jakob og Josef.', days:50, streams:[[0]], c:['bok']},
+  {k:'mos60', e:'⛰️', t:'Mosebøkene på 60 dager', d:'Fra skapelsen til Moses’ død.', days:60, streams:[BRR(0, 4)], c:['bok']},
+  {k:'rut4', e:'🌾', t:'Rut på 4 dager', d:'En av Bibelens vakreste kjærlighetshistorier.', days:4, streams:[[7]], c:['kort', 'bok', 'par']},
+  {k:'est10', e:'👸', t:'Ester på 10 dager', d:'Mot «for en tid som denne».', days:10, streams:[[16]], c:['kort', 'bok']},
+  {k:'dan12', e:'🦁', t:'Daniel på 12 dager', d:'Løvehulen, ildovnen og drømmer.', days:12, streams:[[26]], c:['kort', 'bok']},
+  {k:'jona4', e:'🐋', t:'Jona på 4 dager', d:'Profeten som prøvde å stikke av.', days:4, streams:[[31]], c:['kort', 'bok']},
+  {k:'profeter', e:'📜', t:'De store profetene på 60 dager', d:'Jesaja, Jeremia, Klagesangene, Esekiel og Daniel.', days:60, streams:[BRR(22, 26)], c:['bok']},
+  {k:'smaa', e:'📯', t:'De tolv små profetene på 30 dager', d:'Fra Hosea til Malaki.', days:30, streams:[BRR(27, 38)], c:['bok']},
+  {k:'par', e:'💞', t:'Kjærlighet og samliv for par', d:'Ti tekster om å høre sammen, lest av dere to.', list:['1 Mos 2', 'Høys 2', 'Rut 1', 'Ordsp 31', 'Fork 4', '1 Kor 13', 'Ef 5', 'Kol 3', '1 Pet 3', '1 Joh 4'], c:['pop', 'par', 'kort', 'tema']},
+  {k:'parbonn', e:'🙏', t:'Be sammen i 14 dager', d:'En salme å be ut fra hver kveld.', list:['Sal 1', 'Sal 5', 'Sal 16', 'Sal 19', 'Sal 23', 'Sal 27', 'Sal 34', 'Sal 37', 'Sal 46', 'Sal 63', 'Sal 84', 'Sal 91', 'Sal 121', 'Sal 139'], c:['par', 'kort', 'tema']},
+  {k:'familie', e:'👨‍👩‍👧', t:'Bibelfortellinger for hele familien', d:'Fjorten fortellinger barna husker.', list:['1 Mos 1', '1 Mos 6', '1 Mos 12', '1 Mos 22', '1 Mos 37', '2 Mos 14', 'Jos 6', '1 Sam 17', 'Dan 6', 'Jona 1–2', 'Luk 2', 'Mark 4', 'Luk 15', 'Luk 24'], c:['par', 'kort', 'tema']},
+  {k:'kjaer', e:'❤️', t:'Kjærlighet', d:'Hva Bibelen sier om å elske og bli elsket.', list:['1 Kor 13', '1 Joh 4', 'Joh 15', 'Rom 12', 'Høys 8', 'Ef 3', 'Joh 3'], c:['par', 'kort', 'tema']},
+  {k:'haap', e:'🌤️', t:'Håp i tunge dager', d:'Sju tekster når livet er tungt.', list:['Sal 23', 'Sal 46', 'Jes 40', 'Klag 3', 'Rom 8', '2 Kor 4', 'Åp 21'], c:['pop', 'kort', 'tema']},
+  {k:'fred', e:'🍃', t:'Fred i stedet for bekymring', d:'Når tankene ikke vil gi seg.', list:['Matt 6', 'Fil 4', 'Sal 4', 'Jes 26', 'Joh 14', 'Sal 121', '1 Pet 5'], c:['kort', 'tema']},
+  {k:'bonn', e:'🙌', t:'Lær å be', d:'Bønner og bønnelivet i Bibelen.', list:['Matt 6', 'Luk 11', 'Sal 139', 'Dan 9', 'Joh 17', 'Fil 4', 'Jak 5'], c:['kort', 'tema']},
+  {k:'tilgi', e:'🤝', t:'Tilgivelse', d:'Å få og gi tilgivelse.', list:['Sal 51', 'Sal 32', 'Luk 15', 'Matt 18', 'Ef 4', 'Kol 3', '1 Joh 1'], c:['kort', 'tema', 'par']},
+  {k:'takk', e:'🙏', t:'Takknemlighet', d:'Sju dager med takk.', list:['Sal 100', 'Sal 103', 'Sal 136', 'Luk 17', 'Fil 4', 'Kol 3', '1 Tess 5'], c:['kort', 'tema']},
+  {k:'mot', e:'🦅', t:'Mot og tillit', d:'Når du trenger å være sterk.', list:['Jos 1', '5 Mos 31', 'Sal 27', 'Jes 41', 'Dan 3', 'Est 4', '2 Tim 1'], c:['kort', 'tema']},
+  {k:'aand', e:'🔥', t:'Den hellige ånd', d:'Hvem Ånden er og hva han gjør.', list:['Joh 14', 'Joh 16', 'Apg 2', 'Rom 8', '1 Kor 12', 'Gal 5', 'Ef 1'], c:['kort', 'tema']},
+  {k:'ident', e:'🪞', t:'Hvem du er i Kristus', d:'Identitet og verdi.', list:['Ef 1', 'Ef 2', 'Rom 6', 'Rom 8', 'Gal 2', 'Kol 3', '1 Pet 2'], c:['kort', 'tema']},
+  {k:'berg', e:'⛰️', t:'Bergprekenen', d:'Jesu mest kjente tale.', list:['Matt 5', 'Matt 6', 'Matt 7', 'Luk 6', 'Jak 1'], c:['kort', 'tema']},
+  {k:'lign', e:'🌱', t:'Jesu lignelser', d:'Ti dager med fortellingene Jesus fortalte.', list:['Matt 13', 'Mark 4', 'Luk 8', 'Luk 10', 'Luk 14', 'Luk 15', 'Luk 16', 'Luk 18', 'Matt 20', 'Matt 25'], c:['kort', 'tema']},
+  {k:'under', e:'✨', t:'Jesu under', d:'Ti dager med undrene i evangeliene.', list:['Joh 2', 'Mark 1', 'Mark 2', 'Mark 4', 'Mark 5', 'Joh 6', 'Joh 9', 'Joh 11', 'Luk 7', 'Luk 17'], c:['kort', 'tema']},
+  {k:'advent', e:'🕯️', t:'Advent: 24 dager mot jul', d:'Profetiene og løftene som peker mot jul.', list:['Jes 7', 'Jes 9', 'Jes 11', 'Jes 35', 'Jes 40', 'Jes 42', 'Jes 52', 'Jes 53', 'Jes 55', 'Jes 60', 'Jes 61', 'Mika 5', 'Sak 9', 'Mal 3', 'Sal 2', 'Sal 24', 'Sal 96', 'Sal 98', 'Matt 1', 'Luk 1', 'Joh 1', 'Gal 4', 'Fil 2', 'Luk 2'], c:['hoy'], m:[11, 12]},
+  {k:'jul7', e:'⭐', t:'Juleevangeliet på en uke', d:'Fra profetiene til krybben.', list:['Jes 9', 'Mika 5', 'Luk 1', 'Matt 1', 'Luk 2', 'Matt 2', 'Joh 1'], c:['hoy', 'kort'], m:[12]},
+  {k:'nyttar', e:'🎆', t:'Nytt år, ny start', d:'Sju dager for et nytt kapittel.', list:['Klag 3', 'Jes 43', '2 Kor 5', 'Fil 3', 'Sal 90', 'Ordsp 3', 'Åp 21'], c:['hoy', 'kort'], m:[12, 1]},
+  {k:'paske', e:'✝️', t:'Påskeuka', d:'Fra palmesøndag til oppstandelsen.', list:['Matt 21', 'Matt 26', 'Joh 13', 'Joh 17', 'Joh 18', 'Joh 19', 'Joh 20', 'Luk 24'], c:['hoy', 'kort'], m:[3, 4]},
+  {k:'pinse', e:'🕊️', t:'Pinse', d:'Ånden kommer.', list:['Joel 3', 'Apg 1', 'Apg 2', 'Joh 14', 'Gal 5'], c:['hoy', 'kort'], m:[5, 6]},
+];
+BR_LIB.forEach(x => { if (x.list) x.days = x.list.length; });
+function brTplDays(x){ return x.list ? x.list.length : x.days; }
+function brTplCh(x){ return x.list ? x.list.reduce((a, s) => a + brParse(s).length, 0) : x.streams.reduce((a, st) => a + brChapters(st).length, 0); }
+/* Planer med egne dager (temaplaner) */
+{ const bd0 = brDays; brDays = function(p){ if (!p.list) return bd0(p); const key = p.id+':list'; if (BRC.has(key)) return BRC.get(key); const out = p.list.map(brParse); BRC.set(key, out); return out; }; }
+/* Poeng for lesing: 2 poeng per dag pluss 1 per kapittel, så det teller i uka deres */
+function brPts(day){ return 2 + (day ? day.length : 0); }
+{ const bm0 = brMark; brMark = async function(p, i, on){
+  const ok = await bm0(p, i, on); if (!ok || !S.me) return ok;
+  const id = 'br_'+p.id+'_'+S.me+'_'+i;
+  try { if (on){ const day = brDays(p)[i]; await put('completions', {id, choreId:null, bible:p.id, title:'Leste '+brLabel(day), by:S.me, points:brPts(day), base:brPts(day), date:today(), at:new Date().toISOString()}); } else if (S.completions.get(id)) await del('completions', id); } catch(e){}
+  return ok;
+}; }
+
+/* ---------- Bibel-siden ---------- */
+const BIBV = {tab:'idag', cat:null, q:'', pick:null};
+function brSeason(){ const m = new Date().getMonth() + 1; return BR_LIB.filter(x => x.m && x.m.includes(m)); }
+function brLibCard(x){
+  const n = brTplCh(x), days = brTplDays(x), per = Math.round(n/days*10)/10;
+  return '<button class="brl" data-act="brl-pick" data-v="'+x.k+'"><span class="brl-e">'+x.e+'</span><span class="brl-t"><b>'+esc(x.t)+'</b><small>'+esc(x.d)+'</small><em>'+days+' dager · '+n+' kap. · '+(per >= 1 ? per+' om dagen' : 'kort lesing')+'</em></span></button>';
+}
+function bibStatsHTML(){
+  const ms = members(), ws = weekStart(today()), a = brActive();
+  const rows = ms.map(m => { let wk = 0, st = 0, tot = 0; a.forEach(p => { if (!(p.who || []).includes(m.id)) return; const s = brStat(p, m.id); wk += s.wk; st = Math.max(st, s.streak); tot += s.chapters; }); let pts = 0; for (const c of S.completions.values()) if (c.bible && c.by===m.id && c.date >= ws) pts += c.points || 0; return {m, wk, st, tot, pts}; });
+  const lead = rows.length > 1 && rows[0].wk !== rows[1].wk ? (rows[0].wk > rows[1].wk ? rows[0] : rows[1]) : null;
+  return '<div class="bib-stats">'+rows.map(r => '<div class="bib-st p-'+r.m.id+'">'+avDot(r.m.id)+'<b>'+(lead===r ? '<i class="v27-med" style="'+v27Bg('medalje-gull.webp')+'"></i> ' : '')+esc(r.m.name)+'</b><span><em>'+r.wk+'</em><small>kap. denne uka</small></span><span><em>'+r.st+'</em><small>på rad</small></span><span><em>'+r.pts+'</em><small>poeng</small></span></div>').join('')+'</div>';
+}
+function bibPageHTML(){
+  const me = v29Me(), a = brActive(), tabs = [['idag', 'I dag'], ['planer', 'Planer'], ['utf', 'Utfordringer']];
+  let body = '';
+  if (BIBV.tab==='idag'){
+    const mine = brMine();
+    body = (mine.length ? mine.map(p => { const s = brStat(p, me), ds = brDays(p), op = (p.who || []).find(m => m !== me), os = op ? brStat(p, op) : null;
+        return '<div class="bib-today">'+v29Ring(s.total ? s.chapters/s.total : 0, 'big', (s.finished ? '✓' : s.pct+'%'))
+          + '<div class="bib-tm"><small>'+esc(p.e || '📖')+' '+esc(p.t)+'</small><b>'+(s.finished ? 'Ferdig! 🎉' : esc(brLabel(ds[s.next])))+'</b><span>'+(s.finished ? s.chapters+' kapitler lest' : 'Dag '+(s.next + 1)+' av '+p.days+' · '+esc(brPace(s)))+'</span>'
+          + (os ? '<span class="bib-op p-'+op+'">'+avDot(op, 'xs')+esc(nameOf(op))+': '+(os.todayDone ? 'har lest i dag ✓' : os.finished ? 'ferdig' : 'dag '+(os.next + 1)+' · '+esc(brPace(os).toLowerCase()))+'</span>' : '')
+          + '<div class="row-btns">'+(!s.finished ? (s.todayDone && !s.behind ? '<span class="bib-done">'+ic('check', 'xs')+'Lest i dag</span><button class="btn small" data-act="br-read" data-id="'+esc(p.id)+'">Les videre</button>' : '<button class="btn small primary" data-act="br-read" data-id="'+esc(p.id)+'">'+ic('check', 'xs')+'Jeg har lest</button>') : '')+'<button class="btn small ghost" data-act="br-plan" data-id="'+esc(p.id)+'">Detaljer</button></div></div></div>'; }).join('')
+      : '<div class="bib-start"><b>Kom i gang</b><small>Velg en plan dere vil lese. Dere ser hvor langt den andre har kommet, får poeng for hver dag og kan konkurrere eller ha et felles mål.</small><div class="brl-grid">'+(brSeason().slice(0, 2).concat(['mark16', 'par', 'evang30', 'haap'].map(k => BR_LIB.find(x => x.k===k)))).slice(0, 4).map(brLibCard).join('')+'</div><button class="btn primary" data-act="bib-tab" data-v="planer">Se alle '+BR_LIB.length+' planene</button></div>')
+      + (a.length ? '<h4 class="v19-sub">Hvordan dere ligger an</h4>'+bibStatsHTML() : '')
+      + qxMiniHTML('bibel');
+  } else if (BIBV.tab==='planer'){
+    const cat = BIBV.cat || (brSeason().length ? 'aktuelt' : 'pop'), q = BIBV.q.trim().toLowerCase();
+    const list = q ? BR_LIB.filter(x => (x.t+' '+x.d).toLowerCase().includes(q)) : cat==='aktuelt' ? brSeason() : BR_LIB.filter(x => x.c.includes(cat));
+    body = (a.length ? '<h4 class="v19-sub">Planene deres</h4><div class="br-list">'+a.map(brCardHTML).join('')+'</div>' : '')
+      + '<h4 class="v19-sub">Finn en ny plan</h4><div class="shop-add"><input id="bib-q" placeholder="Søk: Johannes, håp, jul …" value="'+esc(BIBV.q)+'" data-in="bib-q" autocomplete="off"></div>'
+      + '<div class="chips bib-cats">'+BR_CATS.filter(c => c[0]!=='aktuelt' || brSeason().length).map(c => '<button class="chip'+(!q && cat===c[0] ? ' on' : '')+'" data-act="bib-cat" data-v="'+c[0]+'">'+esc(c[1])+'</button>').join('')+'<button class="chip" data-act="br-new" data-v="egen">✏️ Lag deres egen</button></div>'
+      + '<div class="brl-grid">'+list.map(brLibCard).join('')+'</div>';
+  } else body = qxListHTML('bibel', true);
+  return '<div class="bib-hero"><span class="bib-hi">📖</span><div><h3>Bibel</h3><p>'+(a.length ? a.length+' '+(a.length===1 ? 'plan' : 'planer')+' i gang · '+BR_LIB.length+' å velge mellom' : BR_LIB.length+' leseplaner, utfordringer og poeng')+'</p></div></div>'
+   + '<div class="seg bib-seg">'+tabs.map(([v, l]) => '<button class="'+(BIBV.tab===v ? 'on' : '')+'" data-act="bib-tab" data-v="'+v+'">'+l+'</button>').join('')+'</div>'+body;
+}
+function brPickHTML(){
+  const x = BR_LIB.find(t => t.k===BIBV.pick); if (!x) return '<h3 class="sh-t">Fant ikke planen</h3>';
+  const days = brTplDays(x), n = brTplCh(x), first = x.list ? x.list.slice(0, 3).join(', ') : brLabel(brDays({id:'pv_'+x.k, days:x.days, streams:x.streams})[0]);
+  return '<div class="br-head"><span class="br-e big">'+x.e+'</span><div><h3 class="sh-t" style="padding:0">'+esc(x.t)+'</h3><p class="muted">'+days+' dager · '+n+' kapitler</p></div></div><p>'+esc(x.d)+'</p><p class="muted small">Starter med: '+esc(first)+(x.list && x.list.length > 3 ? ' …' : '')+'</p>'
+   + '<h4 class="v19-sub">Hvem leser?</h4><div class="seg">'+[['both', 'Begge'], ['me', 'Bare meg']].map(([v, l]) => '<button class="'+(BRN.who===v ? 'on' : '')+'" data-act="brl-who" data-v="'+v+'">'+l+'</button>').join('')+'</div>'
+   + (BRN.who==='both' ? '<h4 class="v19-sub">Hvordan?</h4><div class="seg">'+[['sammen', 'I samme tempo'], ['race', 'Konkurranse']].map(([v, l]) => '<button class="'+(BRN.mode===v ? 'on' : '')+'" data-act="brl-mode" data-v="'+v+'">'+l+'</button>').join('')+'</div><p class="muted small">'+(BRN.mode==='race' ? 'Flest kapitler i uka vinner uka. Begge får poeng for hver dag dere leser.' : 'Dere ser hverandres fremdrift, heier på hverandre og får poeng for hver dag.')+'</p><label class="ukm-send"><input type="checkbox" data-ch="brn-goal"'+(BRN.goal ? ' checked' : '')+'> Felles mål: les hele planen sammen innen sluttdatoen</label>' : '')
+   + '<h4 class="v19-sub">Start</h4><div class="seg">'+[['today', 'I dag'], ['tomorrow', 'I morgen'], ['monday', 'Mandag']].map(([v, l]) => '<button class="'+(BRN.start===v ? 'on' : '')+'" data-act="brl-start" data-v="'+v+'">'+l+'</button>').join('')+'</div>'
+   + '<div class="sheet-acts"><button class="btn primary" data-act="brl-go">Start planen</button></div>';
+}
+function bibRefresh(){ if (SHEET==='bib') setSheet(bibPageHTML()); if (SHEET==='brl') setSheet(brPickHTML()); render(true); }
+Object.assign(ACT, {
+  'bib-open': el => { BIBV.tab = (el && el.dataset && el.dataset.v) || 'idag'; openSheet('bib', bibPageHTML(), bibPageHTML); },
+  'bib-tab': el => { BIBV.tab = el.dataset.v; if (S.ui.tab==='together' && S.ui.togSeg==='les' && SHEET!=='bib') render(true); else setSheet(bibPageHTML()); },
+  'bib-cat': el => { BIBV.cat = el.dataset.v; BIBV.q = ''; if (SHEET==='bib') setSheet(bibPageHTML()); else render(true); },
+  'brl-pick': el => { BIBV.pick = el.dataset.v; Object.assign(BRN, {who:'both', mode:'sammen', goal:false, start:'today'}); openSheet('brl', brPickHTML(), brPickHTML); },
+  'brl-who': el => { BRN.who = el.dataset.v; setSheet(brPickHTML()); },
+  'brl-mode': el => { BRN.mode = el.dataset.v; setSheet(brPickHTML()); },
+  'brl-start': el => { BRN.start = el.dataset.v; setSheet(brPickHTML()); },
+  'brl-go': async () => {
+    if (!S.me){ openWho(); return; } const x = BR_LIB.find(t => t.k===BIBV.pick); if (!x) return;
+    const from = brStartDate(), who = BRN.who==='both' ? members().map(m => m.id) : [S.me];
+    const p = {id:uid(), tpl:x.k, t:x.t, e:x.e, days:brTplDays(x), from, who, mode:who.length > 1 ? BRN.mode : 'sammen', goal:null, checks:{}, notes:{}, by:S.me, created:Date.now()};
+    if (x.list) p.list = x.list.slice(); else p.streams = x.streams;
+    if (BRN.goal && who.length > 1) p.goal = {n:brDays(p).reduce((a, d) => a + d.length, 0)*who.length, by:addDays(from, p.days - 1)};
+    await put('bplan', p); closeSheet(); BIBV.tab = 'idag'; toast(who.length > 1 ? '«'+x.t+'» er startet. '+nameOf(other(S.me))+' ser den med en gang.' : '«'+x.t+'» er startet.');
+    setTimeout(() => ACT['bib-open']({dataset:{v:'idag'}}), 250); render(true);
+  },
+});
+Object.assign(IN, { 'bib-q': el => { BIBV.q = el.value; clearTimeout(V29.qT); V29.qT = setTimeout(() => { const pos = el.selectionStart; if (SHEET==='bib') setSheet(bibPageHTML()); else render(true); const i = $('#bib-q'); if (i){ i.focus(); try { i.setSelectionRange(pos, pos); } catch(e){} } }, 250); } });
+/* «Ny plan» åpner nå biblioteket; «Lag deres egen» bruker den gamle skjemaet */
+{ const bn0 = ACT['br-new']; ACT['br-new'] = el => { const v = el && el.dataset && el.dataset.v; if (v==='egen') return bn0(el); if (v && BR_LIB.find(x => x.k===v)) return ACT['brl-pick']({dataset:{v}}); closeSheetIfOpen(); setTimeout(() => ACT['bib-open']({dataset:{v:'planer'}}), SHEET ? 220 : 0); }; }
+ACT['br-open'] = () => ACT['bib-open']({dataset:{v:'idag'}});
+{ const br0 = brRefresh; brRefresh = function(){ br0(); if (SHEET==='bib') setSheet(bibPageHTML()); }; }
+
+/* ======================= Utfordringer med poeng ======================= */
+const QX_CATS = [['bibel', 'Bibel', '📖'], ['sammen', 'Sammen', '💞'], ['hjem', 'Hjemme', '🏠'], ['hverdag', 'Hverdag og helse', '🌿'], ['penger', 'Penger', '💰']];
+const QX_TPL = [
+  {k:'br7row', c:'bibel', e:'🔥', t:'Les sju dager på rad', d:'Ikke hopp over en eneste dag.', m:'brRow', n:7, days:10, p:40},
+  {k:'br30', c:'bibel', e:'📖', t:'30 kapitler på to uker', d:'Les i hvilken som helst av planene deres.', m:'brCh', n:30, days:14, p:50},
+  {k:'br20wk', c:'bibel', e:'⚡', t:'20 kapitler denne uka', d:'En skikkelig leseuke.', m:'brCh', n:20, days:7, p:40},
+  {k:'brmonth', c:'bibel', e:'🗓️', t:'Les hver dag i en måned', d:'30 dager med lesing.', m:'brDays', n:30, days:30, p:100},
+  {k:'br100', c:'bibel', e:'💯', t:'100 kapitler sammen på en måned', d:'Dere teller sammen.', m:'brCh', n:100, days:30, p:80, mode:'sammen'},
+  {k:'brhelg', c:'bibel', e:'☕', t:'Bibelhelg: 10 kapitler', d:'Fra fredag til søndag.', m:'brCh', n:10, days:3, p:25},
+  {k:'vers', c:'bibel', e:'🧠', t:'Lær et vers utenat hver uke', d:'Kryss av når du kan det.', m:'check', n:4, days:28, p:40},
+  {k:'morgenb', c:'bibel', e:'🌅', t:'Be før frokost', d:'Sju morgener på rad.', m:'check', n:7, days:7, p:30},
+  {k:'besammen', c:'bibel', e:'🙏', t:'Be sammen hver kveld', d:'Et par minutter før dere sovner.', m:'check', n:7, days:7, p:35, mode:'sammen2'},
+  {k:'takk7', c:'sammen', e:'🙏', t:'Si takk hver dag i en uke', d:'Bruk takkeloggen.', m:'thanks', n:7, days:7, p:30},
+  {k:'skjerm3', c:'sammen', e:'📵', t:'Tre kvelder uten skjerm', d:'Bare dere, ingen skjermer.', m:'check', n:3, days:7, p:30, mode:'sammen2'},
+  {k:'tur5', c:'sammen', e:'🚶', t:'Gå tur sammen fem ganger', d:'På to uker.', m:'check', n:5, days:14, p:35, mode:'sammen2'},
+  {k:'onske3', c:'sammen', e:'🎁', t:'Oppfyll tre ønsker', d:'Fra ønskeboksen.', m:'wish', n:3, days:30, p:45},
+  {k:'date4', c:'sammen', e:'🥂', t:'Date hver uke i en måned', d:'Fire datekvelder.', m:'check', n:4, days:30, p:50, mode:'sammen2'},
+  {k:'middag5', c:'sammen', e:'🍽️', t:'Middag ved bordet uten telefon', d:'Fem ganger denne uka.', m:'check', n:5, days:7, p:30, mode:'sammen2'},
+  {k:'lapp3', c:'sammen', e:'💌', t:'Skriv tre lapper til hverandre', d:'En liten hilsen den andre finner.', m:'check', n:3, days:7, p:20},
+  {k:'godting', c:'sammen', e:'🌟', t:'Si én god ting om dagen', d:'Noe du setter pris på ved den andre.', m:'check', n:7, days:7, p:25},
+  {k:'kompl', c:'sammen', e:'😊', t:'Gi et kompliment hver dag', d:'Hele uka.', m:'check', n:7, days:7, p:25},
+  {k:'opp10', c:'hjem', e:'🧹', t:'Ta ti oppgaver denne uka', d:'Teller alt husarbeid i appen.', m:'chores', n:10, days:7, p:40},
+  {k:'pts150', c:'hjem', e:'🏆', t:'150 husarbeidspoeng på en uke', d:'Poengene fra oppgavene.', m:'chorePts', n:150, days:7, p:40},
+  {k:'opp30', c:'hjem', e:'✨', t:'Hjemmet i toppform', d:'30 oppgaver på en måned, sammen.', m:'chores', n:30, days:30, p:60, mode:'sammen'},
+  {k:'rydd15', c:'hjem', e:'⏱️', t:'Rydd 15 minutter hver dag', d:'Sett en timer og kjør.', m:'check', n:7, days:7, p:30},
+  {k:'oppvask', c:'hjem', e:'🫧', t:'Ingen oppvask over natta', d:'Kjøkkenet rent før leggetid hele uka.', m:'check', n:7, days:7, p:30, mode:'sammen2'},
+  {k:'skap4', c:'hjem', e:'📦', t:'Tøm og rydd et skap i uka', d:'Fire skap på fire uker.', m:'check', n:4, days:28, p:35},
+  {k:'kjol', c:'hjem', e:'🥕', t:'Bruk opp det dere har', d:'Fem middager av det som er i skapet.', m:'check', n:5, days:7, p:30, mode:'sammen2'},
+  {k:'skritt', c:'hverdag', e:'👟', t:'10 000 skritt om dagen', d:'Sju dager.', m:'check', n:7, days:7, p:35},
+  {k:'vann', c:'hverdag', e:'💧', t:'Åtte glass vann om dagen', d:'En uke med nok vann.', m:'check', n:7, days:7, p:20},
+  {k:'seng', c:'hverdag', e:'🌙', t:'I seng før 23', d:'Fem kvelder denne uka.', m:'check', n:5, days:7, p:25},
+  {k:'trening', c:'hverdag', e:'💪', t:'Tren tre ganger i uka', d:'Alt som får pulsen opp teller.', m:'check', n:3, days:7, p:30},
+  {k:'sukker', c:'hverdag', e:'🍬', t:'En uke uten sukker', d:'Hold ut i sju dager.', m:'check', n:7, days:7, p:40},
+  {k:'brus30', c:'hverdag', e:'🥤', t:'30 dager uten brus', d:'En hel måned.', m:'check', n:30, days:30, p:70},
+  {k:'morgentur', c:'hverdag', e:'🌄', t:'Morgentur', d:'Fem morgener ute før jobb.', m:'check', n:5, days:7, p:30},
+  {k:'bok20', c:'hverdag', e:'📚', t:'Les en bok 20 minutter', d:'Hver dag i en uke.', m:'check', n:7, days:7, p:25},
+  {k:'mobil', c:'hverdag', e:'📱', t:'Ingen mobil etter 22', d:'Sju kvelder.', m:'check', n:7, days:7, p:30},
+  {k:'nett7', c:'penger', e:'🛍️', t:'Ingen netthandel på en uke', d:'Legg det i handlekurven og vent.', m:'check', n:7, days:7, p:30, mode:'sammen2'},
+  {k:'matpakke', c:'penger', e:'🥪', t:'Matpakke hver arbeidsdag', d:'Fem dager.', m:'check', n:5, days:7, p:25},
+  {k:'kafe', c:'penger', e:'☕', t:'Kaffe hjemmefra i to uker', d:'Ti arbeidsdager uten kaffe ute.', m:'check', n:10, days:14, p:35},
+];
+const QX = {cat:'bibel', pick:null, mode:'duell', start:'today'};
+function qxEnd(q){ return addDays(q.from, q.days - 1); }
+function qxActive(){ const t = today(); return [...S.quest.values()].filter(q => !q.ended && qxEnd(q) >= addDays(t, -1)).sort((a, b) => (a.created || 0) - (b.created || 0)); }
+function qxVal(q, m){
+  const a = q.from, z = qxEnd(q) < today() ? qxEnd(q) : today(), inR = d => d && d >= a && d <= z;
+  switch (q.m){
+    case 'check': return Object.keys(((q.checks || {})[m]) || {}).filter(inR).length;
+    case 'brCh': { let n = 0; for (const p of S.bplan.values()){ const ds = brDays(p), ch = brDone(p, m); for (const i in ch) if (inR(ch[i]) && ds[+i]) n += ds[+i].length; } return n; }
+    case 'brDays': case 'brRow': { const set = new Set(); for (const p of S.bplan.values()){ const ch = brDone(p, m); for (const i in ch) if (inR(ch[i])) set.add(ch[i]); } if (q.m==='brDays') return set.size; let best = 0, run = 0; for (let d = a; d <= z; d = addDays(d, 1)){ run = set.has(d) ? run + 1 : 0; best = Math.max(best, run); } return best; }
+    case 'chores': { let n = 0; for (const c of S.completions.values()) if (c.by===m && inR(c.date) && !c.bible && !c.quest) n++; return n; }
+    case 'chorePts': { let n = 0; for (const c of S.completions.values()) if (c.by===m && inR(c.date) && !c.bible && !c.quest) n += c.points || 0; return n; }
+    case 'thanks': { const set = new Set(); for (const x of S.thanks.values()) if (x.by===m && inR(x.date)) set.add(x.date); return set.size; }
+    case 'wish': { let n = 0; for (const w of S.wbox.values()) if (w.doneBy===m && inR(w.done)) n++; return n; }
+  }
+  return 0;
+}
+function qxProg(q){
+  const who = q.who || [], vals = who.map(m => ({m, v:qxVal(q, m)}));
+  if (q.mode==='sammen'){ const tot = vals.reduce((s, x) => s + x.v, 0); return {team:true, tot, n:q.n, vals, done:tot >= q.n}; }
+  if (q.mode==='sammen2'){ const days = new Set(); who.forEach(m => Object.keys(((q.checks || {})[m]) || {}).forEach(d => days.add(d))); const tot = q.m==='check' ? [...days].filter(d => d >= q.from && d <= qxEnd(q)).length : vals.reduce((s, x) => s + x.v, 0); return {team:true, tot, n:q.n, vals, done:tot >= q.n}; }
+  return {team:false, vals, n:q.n, done:vals.some(x => x.v >= q.n)};
+}
+function qxLead(q){ const p = qxProg(q); if (p.team || p.vals.length < 2) return null; const s = p.vals.slice().sort((a, b) => b.v - a.v); return s[0].v > s[1].v ? s[0].m : null; }
+function qxPtsMonth(m){ const k = today().slice(0, 7); let n = 0; for (const c of S.completions.values()) if (c.quest && c.by===m && (c.date || '').slice(0, 7)===k) n += c.points || 0; return n; }
+function qxCardHTML(q, compact){
+  const me = v29Me(), p = qxProg(q), left = diffDays(today(), qxEnd(q)), lead = qxLead(q), won = q.won || {}, ck = q.m==='check' && (q.who || []).includes(me), on = ck && ((q.checks || {})[me] || {})[today()];
+  const bars = p.team ? '<div class="qx-team">'+v29Ring(p.tot/p.n, '', p.tot+'/'+p.n)+'<span><b>Sammen</b><small>'+(p.done ? 'Klart! 🎉' : (p.n - p.tot)+' igjen')+(p.vals.length > 1 && q.mode==='sammen' ? ' · '+p.vals.map(x => esc(nameOf(x.m))+' '+x.v).join(' · ') : '')+'</small></span></div>'
+    : '<div class="qx-bars">'+p.vals.map(x => '<div class="qx-b p-'+x.m+'">'+avDot(x.m, 'xs')+'<b>'+(lead===x.m ? '<i class="v27-med" style="'+v27Bg('medalje-gull.webp')+'"></i>' : '')+esc(nameOf(x.m))+'</b><span class="br-bar"><i style="--w:'+Math.min(100, Math.round(x.v/q.n*100))+'%"></i></span><em>'+(won[x.m] ? '✓' : x.v+'/'+q.n)+'</em></div>').join('')+'</div>';
+  return '<div class="qx-card'+(compact ? ' sm' : '')+'"><button class="qx-top" data-act="qx-view" data-id="'+esc(q.id)+'"><span class="qx-e">'+esc(q.e)+'</span><span><b>'+esc(q.t)+'</b><small>'+(left >= 0 ? (left===0 ? 'Siste dag' : left+' dager igjen') : 'Avsluttet')+' · '+q.p+' poeng'+(q.mode==='duell' && (q.who || []).length > 1 ? ' · duell' : q.mode!=='duell' ? ' · sammen' : '')+'</small></span></button>'
+   + bars + (ck && left >= 0 ? '<button class="qx-ck'+(on ? ' on' : '')+'" data-act="qx-ck" data-id="'+esc(q.id)+'">'+ic('check', 'sm')+(on ? 'Gjort i dag' : 'Kryss av for i dag')+'</button>' : '')+'</div>';
+}
+function qxStandHTML(){
+  const ms = members(), rows = ms.map(m => ({m, mo:qxPtsMonth(m.id), all:[...S.completions.values()].filter(c => c.quest && c.by===m.id).reduce((s, c) => s + (c.points || 0), 0), won:[...S.quest.values()].filter(q => (q.won || {})[m.id]).length}));
+  const lead = rows.length > 1 && rows[0].mo !== rows[1].mo ? (rows[0].mo > rows[1].mo ? rows[0] : rows[1]) : null;
+  return '<div class="qx-stand"><span class="eyebrow">Stillingen i '+esc(MONTHS[new Date().getMonth()])+'</span><div class="qx-sr">'+rows.map(r => '<div class="p-'+r.m.id+(lead===r ? ' lead' : '')+'">'+(lead===r ? '<i class="v27-med lg" style="'+v27Bg('medalje-gull.webp')+'"></i>' : avDot(r.m.id))+'<b>'+esc(r.m.name)+'</b><em>'+r.mo+'</em><small>poeng · '+r.won+' fullført totalt</small></div>').join('')+'</div>'
+   + (lead ? '<small class="muted">'+esc(lead.m.name)+' leder med '+Math.abs(rows[0].mo - rows[1].mo)+' poeng. Poengene teller også i uka deres.</small>' : '<small class="muted">Likt! Poengene fra utfordringer teller også i uka deres.</small>')+'</div>';
+}
+function qxTplCard(x){ return '<button class="qxt" data-act="qx-pick" data-v="'+x.k+'"><span class="qx-e">'+x.e+'</span><span><b>'+esc(x.t)+'</b><small>'+esc(x.d)+'</small></span><em>+'+x.p+'</em></button>'; }
+function qxListHTML(cat, withStand){
+  const a = qxActive().filter(q => !cat || q.c===cat || cat==='alle'), lib = QX_TPL.filter(x => !cat || cat==='alle' || x.c===cat);
+  return (withStand ? qxStandHTML() : '') + (a.length ? '<h4 class="v19-sub">I gang</h4><div class="qx-list">'+a.map(q => qxCardHTML(q)).join('')+'</div>' : '')
+   + '<h4 class="v19-sub">Start en utfordring</h4><div class="qxt-list">'+lib.map(qxTplCard).join('')+'</div>'
+   + (cat==='penger' ? '<button class="btn" data-act="chal-open">'+ic('piggy', 'sm')+'Spareutfordringer med beløp</button>' : '');
+}
+function qxMiniHTML(cat){ const a = qxActive().filter(q => q.c===cat); return '<div class="sec-h" style="margin-top:18px"><h2>Utfordringer</h2><button class="link" data-act="'+(cat==='bibel' ? 'bib-tab' : 'qx-open')+'" data-v="utf">Alle '+ic('arrow', 'xs')+'</button></div>'+(a.length ? '<div class="qx-list">'+a.slice(0, 3).map(q => qxCardHTML(q, true)).join('')+'</div>' : '<div class="qxt-list">'+QX_TPL.filter(x => x.c===cat).slice(0, 3).map(qxTplCard).join('')+'</div>'); }
+function qxHubHTML(){
+  return '<div class="bib-hero qx"><span class="bib-hi">🏆</span><div><h3>Utfordringer</h3><p>'+QX_TPL.length+' utfordringer. Få poeng, se hvordan dere ligger an, og slå hverandre eller nå målet sammen.</p></div></div>'
+   + '<div class="chips bib-cats">'+[['alle', 'Alle', '✨']].concat(QX_CATS).map(c => '<button class="chip'+(QX.cat===c[0] ? ' on' : '')+'" data-act="qx-cat" data-v="'+c[0]+'">'+c[2]+' '+esc(c[1])+'</button>').join('')+'</div>'
+   + qxListHTML(QX.cat, true);
+}
+function qxPickHTML(){
+  const x = QX_TPL.find(t => t.k===QX.pick); if (!x) return '<h3 class="sh-t">Fant ikke utfordringen</h3>';
+  const fixed = x.mode === 'sammen' || x.mode === 'sammen2';
+  return '<div class="br-head"><span class="br-e big">'+x.e+'</span><div><h3 class="sh-t" style="padding:0">'+esc(x.t)+'</h3><p class="muted">'+x.days+' dager · mål '+x.n+' · +'+x.p+' poeng</p></div></div><p>'+esc(x.d)+'</p>'
+   + (x.m==='check' ? '<p class="muted small">Dere krysser av selv hver dag det skjer.</p>' : '<p class="muted small">Telles automatisk fra det dere gjør i appen.</p>')
+   + (fixed ? '<p class="muted small">Dette er en lagutfordring: dere teller sammen og får begge poengene.</p>' : '<h4 class="v19-sub">Hvordan?</h4><div class="seg">'+[['duell', '⚔️ Duell'], ['sammen', '🤝 Sammen'], ['solo', 'Bare meg']].map(([v, l]) => '<button class="'+(QX.mode===v ? 'on' : '')+'" data-act="qx-mode" data-v="'+v+'">'+l+'</button>').join('')+'</div><p class="muted small">'+(QX.mode==='duell' ? 'Begge prøver. Den som når målet først, får '+Math.round(x.p*1.5)+' poeng, den andre '+x.p+'.' : QX.mode==='sammen' ? 'Dere teller sammen mot '+x.n*2+', og begge får '+x.p+' poeng.' : 'Bare du er med.')+'</p>')
+   + '<h4 class="v19-sub">Start</h4><div class="seg">'+[['today', 'I dag'], ['tomorrow', 'I morgen'], ['monday', 'Mandag']].map(([v, l]) => '<button class="'+(QX.start===v ? 'on' : '')+'" data-act="qx-start" data-v="'+v+'">'+l+'</button>').join('')+'</div>'
+   + '<div class="sheet-acts"><button class="btn primary" data-act="qx-go">Start utfordringen</button></div>';
+}
+function qxViewHTML(){
+  const q = S.quest.get(QX.view); if (!q) return '<h3 class="sh-t">Fant ikke utfordringen</h3>';
+  const me = v29Me(), days = BRR(0, q.days - 1).map(i => addDays(q.from, i));
+  return '<div class="br-head"><span class="br-e big">'+esc(q.e)+'</span><div><h3 class="sh-t" style="padding:0">'+esc(q.t)+'</h3><p class="muted">'+esc(fmtShort(q.from))+' til '+esc(fmtShort(qxEnd(q)))+' · +'+q.p+' poeng</p></div></div>'
+   + qxCardHTML(q)
+   + (q.m==='check' ? '<h4 class="v19-sub">Dagene</h4><div class="qx-grid">'+days.map(d => '<div class="qx-d'+(d===today() ? ' cur' : '')+(d > today() ? ' fut' : '')+'"><small>'+esc(fmtShort(d).split(' ')[0])+'</small>'+(q.who || []).map(m => { const on = ((q.checks || {})[m] || {})[d]; return m===me && d <= today() ? '<button class="br-ck p-'+m+(on ? ' on' : '')+'" data-act="qx-ck" data-id="'+esc(q.id)+'" data-d="'+d+'">'+ic('check', 'xs')+'</button>' : '<span class="br-ck p-'+m+(on ? ' on' : '')+'">'+ic('check', 'xs')+'</span>'; }).join('')+'</div>').join('')+'</div>' : '')
+   + '<div class="sheet-acts"><button class="btn danger" data-act="qx-end" data-id="'+esc(q.id)+'">Avslutt</button></div>';
+}
+async function qxSweep(){
+  if (!S.me || Date.now() - V29.sweepAt < 3000) return; V29.sweepAt = Date.now();
+  for (const q of qxActive()){
+    if (!(q.who || []).includes(S.me) || (q.won || {})[S.me]) continue;
+    const p = qxProg(q), mine = p.vals.find(x => x.m===S.me), reached = p.team ? p.done : mine && mine.v >= q.n; if (!reached) continue;
+    const first = q.mode==='duell' && (q.who || []).length > 1 && !Object.keys(q.won || {}).length, pts = first ? Math.round(q.p*1.5) : q.p;
+    const won = Object.assign({}, q.won || {}, {[S.me]:today()});
+    await put('quest', Object.assign({}, q, {won}));
+    await put('completions', {id:'qx_'+q.id+'_'+S.me, choreId:null, quest:q.id, title:'Utfordring: '+q.t, by:S.me, points:pts, base:pts, date:today(), at:new Date().toISOString()});
+    v27Win(first ? 'medalje-gull.webp' : 'mal-nadd.webp', first ? 'Du vant «'+q.t+'»' : 'Utfordringen er fullført', '+'+pts+' poeng'+(first ? ' for å være først' : ''));
+  }
+  for (const q of [...S.quest.values()]) if (!q.ended && qxEnd(q) < addDays(today(), -1) && q.by===S.me) await put('quest', Object.assign({}, q, {ended:today()}));
+}
+function qxRefresh(){ if (SHEET==='qx') setSheet(qxHubHTML()); if (SHEET==='qxv') setSheet(qxViewHTML()); if (SHEET==='bib') setSheet(bibPageHTML()); render(true); }
+Object.assign(ACT, {
+  'qx-open': el => { const v = el && el.dataset && el.dataset.v; if (v && v!=='utf') QX.cat = v; openSheet('qx', qxHubHTML(), qxHubHTML); },
+  'qx-cat': el => { QX.cat = el.dataset.v; setSheet(qxHubHTML()); },
+  'qx-pick': el => { QX.pick = el.dataset.v; QX.mode = 'duell'; QX.start = 'today'; openSheet('qxp', qxPickHTML(), qxPickHTML); },
+  'qx-mode': el => { QX.mode = el.dataset.v; setSheet(qxPickHTML()); },
+  'qx-start': el => { QX.start = el.dataset.v; setSheet(qxPickHTML()); },
+  'qx-go': async () => {
+    if (!S.me){ openWho(); return; } const x = QX_TPL.find(t => t.k===QX.pick); if (!x) return;
+    const t = today(), from = QX.start==='tomorrow' ? addDays(t, 1) : QX.start==='monday' ? (weekStart(t)===t ? t : addDays(weekStart(t), 7)) : t;
+    const mode = x.mode || (QX.mode==='solo' ? 'duell' : QX.mode), who = QX.mode==='solo' && !x.mode ? [S.me] : members().map(m => m.id);
+    const q = {id:uid(), k:x.k, c:x.c, e:x.e, t:x.t, d:x.d, m:x.m, n:mode==='sammen' && !x.mode ? x.n*2 : x.n, days:x.days, p:x.p, mode, from, who, checks:{}, won:{}, by:S.me, created:Date.now()};
+    await put('quest', q); closeSheet(); toast('«'+x.t+'» er i gang'+(who.length > 1 ? '. '+nameOf(other(S.me))+' er med.' : '.')); qxRefresh();
+  },
+  'qx-view': el => { QX.view = el.dataset.id; openSheet('qxv', qxViewHTML(), qxViewHTML); },
+  'qx-ck': async el => {
+    if (!S.me){ openWho(); return; } const q = S.quest.get(el.dataset.id); if (!q) return; const d = el.dataset.d || today();
+    const mine = Object.assign({}, ((q.checks || {})[S.me]) || {}); if (mine[d]) delete mine[d]; else { mine[d] = 1; try { burstAt(el); } catch(e){} buzz(12); }
+    await put('quest', Object.assign({}, q, {checks:Object.assign({}, q.checks || {}, {[S.me]:mine})})); V29.sweepAt = 0; await qxSweep(); qxRefresh();
+  },
+  'qx-end': async el => { if (!armed(el)) return; const q = S.quest.get(el.dataset.id); if (!q) return; await put('quest', Object.assign({}, q, {ended:today()})); closeSheet(); toast('Utfordringen er avsluttet'); qxRefresh(); },
+});
+{ const rd0 = ACT['br-read']; ACT['br-read'] = async el => { await rd0(el); V29.sweepAt = 0; qxSweep(); }; }
+{ const ty0 = tySend; tySend = async function(){ const r = await ty0.apply(this, arguments); V29.sweepAt = 0; qxSweep(); return r; }; }
+
+/* ======================= Oppgaver: hvem gjorde hva, og beskjed til den andre ======================= */
+{ const dc0 = ACT['done-chore']; ACT['done-chore'] = el => { const card = el && el.closest && el.closest('.t8-focus, .chore, .chore-row, li'); if (card){ card.classList.add('v29-out'); } return dc0(el); }; }
+{ const cc1 = completeChore; completeChore = async function(id){ const r = await cc1.apply(this, arguments); V29.sweepAt = 0; qxSweep(); return r; }; }
+function v29DoneToday(){ const t = today(); return [...S.completions.values()].filter(c => c.date===t && !c.bible && !c.quest).sort((a, b) => String(b.at || '').localeCompare(String(a.at || ''))); }
+function v29DoneHTML(){
+  const l = v29DoneToday(); if (!l.length) return '';
+  const me = v29Me(), thanked = new Set(tyList().filter(x => x.by===me && x.ref).map(x => x.ref));
+  return '<div class="v29-done"><span class="eyebrow">Gjort i dag</span>'+l.slice(0, 6).map(c => { const ref = 'c:'+(c.choreId || c.care || c.id)+':'+c.date, mine = c.by===me;
+    return '<div class="v29-dr p-'+c.by+'"><span class="v29-tick">'+ic('check', 'xs')+'</span><span><b>'+esc(c.title)+'</b><small>'+esc(mine ? 'Du' : nameOf(c.by))+' · +'+(c.points || 0)+' · kl. '+esc(String(c.at || '').slice(11, 16) ? fmtClock(c.at) : '')+'</small></span>'+(!mine ? (thanked.has(ref) ? '<span class="v29-ty">🙏</span>' : '<button class="btn small" data-act="ty-send" data-v="'+esc('Takk for at du tok «'+String(c.title).toLowerCase()+'»')+'" data-ref="'+esc(ref)+'">Si takk</button>') : '')+'</div>'; }).join('')+'</div>';
+}
+{ const tc1 = todayChores; todayChores = function(){ return tc1() + v29DoneHTML(); }; }
+/* Siden sist du åpnet appen */
+V29.since = +(lsGet('tospann.seen') || 0) || Date.now();
+function v29SaveSeen(){ try { lsSet('tospann.seen', String(Date.now())); } catch(e){} }
+document.addEventListener('visibilitychange', () => { if (document.hidden) v29SaveSeen(); else setTimeout(() => { if (!document.hidden) render(true); }, 400); });
+window.addEventListener('pagehide', v29SaveSeen);
+function v29SinceHTML(){
+  const me = v29Me(), op = other(me), since = V29.since; if (!since || Date.now() - since < 60000) return '';
+  const ch = [...S.completions.values()].filter(c => c.by===op && c.at && Date.parse(c.at) > since);
+  const chores = ch.filter(c => !c.bible && !c.quest), reads = ch.filter(c => c.bible), quests = ch.filter(c => c.quest);
+  const ths = [...S.thanks.values()].filter(x => x.by===op && x.to===me && (x.created || 0) > since).length;
+  const parts = [];
+  if (chores.length) parts.push('tok '+(chores.length===1 ? '«'+chores[0].title.toLowerCase()+'»' : chores.length+' oppgaver')+' (+'+chores.reduce((s, c) => s + (c.points || 0), 0)+')');
+  if (reads.length) parts.push('leste '+reads.map(c => c.title.replace(/^Leste /, '')).slice(0, 2).join(' og '));
+  if (quests.length) parts.push('fullførte '+quests.length+' '+(quests.length===1 ? 'utfordring' : 'utfordringer'));
+  if (ths) parts.push('takket deg '+(ths===1 ? 'én gang' : ths+' ganger'));
+  if (!parts.length) return '';
+  return '<div class="dt-row v29-since">'+avDot(op)+'<span><small>Siden sist</small><b>'+esc(nameOf(op))+' '+esc(joinOg(parts))+'</b></span><button class="btn small" data-act="v29-seen">OK</button></div>';
+}
+Object.assign(ACT, { 'v29-seen': () => { V29.since = Date.now(); v29SaveSeen(); render(true); } });
+{ const dtt0 = dtTodayHTML; dtTodayHTML = function(){ const s = v29SinceHTML(), h = dtt0(); if (!s) return h; if (!h) return secHead('Dere to', linkBtn('Sammen', 'go', 'together'))+'<div class="card dt-today">'+s+'</div>'; return h.replace('<div class="card dt-today">', '<div class="card dt-today">'+s); }; }
+/* Når den andre gjør noe mens appen er åpen: liten beskjed med en gang */
+function v29Announce(){
+  if (!S.me || S.mode==='loading') return; const op = other(S.me), now = Date.now();
+  for (const c of S.completions.values()){
+    if (c.by !== op || !c.at || V29.ann.has(c.id)) continue; V29.ann.add(c.id);
+    const age = now - Date.parse(c.at); if (!(age >= 0 && age < 3*60000) || V29.boot > Date.parse(c.at)) continue;
+    const msg = c.bible ? nameOf(op)+' leste '+c.title.replace(/^Leste /, '') : c.quest ? nameOf(op)+' fullførte en utfordring' : nameOf(op)+' tok «'+c.title.toLowerCase()+'» · +'+(c.points || 0);
+    try { chime('ping'); } catch(e){} buzz([20, 40, 20]);
+    toast(msg, c.bible || c.quest ? null : {label:'Si takk', fn:() => tySend('Takk for at du tok «'+c.title.toLowerCase()+'»', 'c:'+(c.choreId || c.care || c.id)+':'+c.date)});
+  }
+}
+V29.boot = Date.now() - 5000;
+{ const dr0 = dirty; dirty = function(){ const r = dr0.apply(this, arguments); try { v29Announce(); } catch(e){} return r; }; }
+setTimeout(() => { for (const c of S.completions.values()) V29.ann.add(c.id); }, 0);
+/* Og som varsel på telefonen hvis appen ligger i bakgrunnen */
+{ const r5 = reminders; reminders = function(){ const out = r5(); try { if (S.me){ const op = other(S.me), now = Date.now();
+  for (const c of S.completions.values()){ if (c.by!==op || !c.at) continue; const at = Date.parse(c.at) + 20000; if (at < now || at - now > 5*60000) continue;
+    out.push({id:'pa-'+c.id, at, title:c.bible ? nameOf(op)+' har lest dagens kapitler' : c.quest ? nameOf(op)+' fullførte en utfordring' : nameOf(op)+' tok «'+c.title.toLowerCase()+'»', body:c.bible ? c.title : '+'+(c.points || 0)+' poeng · trykk for å si takk', route:'#/idag'}); }
+  for (const x of S.thanks.values()){ if (x.to!==S.me || !x.created) continue; const at = x.created + 20000; if (at < now || at - now > 5*60000) continue; out.push({id:'pty-'+x.id, at, title:nameOf(x.by)+' takket deg 🙏', body:x.text, route:'#/idag'}); }
+} } catch(e){} return out; }; }
+
+/* ======================= Kart: se hverandre ======================= */
+function v29Always(){ return lsGet('tospann.live.always')==='1'; }
+function v29LastKnown(id){ const d = liveOfRaw(id); return d && isFinite(d.lat) && isFinite(d.lng) ? d : null; }
+function whereHTML(){
+  const me = v29Me(), op = other(me), d = liveOf(op), last = v29LastKnown(op), mineOn = liveMine(), pts = [];
+  const show = d || last; if (show) pts.push({lat:show.lat, lng:show.lng, id:op, acc:show.acc, label:nameOf(op)});
+  if (LV.my) pts.push({lat:LV.my.lat, lng:LV.my.lng, id:me, me:true, label:'Du'});
+  const dist = LV.my && show ? hav(LV.my, show) : null;
+  return '<h3 class="sh-t">Hvor er vi?</h3>'
+   + (pts.length ? mapHTML(pts, {full:true, dz:LVM.fdz, W:1100, H:900, VW:340, VH:380, cls:'v29-map'}) : '<div class="v29-nomap"><span>🗺️</span><b>Ingen posisjon ennå</b><small>Del din, eller be '+esc(nameOf(op))+' om å dele sin. Kartet viser dere begge.</small></div>')
+   + '<div class="v29-who">'
+   + '<div class="p-'+op+'">'+avDot(op)+'<span><b>'+esc(nameOf(op))+'</b><small>'+(d ? (d.stale ? 'Deler · sist oppdatert '+esc(agoTxt(d.at)) : 'Deler nå · oppdatert '+esc(agoTxt(d.at))) : last ? 'Sist sett '+esc(agoTxt(last.at)) : 'Deler ikke posisjonen')+(dist != null ? ' · '+fmtDist(dist)+' unna' : '')+'</small></span>'+(show ? '<a class="btn small" href="'+esc(mapUrl(show.lat+','+show.lng))+'" target="_blank" rel="noopener">'+ic('nav', 'xs')+'Veibeskrivelse</a>' : '<button class="btn small" data-act="live-ask">Be om å dele</button>')+'</div>'
+   + '<div class="p-'+me+'">'+avDot(me)+'<span><b>Du</b><small>'+(mineOn ? 'Deler til kl. '+fmtClock(mineOn.until) : 'Deler ikke')+'</small></span>'+(mineOn ? '<button class="btn small" data-act="live-stop">Stopp</button>' : '<button class="btn small primary" data-act="live-open">Del min</button>')+'</div></div>'
+   + '<label class="v29-alw"><input type="checkbox" data-ch="v29-always"'+(v29Always() ? ' checked' : '')+'><span><b>La '+esc(nameOf(op))+' alltid se hvor jeg er</b><small>Posisjonen sendes når du bruker appen, til du slår det av. Begge kan slå det på for å finne hverandre.</small></span></label>';
+}
+Object.assign(ACT, { 'where-open': () => { LVM.fdz = 0; liveMyPos(); openSheet('where', whereHTML(), whereHTML); } });
+Object.assign(CH, { 'v29-always': el => { lsSet('tospann.live.always', el.checked ? '1' : '0'); if (el.checked && !liveMine()) liveStart(43200, null, 'here'); else if (!el.checked && liveMine()) liveStop(); setTimeout(() => { if (SHEET==='where') setSheet(whereHTML()); }, 600); } });
+{ const rl1 = refreshLiveSheet; refreshLiveSheet = function(){ rl1(); try { if (SHEET==='where' && !(document.activeElement && /INPUT/.test(document.activeElement.tagName))) setSheet(whereHTML()); } catch(e){} }; }
+setTimeout(() => { try { if (v29Always() && S.me && !liveMine() && geoOk()) liveStart(43200, null, 'here'); } catch(e){} }, 4000);
+/* Når du deler selv, ser du også deg selv på kartet, og knappen åpner kartet */
+{ const lc0 = liveCardHTML; liveCardHTML = function(){ let h = lc0(); try { if (S.me && liveMine() && !liveOf(other(S.me)) && LV.my) h = h.replace('<section class="lv-mine">', '<section class="lv-mine has-map">'+mapHTML([{lat:LV.my.lat, lng:LV.my.lng, id:S.me, me:true, label:'Du'}], {W:760, H:300, VW:300, VH:120, cls:'v29-mini'})); } catch(e){} return h; }; }
+/* I demo: vis hvordan det ser ut når den andre deler */
+if (S.mode==='demo' || !S.me){ setTimeout(() => { try { if (S.mode==='demo' && S.live && !S.live.get('live_'+other(v29Me()))){ const op = other(v29Me()); S.live.set('live_'+op, {id:'live_'+op, by:op, on:true, lat:59.9226, lng:10.7522, acc:25, at:new Date(Date.now() - 4*60000).toISOString(), until:new Date(Date.now() + 3600000).toISOString(), mode:'here'}); render(true); } } catch(e){} }, 1500); }
+
+/* ======================= Inngangene: Sammen, I dag og Mer ======================= */
+{ const vt1 = vTogether; vTogether = function(){
+  if (S.ui.togSeg==='les'){ S.ui.togSeg = 'quiz'; let h; try { h = vt1(); } finally { S.ui.togSeg = 'les'; } const cut = h.lastIndexOf('<div style="margin-top:-18px">'); if (cut >= 0) h = h.slice(0, cut).replace('class="on" data-act="tog-seg" data-v="quiz"', 'class="" data-act="tog-seg" data-v="quiz"').replace('class="" data-act="tog-seg" data-v="les"', 'class="on" data-act="tog-seg" data-v="les"')+'<div style="margin-top:-18px">'+bibPageHTML()+'</div>'; return v29Chips(h); }
+  if (S.ui.togSeg==='utf'){ S.ui.togSeg = 'quiz'; let h; try { h = vt1(); } finally { S.ui.togSeg = 'utf'; } const cut = h.lastIndexOf('<div style="margin-top:-18px">'); if (cut >= 0) h = h.slice(0, cut).replace('class="on" data-act="tog-seg" data-v="quiz"', 'class="" data-act="tog-seg" data-v="quiz"').replace('class="" data-act="tog-seg" data-v="utf"', 'class="on" data-act="tog-seg" data-v="utf"')+'<div style="margin-top:-18px">'+qxHubHTML()+'</div>'; return v29Chips(h); }
+  return v29Chips(vt1());
+}; }
+function v29Sub(h){ const op = nameOf(other(v29Me())), q = '<p>'+esc('Tre spørsmål i uka. Svar om deg selv, og gjett hva '+op+' svarer.')+'</p>'; return S.ui.togSeg==='les' ? h.replace(q, '<p>Leseplaner, poeng og utfordringer dere gjør sammen.</p>') : S.ui.togSeg==='utf' ? h.replace(q, '<p>Få poeng, se hvordan dere ligger an, og nå målene sammen.</p>') : h; }
+function v29Chips(h){ h = v29Sub(h); return h.replace('Ukeskort</button>', 'Ukeskort</button><button class="chip v29-c" data-act="bib-open">📖 Bibel</button><button class="chip v29-c" data-act="qx-open">🏆 Utfordringer</button><button class="chip v29-c" data-act="where-open">📍 Hvor er vi?</button>'); }
+{ const i = TOG_SEGS.findIndex(s => s[0]==='les'); if (i >= 0) TOG_SEGS.splice(i, 1); TOG_SEGS.splice(1, 0, ['les', '📖 Bibel'], ['utf', '🏆 Utfordringer']); }
+/* I dag: Bibel-kortet vises alltid, også før dere har valgt en plan, og egne utfordringer */
+TODAY_SECS.push({k:'qx', l:'Utfordringer', d:'Utfordringene dere er med på, med avkrysning for i dag'});
+{ const s2 = todaySec; todaySec = function(k){
+  if (k==='bible'){ const h = s2(k); if (h || brMine().length || lsGet('tospann.bib.hide')==='1') return h;
+    return '<div class="v29-disc" data-act="bib-open"><span>📖</span><div><b>Les Bibelen sammen</b><small>'+BR_LIB.length+' leseplaner, poeng for hver dag og utfordringer. Se hvor langt den andre har kommet.</small></div><button class="icon-btn sm" data-act="v29-bibhide" aria-label="Skjul">'+ic('x', 'xs')+'</button></div>'; }
+  if (k==='qx'){ const me = v29Me(), a = qxActive().filter(q => (q.who || []).includes(me)); if (!a.length) return ''; return secHead('Utfordringer', linkBtn('Alle', 'qx-open'))+'<div class="qx-list">'+a.slice(0, 3).map(q => qxCardHTML(q, true)).join('')+'</div>'; }
+  return s2(k); }; }
+Object.assign(ACT, { 'v29-bibhide': (el, e) => { lsSet('tospann.bib.hide', '1'); toast('Skjult. Du finner Bibel under Sammen.'); render(true); } });
+if (!lsGet('tospann.today.v29')){ try { const c = todayCfg(), o = c.order.filter(k => k!=='qx'); const i = o.indexOf('bible'); o.splice(i >= 0 ? i + 1 : Math.min(2, o.length), 0, 'qx'); saveTodayCfg({order:o, hidden:c.hidden}); lsSet('tospann.today.v29', '1'); } catch(e){} }
+/* Ryddigere I dag: de fem første delene vises, resten bak «Vis mer» */
+const V29_LIMIT = 5;
+{ const s3 = todaySec; todaySec = function(k){ const h = s3(k); if (!V29.counting || !h) return h; V29.cnt++; if (V29.cnt > V29_LIMIT && !S.ui.todayAll){ V29.hid++; return ''; } return h; }; }
+{ const vt8 = vToday8; vToday8 = function(){ V29.cnt = 0; V29.hid = 0; V29.counting = true; let h; try { h = vt8(); } finally { V29.counting = false; }
+  try { qxSweep(); } catch(e){}
+  const more = V29.hid ? '<button class="v29-more" data-act="v29-all">'+ic('chevR', 'xs')+'Vis '+V29.hid+' til for i dag</button>' : S.ui.todayAll ? '<button class="v29-more" data-act="v29-all">'+ic('chevL', 'xs')+'Vis mindre</button>' : '';
+  return more ? h.replace('<div class="tune">', more+'<div class="tune">') : h; }; }
+Object.assign(ACT, { 'v29-all': () => { S.ui.todayAll = !S.ui.todayAll; render(true); } });
+/* Mer */
+{ const vm7 = vMore; vMore = function(){ return vm7().replace(setRow('yb-open', 'camera', 'Årsboka', 'Månedens minne og året deres i tall'), setRow('yb-open', 'camera', 'Årsboka', 'Månedens minne og året deres i tall')+setRow('qx-open', 'trophy', 'Utfordringer', qxActive().length ? qxActive().length+' i gang' : QX_TPL.length+' utfordringer med poeng')+setRow('where-open', 'map', 'Hvor er vi?', 'Kart med dere begge')); }; }
+/* Assistenten */
+{ const al8 = aiLocal; aiLocal = async function(text){ const low = ' '+text.toLowerCase()+' ';
+  if (/(utfordring)/.test(low)){ setTimeout(() => ACT['qx-open'](), 300); const a = qxActive(); return {text:a.length ? a.map(q => { const p = qxProg(q); return q.t+': '+(p.team ? p.tot+' av '+p.n : p.vals.map(x => nameOf(x.m)+' '+x.v+'/'+q.n).join(', ')); }).join('. ')+'.' : 'Ingen utfordringer i gang. Jeg åpner listen, så kan dere velge.'}; }
+  if (/(hvor er (hun|han|du|vi|partner)|kart|posisjon)/.test(low)){ setTimeout(() => ACT['where-open'](), 300); return {text:'Her er kartet.'}; }
+  return al8(text); }; }
+/* «Gjort i dag» rett under kortene øverst på I dag */
+function v29DoneMiniHTML(){
+  const l = v29DoneToday(); if (!l.length) return '';
+  const me = v29Me();
+  return '<button class="v29-dm" data-act="home-go" data-v="chores"><span class="v29-dmh">'+ic('check', 'xs')+'Gjort i dag</span>'+l.slice(0, 3).map(c => '<span class="v29-dmc p-'+c.by+'">'+avDot(c.by, 'xs')+esc(c.title)+'</span>').join('')+(l.length > 3 ? '<span class="v29-dmc more">+'+(l.length - 3)+'</span>' : '')+'</button>';
+}
+{ const ff1 = t8FocusHTML; t8FocusHTML = function(){ return ff1() + v29DoneMiniHTML(); }; }
 
 document.addEventListener('click', e => {
   const el = e.target.closest('[data-act]'); if (!el) return;
