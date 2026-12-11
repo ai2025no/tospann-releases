@@ -3383,6 +3383,151 @@ input[type=checkbox]{transition:transform .2s cubic-bezier(.3,1.6,.5,1)}input[ty
 .empty{border-radius:20px;line-height:1.4}
 .nudge{border-radius:22px}
 img{-webkit-user-drag:none}
+/* ===== v28: bibellesing og Dere to ===== */
+.av.xs{width:20px;height:20px;font-size:10px;display:inline-grid;place-items:center;border-radius:50%;color:#fff;vertical-align:-5px;margin-right:6px;flex:none}
+.br-e{width:40px;height:40px;border-radius:14px;display:grid;place-items:center;font-size:21px;background:color-mix(in srgb,var(--acc) 10%,var(--surface));flex:none}
+.br-e.big{width:56px;height:56px;font-size:28px;border-radius:18px}
+.br-bar{display:block;height:7px;border-radius:99px;background:var(--line);overflow:hidden}
+.br-bar.big{height:10px}
+.br-bar i{display:block;height:100%;width:var(--w);border-radius:99px;background:var(--c,var(--acc));transition:width .7s cubic-bezier(.3,.8,.3,1)}
+.br-list{display:grid;gap:12px;margin-bottom:14px}
+.br-card{appearance:none;border:0;text-align:left;font:inherit;color:inherit;cursor:pointer;display:grid;gap:12px;padding:16px;border-radius:24px;background:var(--surface);box-shadow:var(--e1);animation:v27in .5s var(--eo,ease) both}
+.br-card:active{transform:scale(.99)}
+.br-ch{display:flex;align-items:center;gap:12px}
+.br-ch>span:nth-child(2){flex:1;min-width:0;display:grid;gap:2px}
+.br-ch b{font:650 16px/1.25 var(--f-ui)}
+.br-ch small,.br-mt small{color:var(--ink-3);font:500 12.5px/1.3 var(--f-ui)}
+.br-mr{display:flex;align-items:center;gap:10px}
+.br-mr .av{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:#fff;font:700 13px/1 var(--f-ui);flex:none}
+.br-mi{flex:1;min-width:0;display:grid;gap:6px}
+.br-mt{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.br-mt b{font:600 14px/1.2 var(--f-ui);white-space:nowrap}
+.br-mt small{text-align:right}
+.br-mr em{font:700 13px/1 var(--f-ui);font-style:normal;color:var(--ink-2);min-width:34px;text-align:right;font-variant-numeric:tabular-nums}
+.br-next{padding:10px 12px;border-radius:16px;background:var(--fill);display:grid;gap:2px}
+.br-next b{font:650 15px/1.3 var(--f-ui)}
+.br-head{display:flex;gap:14px;align-items:center;margin-bottom:14px}
+.br-today{display:grid;gap:8px;padding:16px;border-radius:22px;background:linear-gradient(150deg,color-mix(in srgb,var(--acc) 12%,var(--surface)),var(--surface));box-shadow:var(--e1);margin-bottom:14px}
+.br-today b{font:700 21px/1.2 var(--f-display);letter-spacing:-.02em}
+.br-today.done{text-align:center}
+.br-today .row-btns{margin-top:2px}
+.br-note{width:100%;box-sizing:border-box;border:0;border-radius:14px;padding:11px 13px;background:var(--surface-2,var(--fill));color:var(--ink);font:500 14.5px/1.4 var(--f-ui);resize:vertical;box-shadow:inset 0 0 0 1px var(--line)}
+.br-members{display:grid;gap:12px;padding:14px;border-radius:20px;background:var(--fill);margin-bottom:12px}
+.br-race,.br-goal{display:grid;gap:9px;padding:14px;border-radius:20px;background:var(--fill);margin-bottom:12px}
+.br-goal b{display:block;font:650 15px/1.3 var(--f-ui)}
+.br-goal small{color:var(--ink-3);font:500 12.5px/1.3 var(--f-ui)}
+.br-rr{display:grid;grid-template-columns:96px 1fr auto;gap:10px;align-items:center}
+.br-rr b{font:600 13.5px/1.2 var(--f-ui);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.br-rr em{font:700 12.5px/1 var(--f-ui);font-style:normal;color:var(--ink-2)}
+.br-quote{display:flex;gap:10px;padding:14px;border-radius:20px;background:color-mix(in srgb,var(--c,var(--acc)) 9%,var(--surface));margin-bottom:12px}
+.br-quote .av{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;color:#fff;font:700 12px/1 var(--f-ui);flex:none}
+.br-quote small{color:var(--ink-3);font:500 12px/1.3 var(--f-ui)}
+.br-quote p{margin:3px 0 0;font:500 15px/1.45 var(--f-ui);font-style:italic}
+.br-days{display:grid;gap:4px}
+.br-day{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:14px}
+.br-day.cur{background:color-mix(in srgb,var(--acc) 9%,transparent)}
+.br-dn{width:28px;font:700 12px/1 var(--f-ui);color:var(--ink-3);text-align:center;font-variant-numeric:tabular-nums}
+.br-dl{flex:1;min-width:0;font:600 14px/1.25 var(--f-ui);display:grid}
+.br-dl small{color:var(--ink-3);font:500 11.5px/1.3 var(--f-ui)}
+.br-ck{appearance:none;border:0;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--fill);color:transparent;box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--c,var(--acc)) 45%,transparent);cursor:pointer;flex:none;transition:background .2s,color .2s,transform .15s}
+span.br-ck{cursor:default;width:22px;height:22px}
+.br-ck.on{background:var(--c,var(--acc));color:#fff;box-shadow:none}
+button.br-ck:active{transform:scale(.88)}
+.br-tpls{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:6px 0 4px}
+.br-tpl{appearance:none;border:0;text-align:left;font:inherit;color:inherit;cursor:pointer;display:grid;gap:6px;align-content:start;padding:14px;border-radius:20px;background:var(--fill);box-shadow:inset 0 0 0 1.5px transparent;transition:box-shadow .2s,background .2s}
+.br-tpl.on{background:color-mix(in srgb,var(--acc) 10%,var(--surface));box-shadow:inset 0 0 0 2px var(--acc)}
+.br-tpl .br-e{width:34px;height:34px;font-size:18px;border-radius:12px;background:var(--surface)}
+.br-tpl b{font:650 14px/1.25 var(--f-ui)}
+.br-tpl small{color:var(--ink-3);font:500 12px/1.35 var(--f-ui)}
+.br-empty{display:grid;justify-items:center;gap:8px;text-align:center;padding:24px 16px;border-radius:24px;background:var(--surface);box-shadow:var(--e1);margin-bottom:14px}
+.br-empty b{font:700 18px/1.2 var(--f-display)}
+.br-empty small{color:var(--ink-3);font:500 13.5px/1.45 var(--f-ui);max-width:340px}
+.br-old{display:grid;gap:8px}
+.br-old>div{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;padding:10px 12px;border-radius:16px;background:var(--fill)}
+.br-old span{grid-row:span 2;font-size:20px;align-self:center}
+.br-old small{color:var(--ink-3)}
+.br-tl{display:grid;gap:10px}
+.br-tc{display:flex;align-items:center;gap:10px;padding:12px 12px 12px 14px;border-radius:22px;background:var(--surface);box-shadow:var(--e1)}
+.br-tm{appearance:none;border:0;background:none;font:inherit;color:inherit;text-align:left;cursor:pointer;display:flex;gap:12px;align-items:center;flex:1;min-width:0;padding:0}
+.br-tm>span:last-child{display:grid;gap:2px;min-width:0}
+.br-tm small{color:var(--ink-3);font:500 12px/1.3 var(--f-ui)}
+.br-tm b{font:650 16px/1.25 var(--f-ui)}
+.br-tm em{font:500 12px/1.3 var(--f-ui);font-style:normal;color:var(--ink-2);display:flex;align-items:center;margin-top:2px}
+.br-go,.br-ok{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;flex:none}
+.br-go{appearance:none;border:0;cursor:pointer;background:var(--fill);color:var(--ink-2);box-shadow:inset 0 0 0 1.5px var(--line);transition:transform .15s}
+.br-go:active{transform:scale(.9)}
+.br-ok{background:var(--ok,#1f8a4c);color:#fff;animation:v27pop .6s cubic-bezier(.3,1.5,.5,1) both}
+/* Dere to-kort */
+.dt-card{display:grid;gap:12px;margin-bottom:12px}
+.dt-h{display:flex;gap:12px;align-items:flex-start}
+.dt-h>div{flex:1;min-width:0;display:grid;gap:2px}
+.dt-h b{font:650 16px/1.25 var(--f-ui)}
+.dt-h small{color:var(--ink-3);font:500 13px/1.4 var(--f-ui)}
+.dt-ic{width:40px;height:40px;border-radius:14px;display:grid;place-items:center;font-size:20px;background:var(--fill);flex:none}
+.dt-ic.sm{width:30px;height:30px;font-size:16px;border-radius:10px}
+.wb-box{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:18px;background:var(--fill)}
+.wb-box>span:nth-child(2){flex:1;font:500 14px/1.35 var(--f-ui);color:var(--ink-2)}
+.wb-n{width:34px;height:34px;border-radius:12px;display:grid;place-items:center;font:800 16px/1 var(--f-ui);background:var(--surface);color:var(--ink-3)}
+.wb-box.has .wb-n{background:linear-gradient(135deg,var(--pa),var(--pb));color:#fff;animation:v28wig 3.2s ease-in-out infinite}
+@keyframes v28wig{0%,86%,100%{transform:none}90%{transform:rotate(-8deg) scale(1.06)}95%{transform:rotate(7deg) scale(1.06)}}
+.wb-open{display:grid;gap:8px}
+.wb-i{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:16px;background:var(--fill)}
+.wb-i>span{font-size:20px}
+.wb-i>div{flex:1;min-width:0;display:grid;gap:2px}
+.wb-i b{font:600 14px/1.3 var(--f-ui)}
+.wb-i small{color:var(--ink-3);font:500 12px/1.3 var(--f-ui)}
+.wb-reveal{display:grid;justify-items:center;gap:10px;text-align:center;padding:26px 18px 18px;border-radius:26px;background:linear-gradient(160deg,color-mix(in srgb,var(--pa) 14%,var(--surface)),color-mix(in srgb,var(--pb) 14%,var(--surface)));animation:v28flip .7s cubic-bezier(.2,.9,.25,1.2) both}
+.wb-env{font-size:46px;animation:v27pop .8s .15s cubic-bezier(.3,1.5,.5,1) both}
+.wb-reveal small{color:var(--ink-3);font:500 13px/1.3 var(--f-ui)}
+.wb-reveal b{font:700 23px/1.25 var(--f-display);letter-spacing:-.02em;max-width:320px}
+@keyframes v28flip{from{opacity:0;transform:perspective(700px) rotateX(70deg) translateY(20px)}to{opacity:1;transform:none}}
+.ty-sum{display:flex;flex-wrap:wrap;gap:6px 16px;font:500 12.5px/1.3 var(--f-ui);color:var(--ink-3)}
+.ty-sum span{display:flex;align-items:center}
+.ty-sum b{color:var(--ink);margin-right:4px}
+.ty-l{display:grid;gap:6px}
+.ty-i{display:flex;gap:6px;align-items:flex-start;padding:9px 11px;border-radius:14px;background:var(--fill)}
+.ty-i>span{display:grid;gap:1px;min-width:0}
+.ty-i b{font:600 13.5px/1.3 var(--f-ui)}
+.ty-i small{color:var(--ink-3);font:500 11.5px/1.3 var(--f-ui)}
+.mm-sel{appearance:none;border:0;font:inherit;color:inherit;text-align:left;cursor:pointer;display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:center;padding:8px;border-radius:18px;background:var(--fill)}
+.mm-sel b{font:650 15px/1.3 var(--f-ui)}
+.mm-sel small{color:var(--ink-3);display:block}
+.mm-img{display:block;width:100%;aspect-ratio:4/3;border-radius:12px;background:center/cover no-repeat var(--surface)}
+.mm-img.none{display:grid;place-items:center;font-size:22px}
+.mm-c{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.mm-c button{appearance:none;border:0;font:inherit;color:inherit;cursor:pointer;display:grid;gap:4px;padding:6px;border-radius:14px;background:var(--fill);text-align:left}
+.mm-c b{font:600 12px/1.25 var(--f-ui);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mm-row{appearance:none;border:0;font:inherit;color:inherit;cursor:pointer;width:100%;display:grid;grid-template-columns:72px 1fr;gap:12px;align-items:center;text-align:left;padding:6px;border-radius:16px;background:none}
+.mm-row:active{background:var(--fill)}
+.mm-row small{color:var(--ink-3);display:block}
+.yb-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.yb-g{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}
+.yb-t{appearance:none;border:0;font:inherit;cursor:pointer;aspect-ratio:1/1;border-radius:18px;background:center/cover no-repeat var(--fill);display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;padding:9px;color:var(--ink-2);text-align:left;position:relative;overflow:hidden;animation:v27in .5s var(--eo,ease) both}
+.yb-t:nth-child(3n+2){animation-delay:.04s}
+.yb-t:nth-child(3n){animation-delay:.08s}
+.yb-t small{font:700 12px/1 var(--f-ui);text-transform:capitalize}
+.yb-t em{font:600 11.5px/1 var(--f-ui);font-style:normal;color:var(--acc);display:flex;align-items:center;gap:3px}
+.yb-t.has{color:#fff}
+.yb-t.has::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(10,14,24,.6));z-index:0}
+.yb-t.has>*{position:relative;z-index:1}
+.yb-t.has b{font:650 12.5px/1.25 var(--f-ui)}
+.yb-t.fut{opacity:.45;cursor:default}
+.yb-s{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.yb-s>div{display:grid;gap:2px;text-align:center;padding:12px 4px;border-radius:16px;background:var(--fill)}
+.yb-s b{font:700 22px/1 var(--f-display)}
+.yb-s small{font:500 11px/1.25 var(--f-ui);color:var(--ink-3)}
+.yb-p{display:grid;gap:8px;margin-top:10px}
+.yb-p>div{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:16px;background:var(--fill)}
+.yb-p .av{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:#fff;font:700 13px/1 var(--f-ui)}
+.yb-p small{display:block;color:var(--ink-3)}
+.dt-today{display:grid;gap:4px;padding:8px!important}
+.dt-row{display:flex;align-items:center;gap:10px;padding:8px;border-radius:16px}
+.dt-row.warm{background:color-mix(in srgb,var(--gold,#e0a530) 12%,transparent)}
+.dt-row .av{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:#fff;font:700 12px/1 var(--f-ui);flex:none}
+.dt-row>span:nth-child(2){flex:1;min-width:0;display:grid;gap:1px}
+.dt-row small{color:var(--ink-3);font:500 12px/1.3 var(--f-ui)}
+.dt-row b{font:600 14px/1.3 var(--f-ui)}
+.td-pre{display:grid;gap:6px;margin:4px 0 12px}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 <style id="member-colors"></style>
@@ -9812,7 +9957,7 @@ document.addEventListener('pointerdown', e => {
 function qcCtaCards(){ return '<button class="qc-card hp" data-act="hp-open"><span class="qc-ic">'+ic('spark')+'</span><span><b>Lag husplan</b><small>Velg rom og dyr, få en ferdig plan</small></span>'+ic('chevR','xs')+'</button><button class="qc-card lb" data-act="lb-open"><span class="qc-ic">'+ic('grid')+'</span><span><b>Oppgavebanken</b><small>'+CHORE_LIB.length+' ferdige oppgaver med bilder</small></span>'+ic('chevR','xs')+'</button>'; }
 
 /* ================= v13: Enklere bruk og grunnmur ================= */
-const APP_VER = '27';
+const APP_VER = '28';
 
 /* ---- Én «Legg til» som forstår alt ---- */
 const BILL_RX = /(\d[\d\s ]*(?:[.,]\d+)?)\s*(?:kr\b|kroner|,-)/i;
@@ -9951,6 +10096,9 @@ document.addEventListener('touchend', async () => {
 
 /* ---- Nytt i appen ---- */
 const NEWS13 = [
+  ['book','Bibelleseplaner','Les Bibelen sammen eller hver for dere: ferdige planer eller deres egen. Dere ser hvor langt den andre har kommet, kan heie, konkurrere om flest kapitler i uka eller ha et felles mål.'],
+  ['gift','Ønskeboksen og takkeloggen','Legg små ønsker i boksen, så trekker den andre ett når det passer. Si takk med ett trykk, også for husarbeid den andre gjorde i dag.'],
+  ['camera','Månedens minne og årsboka','Velg ett minne for hver måned. Årsboka viser dem sammen med året deres i tall.'],
   ['camera','Egne bilder overalt','Himmelen på I dag følger tid, årstid og vær, med snø, regn og stjerner som beveger seg. Tomme sider, velkomsten, Sammen, barna og middagen har fått egne bilder.'],
   ['trophy','Medaljer og feiring','Gull og sølv i ligaen, lys når noen holder streken, og en liten feiring når dere når et mål eller fullfører en utfordring.'],
   ['spark','Roligere og renere','Mindre støy i menyen, mykere overganger og den nye logoen i oppstarten.'],
@@ -11314,7 +11462,7 @@ window.__tospannDev = () => ({S, put, render, LV, FX, liveStop});
 { const h0 = hubHTML; hubHTML = function(){ const h = h0(), ps = petList(); if (!ps.length) return h; return h.replace('<div class="tiles"', '<div class="hub-pets">'+ps.map(p => petRowHTML(p)).join('')+'</div><div class="tiles"'); }; }
 
 /* ================= v17: oppdatering i appen, ukeplan og smarte hint ================= */
-const WEB_VER = 27;
+const WEB_VER = 28;
 const UPD = {base:'https://raw.githubusercontent.com/ai2025no/tospann-releases/main/', st:'idle', info:null, err:'', pct:0};
 function updOn(){ return nat('updSave'); }
 function nativeVer(){ try { return NATIVE && NATIVE.appVersion ? String(NATIVE.appVersion()) : ''; } catch(e){ return ''; } }
@@ -13026,6 +13174,354 @@ const V27_ONB = [['start-1.webp','Velkommen hjem','Kalender, husarbeid, mat og p
   if (j && j.apkVersion && j.apk && nv && cmpVer(nv, j.apkVersion) < 0) h += '<div class="v27-apk"><img src="'+V27_LOGO+'" alt="" width="44" height="44"><div><b>Nytt app-ikon og widget</b><small>Android-appen '+esc(j.apkVersion)+' har det nye ikonet, ny widget og nytt oppstartsbilde. Valgfritt: alt annet oppdateres av seg selv.</small><a class="btn small" href="'+esc(j.apk)+'" target="_blank" rel="noopener">'+ic('download','xs')+'Last ned '+esc(j.apkVersion)+'</a></div></div>';
   return h;
 }; }
+
+/* ================= v28: Dere to (ønskeboks, takk, månedens minne, årsbok) og bibelleseplaner ================= */
+const V28_COLS = ['wbox', 'thanks', 'bplan', 'mmonth'];
+V28_COLS.forEach(c => { if (!S[c]) S[c] = new Map(); try { if (!BK_COLS.includes(c)) BK_COLS.push(c); } catch(e){} });
+{ const sub4 = subscribe; subscribe = function(){ sub4(); V28_COLS.forEach(col => { try { DB.db.collection(col).onSnapshot(q => { S[col] = new Map(q.docs.map(d => [d.id, Object.assign({}, d.data(), {id:d.id})])); dirty(); }, () => {}); } catch(e){} }); }; }
+function avDot(id, cls){ const m = M(id) || {name:'?'}; return '<span class="av p-'+id+' '+(cls || '')+'" style="background:var(--c)">'+esc(initial(m.name))+'</span>'; }
+
+/* ======================= Bibelen: bøker og kapitler (Bibel 2011) ======================= */
+const BIB = [['1 Mos','1. Mosebok',50],['2 Mos','2. Mosebok',40],['3 Mos','3. Mosebok',27],['4 Mos','4. Mosebok',36],['5 Mos','5. Mosebok',34],['Jos','Josva',24],['Dom','Dommerne',21],['Rut','Rut',4],['1 Sam','1. Samuelsbok',31],['2 Sam','2. Samuelsbok',24],['1 Kong','1. Kongebok',22],['2 Kong','2. Kongebok',25],['1 Krøn','1. Krønikebok',29],['2 Krøn','2. Krønikebok',36],['Esra','Esra',10],['Neh','Nehemja',13],['Est','Ester',10],['Job','Job',42],['Sal','Salmene',150],['Ordsp','Ordspråkene',31],['Fork','Forkynneren',12],['Høys','Høysangen',8],['Jes','Jesaja',66],['Jer','Jeremia',52],['Klag','Klagesangene',5],['Esek','Esekiel',48],['Dan','Daniel',12],['Hos','Hosea',14],['Joel','Joel',4],['Amos','Amos',9],['Obad','Obadja',1],['Jona','Jona',4],['Mika','Mika',7],['Nah','Nahum',3],['Hab','Habakkuk',3],['Sef','Sefanja',3],['Hag','Haggai',2],['Sak','Sakarja',14],['Mal','Malaki',3],
+  ['Matt','Matteus',28],['Mark','Markus',16],['Luk','Lukas',24],['Joh','Johannes',21],['Apg','Apostlenes gjerninger',28],['Rom','Romerbrevet',16],['1 Kor','1. Korinterbrev',16],['2 Kor','2. Korinterbrev',13],['Gal','Galaterbrevet',6],['Ef','Efeserbrevet',6],['Fil','Filipperbrevet',4],['Kol','Kolosserbrevet',4],['1 Tess','1. Tessalonikerbrev',5],['2 Tess','2. Tessalonikerbrev',3],['1 Tim','1. Timoteusbrev',6],['2 Tim','2. Timoteusbrev',4],['Tit','Titusbrevet',3],['Filem','Filemonbrevet',1],['Hebr','Hebreerbrevet',13],['Jak','Jakobs brev',5],['1 Pet','1. Petersbrev',5],['2 Pet','2. Petersbrev',3],['1 Joh','1. Johannesbrev',5],['2 Joh','2. Johannesbrev',1],['3 Joh','3. Johannesbrev',1],['Jud','Judas’ brev',1],['Åp','Johannes’ åpenbaring',22]];
+const brRange = (a, b) => Array.from({length:b - a + 1}, (_, i) => a + i);
+const BR_TPL = [
+  {k:'bib365', e:'📖', t:'Hele Bibelen på ett år', d:'Litt fra Det gamle testamentet, Det nye testamentet og Salmene hver dag.', days:365, streams:[brRange(0, 38).filter(i => i!==18 && i!==19), brRange(39, 65), [18, 19]]},
+  {k:'nt90', e:'✝️', t:'Det nye testamentet på 90 dager', d:'Rundt tre kapitler om dagen.', days:90, streams:[brRange(39, 65)]},
+  {k:'evang30', e:'🌿', t:'Evangeliene på 30 dager', d:'Matteus, Markus, Lukas og Johannes.', days:30, streams:[[39, 40, 41, 42]]},
+  {k:'sal30', e:'🎵', t:'Salmenes bok på 30 dager', d:'Fem salmer om dagen.', days:30, streams:[[18]]},
+  {k:'ordsp31', e:'💡', t:'Ordspråkene på en måned', d:'Ett kapittel om dagen.', days:31, streams:[[19]]},
+  {k:'brev40', e:'✉️', t:'Paulus’ brev på 40 dager', d:'Fra Romerbrevet til Filemonbrevet.', days:40, streams:[brRange(44, 56)]},
+  {k:'mos60', e:'⛰️', t:'Mosebøkene på 60 dager', d:'Fra skapelsen til Moses’ død.', days:60, streams:[brRange(0, 4)]},
+  {k:'nt260', e:'🕯️', t:'Det nye testamentet, ett kapittel om dagen', d:'260 dager med ett kapittel hver dag.', days:260, streams:[brRange(39, 65)]},
+];
+function brChapters(books){ const out = []; (books || []).forEach(i => { if (BIB[i]) for (let c=1; c<=BIB[i][2]; c++) out.push([i, c]); }); return out; }
+const BRC = new Map();
+function brDays(p){
+  const key = p.id+':'+p.days+':'+JSON.stringify(p.streams); if (BRC.has(key)) return BRC.get(key);
+  const D = Math.max(1, +p.days || 1), out = Array.from({length:D}, () => []);
+  (p.streams || []).forEach(st => { const ch = brChapters(st), N = ch.length; for (let i=0; i<D; i++){ const a = Math.floor(i*N/D), b = Math.floor((i + 1)*N/D); for (let j=a; j<b; j++) out[i].push(ch[j]); } });
+  BRC.set(key, out); return out;
+}
+function brLabel(day){ const g = []; (day || []).forEach(([b, c]) => { const l = g[g.length - 1]; if (l && l.b===b && l.e===c - 1) l.e = c; else g.push({b, s:c, e:c}); }); return g.map(x => BIB[x.b][0]+' '+(x.s===x.e ? x.s : x.s+'–'+x.e)).join(' · ') || 'Fridag'; }
+function brActive(){ return [...S.bplan.values()].filter(p => !p.ended).sort((a, b) => (a.created || 0) - (b.created || 0)); }
+function brMine(){ const me = S.me || members()[0].id; return brActive().filter(p => (p.who || []).includes(me)); }
+function brDone(p, m){ return (p.checks && p.checks[m]) || {}; }
+function brStat(p, m){
+  const ds = brDays(p), ch = brDone(p, m), keys = Object.keys(ch).map(Number).filter(i => i < ds.length), t = today(), ws = weekStart(t);
+  const chapters = keys.reduce((a, i) => a + ds[i].length, 0), total = ds.reduce((a, d) => a + d.length, 0);
+  const due = Math.max(0, Math.min(ds.length, diffDays(p.from, t) + 1));
+  let next = 0; while (next < ds.length && ch[next] != null) next++;
+  const dates = new Set(Object.values(ch)); let streak = 0, d = dates.has(t) ? t : addDays(t, -1); while (dates.has(d)){ streak++; d = addDays(d, -1); }
+  const wk = keys.filter(i => ch[i] >= ws).reduce((a, i) => a + ds[i].length, 0);
+  return {done:keys.length, chapters, total, due, behind:Math.max(0, due - 1 - keys.length), ahead:Math.max(0, keys.length - due), next, streak, wk, todayDone:dates.has(t), finished:next >= ds.length, pct:total ? Math.round(chapters/total*100) : 0};
+}
+function brPace(s){ return s.finished ? 'Ferdig!' : s.ahead ? s.ahead+' '+(s.ahead===1 ? 'dag' : 'dager')+' foran' : s.behind ? s.behind+' '+(s.behind===1 ? 'dag' : 'dager')+' bak' : 'I rute'; }
+async function brMark(p, i, on){
+  if (!S.me){ openWho(); return false; }
+  const mine = Object.assign({}, brDone(p, S.me)); if (on) mine[i] = today(); else delete mine[i];
+  const np = Object.assign({}, p, {checks:Object.assign({}, p.checks || {}, {[S.me]:mine})});
+  const ok = await put('bplan', np);
+  if (ok && on){ const s = brStat(np, S.me); if (s.finished) setTimeout(() => v27Win('medalje-gull.webp', 'Planen er fullført', p.t+' · '+s.chapters+' kapitler'), 300); }
+  return ok;
+}
+
+/* ---------- Kort og ark for bibellesing ---------- */
+const BRN = {tpl:'nt90', books:new Set(), days:30, who:'both', mode:'sammen', goal:false, start:'today'};
+const BRS = {id:null, all:false, note:''};
+function brMemberRow(p, m, lead){
+  const s = brStat(p, m), w = s.total ? Math.round(s.chapters/s.total*100) : 0;
+  return '<div class="br-mr p-'+m+'">'+avDot(m)+'<div class="br-mi"><div class="br-mt"><b>'+(lead ? '<i class="v27-med" style="'+v27Bg('medalje-gull.webp')+'"></i> ' : '')+esc(nameOf(m))+'</b><small>'+(s.finished ? 'Ferdig' : 'Dag '+Math.min(s.next + 1, p.days)+' av '+p.days)+' · '+esc(brPace(s))+(s.streak >= 2 ? ' · '+s.streak+' på rad' : '')+'</small></div><span class="br-bar"><i style="--w:'+w+'%"></i></span></div><em>'+w+'%</em></div>';
+}
+function brLead(p){ if (p.mode!=='race' || (p.who || []).length < 2) return null; const a = p.who.map(m => [m, brStat(p, m).wk]).sort((x, y) => y[1] - x[1]); return a[0][1] > a[1][1] ? a[0][0] : null; }
+function brCardHTML(p){
+  const lead = brLead(p), me = S.me || members()[0].id, mine = (p.who || []).includes(me) ? brStat(p, me) : null;
+  return '<button class="br-card" data-act="br-plan" data-id="'+esc(p.id)+'"><div class="br-ch"><span class="br-e">'+esc(p.e || '📖')+'</span><span><b>'+esc(p.t)+'</b><small>'+(p.mode==='race' ? 'Konkurranse' : (p.who || []).length > 1 ? 'Sammen' : 'Alene')+' · startet '+esc(relDay(p.from))+'</small></span>'+ic('chevR', 'sm')+'</div>'
+   + (p.who || []).map(m => brMemberRow(p, m, lead===m)).join('')
+   + (mine && !mine.finished ? '<div class="br-next"><span class="eyebrow">Neste for deg</span><b>'+esc(brLabel(brDays(p)[mine.next]))+'</b></div>' : '')+'</button>';
+}
+function brGoalHTML(p){
+  if (!p.goal || !p.goal.n) return '';
+  const got = (p.who || []).reduce((a, m) => a + brStat(p, m).chapters, 0), w = Math.min(100, Math.round(got/p.goal.n*100)), left = diffDays(today(), p.goal.by);
+  return '<div class="br-goal"><div><span class="eyebrow">Felles mål</span><b>'+got+' av '+p.goal.n+' kapitler sammen</b><small>'+(w >= 100 ? 'Målet er nådd!' : left >= 0 ? left+' dager igjen, til '+esc(fmtDay(p.goal.by)) : 'Fristen var '+esc(fmtDay(p.goal.by)))+'</small></div><span class="br-bar big"><i style="--w:'+w+'%"></i></span></div>';
+}
+function brRaceHTML(p){
+  if (p.mode!=='race' || (p.who || []).length < 2) return '';
+  const rows = p.who.map(m => ({m, s:brStat(p, m)})), max = Math.max(1, ...rows.map(r => r.s.wk)), lead = brLead(p);
+  return '<div class="br-race"><span class="eyebrow">Denne uka</span>'+rows.map(r => '<div class="br-rr p-'+r.m+'"><b>'+(lead===r.m ? '<i class="v27-med" style="'+v27Bg('medalje-gull.webp')+'"></i> ' : '')+esc(nameOf(r.m))+'</b><span class="br-bar"><i style="--w:'+Math.round(r.s.wk/max*100)+'%;background:var(--c)"></i></span><em>'+r.s.wk+' kap.</em></div>').join('')+'<small class="muted">Flest kapitler fra mandag til søndag vinner uka. Totalt: '+rows.map(r => esc(nameOf(r.m))+' '+r.s.chapters).join(' · ')+'.</small></div>';
+}
+function brPlanHTML(){
+  const p = S.bplan.get(BRS.id); if (!p) return '<h3 class="sh-t">Fant ikke planen</h3>';
+  const me = S.me || members()[0].id, ds = brDays(p), inPlan = (p.who || []).includes(me), s = inPlan ? brStat(p, me) : null, op = other(me), lead = brLead(p);
+  const notes = p.notes || {}, opNote = notes[op] ? Object.entries(notes[op]).sort((a, b) => +b[0] - +a[0])[0] : null;
+  const dayRow = i => '<div class="br-day'+(s && i===s.next ? ' cur' : '')+'"><span class="br-dn">'+(i + 1)+'</span><span class="br-dl">'+esc(brLabel(ds[i]))+'<small>'+esc(fmtShort(addDays(p.from, i)))+'</small></span>'+(p.who || []).map(m => { const on = brDone(p, m)[i] != null; return m===me ? '<button class="br-ck p-'+m+(on ? ' on' : '')+'" data-act="br-day" data-id="'+esc(p.id)+'" data-v="'+i+'" aria-label="Dag '+(i + 1)+' lest">'+ic('check', 'xs')+'</button>' : '<span class="br-ck p-'+m+(on ? ' on' : '')+'" title="'+esc(nameOf(m))+'">'+ic('check', 'xs')+'</span>'; }).join('')+'</div>';
+  const from = s ? Math.max(0, s.next - 3) : 0, shown = BRS.all ? brRange(0, ds.length - 1) : brRange(from, Math.min(ds.length - 1, from + 7));
+  return '<div class="br-head"><span class="br-e big">'+esc(p.e || '📖')+'</span><div><h3 class="sh-t" style="padding:0">'+esc(p.t)+'</h3><p class="muted">'+(p.mode==='race' ? 'Konkurranse' : (p.who || []).length > 1 ? 'Dere leser sammen' : 'Din plan')+' · '+p.days+' dager · '+ds.reduce((a, d) => a + d.length, 0)+' kapitler</p></div></div>'
+   + (s && !s.finished ? '<div class="br-today"><span class="eyebrow">'+(s.behind ? 'Neste du mangler · dag '+(s.next + 1) : s.todayDone ? 'Lest i dag ✓ · vil du lese videre? Dag '+(s.next + 1) : 'Dagens lesing · dag '+(s.next + 1))+'</span><b>'+esc(brLabel(ds[s.next]))+'</b>'
+      + '<input id="br-note" class="br-note" placeholder="Det jeg tok med meg (valgfritt)" maxlength="240" value="'+esc(BRS.note)+'" data-in="br-note">'
+      + '<div class="row-btns"><button class="btn primary" data-act="br-read" data-id="'+esc(p.id)+'">'+ic('check', 'sm')+'Jeg har lest</button>'+((p.who || []).length > 1 ? '<button class="btn" data-act="br-cheer" data-id="'+esc(p.id)+'">📣 Heia på '+esc(nameOf(op))+'</button>' : '')+'</div></div>'
+     : s && s.finished ? '<div class="br-today done"><b>Du er ferdig med planen 🎉</b><small>'+s.chapters+' kapitler lest.</small></div>' : '')
+   + '<div class="br-members">'+(p.who || []).map(m => brMemberRow(p, m, lead===m)).join('')+'</div>'
+   + brRaceHTML(p) + brGoalHTML(p)
+   + (opNote ? '<div class="br-quote p-'+op+'">'+avDot(op)+'<div><small>'+esc(nameOf(op))+' tok med seg fra dag '+(+opNote[0] + 1)+' ('+esc(brLabel(ds[+opNote[0]]))+')</small><p>'+esc(opNote[1])+'</p></div></div>' : '')
+   + '<h4 class="v19-sub">'+(BRS.all ? 'Alle dager' : 'Dagene rundt deg')+'</h4><div class="br-days">'+shown.map(dayRow).join('')+'</div>'
+   + '<button class="linkbtn" data-act="br-all">'+(BRS.all ? 'Vis færre dager' : 'Vis alle '+p.days+' dager')+'</button>'
+   + '<div class="sheet-acts"><button class="btn" data-act="br-goal" data-id="'+esc(p.id)+'">'+(p.goal ? 'Fjern felles mål' : 'Sett felles mål')+'</button><button class="btn" data-act="br-mode" data-id="'+esc(p.id)+'">'+(p.mode==='race' ? 'Les i samme tempo' : 'Gjør det til konkurranse')+'</button><button class="btn danger" data-act="br-end" data-id="'+esc(p.id)+'">Avslutt planen</button></div>';
+}
+function brNewHTML(){
+  const tp = BR_TPL.find(x => x.k===BRN.tpl), custom = BRN.tpl==='egen', nch = custom ? brChapters([...BRN.books]).length : 0;
+  const bookChip = i => '<button class="chip'+(BRN.books.has(i) ? ' on' : '')+'" data-act="brn-book" data-v="'+i+'">'+esc(BIB[i][1])+'</button>';
+  return '<h3 class="sh-t">Ny leseplan</h3><p class="muted">Velg en plan, eller lag deres egen. Dere ser hvor langt den andre har kommet.</p>'
+   + '<div class="br-tpls">'+BR_TPL.map(x => '<button class="br-tpl'+(BRN.tpl===x.k ? ' on' : '')+'" data-act="brn-tpl" data-v="'+x.k+'"><span class="br-e">'+x.e+'</span><b>'+esc(x.t)+'</b><small>'+esc(x.d)+'</small></button>').join('')
+   + '<button class="br-tpl'+(custom ? ' on' : '')+'" data-act="brn-tpl" data-v="egen"><span class="br-e">✏️</span><b>Lag deres egen</b><small>Velg bøker og hvor mange dager.</small></button></div>'
+   + (custom ? '<h4 class="v19-sub">Det gamle testamentet</h4><div class="chips">'+brRange(0, 38).map(bookChip).join('')+'</div><h4 class="v19-sub">Det nye testamentet</h4><div class="chips">'+brRange(39, 65).map(bookChip).join('')+'</div>'
+      + '<label class="field"><span>Antall dager'+(nch ? ' ('+nch+' kapitler, ca. '+(Math.round(nch/Math.max(1, BRN.days)*10)/10)+' om dagen)' : '')+'</span><input type="number" min="1" max="730" value="'+BRN.days+'" data-in="brn-days"></label>' : '')
+   + '<h4 class="v19-sub">Hvem leser?</h4><div class="seg">'+[['both', 'Begge'], ['me', 'Bare meg']].map(([v, l]) => '<button class="'+(BRN.who===v ? 'on' : '')+'" data-act="brn-who" data-v="'+v+'">'+l+'</button>').join('')+'</div>'
+   + (BRN.who==='both' ? '<h4 class="v19-sub">Hvordan?</h4><div class="seg">'+[['sammen', 'I samme tempo'], ['race', 'Konkurranse']].map(([v, l]) => '<button class="'+(BRN.mode===v ? 'on' : '')+'" data-act="brn-mode" data-v="'+v+'">'+l+'</button>').join('')+'</div><p class="muted small">'+(BRN.mode==='race' ? 'Den som leser flest kapitler i løpet av uka, vinner uka.' : 'Dere ser hverandres fremdrift og kan heie på hverandre.')+'</p>'
+      + '<label class="ukm-send"><input type="checkbox" data-ch="brn-goal"'+(BRN.goal ? ' checked' : '')+'> Felles mål: les hele planen sammen innen sluttdatoen</label>' : '')
+   + '<h4 class="v19-sub">Start</h4><div class="seg">'+[['today', 'I dag'], ['tomorrow', 'I morgen'], ['monday', 'Mandag']].map(([v, l]) => '<button class="'+(BRN.start===v ? 'on' : '')+'" data-act="brn-start" data-v="'+v+'">'+l+'</button>').join('')+'</div>'
+   + '<div class="sheet-acts"><button class="btn primary" data-act="brn-save">Start '+esc(custom ? 'planen' : tp ? tp.t.toLowerCase() : 'planen')+'</button></div>';
+}
+function brHubHTML(){
+  const a = brActive(), done = [...S.bplan.values()].filter(p => p.ended).sort((x, y) => (y.ended || '').localeCompare(x.ended || '')).slice(0, 4);
+  return SECT('Bibellesing', 'Leseplaner dere følger sammen eller hver for dere, med fremdrift, konkurranse og felles mål.')
+   + (a.length ? '<div class="br-list">'+a.map(brCardHTML).join('')+'</div>' : brEmptyHTML())
+   + '<button class="btn primary" data-act="br-new">'+ic('plus', 'sm')+'Ny leseplan</button>'
+   + (done.length ? '<h4 class="v19-sub">Fullførte og avsluttede</h4><div class="br-old">'+done.map(p => '<div><span>'+esc(p.e || '📖')+'</span><b>'+esc(p.t)+'</b><small>'+(p.who || []).map(m => esc(nameOf(m))+' '+brStat(p, m).pct+'%').join(' · ')+'</small></div>').join('')+'</div>' : '');
+}
+function brEmptyHTML(){
+  return '<div class="br-empty"><span class="br-e big">📖</span><b>Les Bibelen sammen</b><small>Velg en plan, så ser dere hvor langt den andre har kommet. Dere kan heie på hverandre, konkurrere om flest kapitler eller ha et felles mål.</small><div class="chips" style="justify-content:center">'+['evang30', 'nt90', 'bib365'].map(k => { const x = BR_TPL.find(t => t.k===k); return '<button class="chip" data-act="br-new" data-v="'+k+'">'+x.e+' '+esc(x.t)+'</button>'; }).join('')+'</div></div>';
+}
+function brTodayHTML(){
+  const me = S.me || members()[0].id, l = brMine().filter(p => !brStat(p, me).finished).slice(0, 2); if (!l.length) return '';
+  return secHead('Bibellesing', linkBtn('Alle planer', 'br-open'))+'<div class="br-tl">'+l.map(p => {
+    const s = brStat(p, me), op = (p.who || []).find(m => m !== me), os = op ? brStat(p, op) : null;
+    return '<div class="br-tc"><button class="br-tm" data-act="br-plan" data-id="'+esc(p.id)+'"><span class="br-e">'+esc(p.e || '📖')+'</span><span><small>'+(s.todayDone && !s.behind ? 'Lest i dag ✓ · neste er dag '+(s.next + 1) : esc(p.t)+' · dag '+(s.next + 1))+'</small><b>'+esc(brLabel(brDays(p)[s.next]))+'</b>'+(os ? '<em class="p-'+op+'">'+avDot(op, 'xs')+esc(nameOf(op))+': '+(os.todayDone ? 'har lest i dag ✓' : os.finished ? 'ferdig' : 'dag '+(os.next + 1))+'</em>' : '')+'</span></button>'
+      + (s.todayDone && s.behind===0 ? '<span class="br-ok">'+ic('check', 'sm')+'</span>' : '<button class="br-go" data-act="br-read" data-id="'+esc(p.id)+'" aria-label="Jeg har lest">'+ic('check', 'sm')+'</button>')+'</div>';
+  }).join('')+'</div>';
+}
+function brRefresh(){ if (SHEET==='br') setSheet(brHubHTML()); if (SHEET==='brp') setSheet(brPlanHTML()); if (SHEET==='brn') setSheet(brNewHTML()); render(true); }
+function brStartDate(){ const t = today(); if (BRN.start==='tomorrow') return addDays(t, 1); if (BRN.start==='monday'){ const w = weekStart(t); return w===t ? t : addDays(w, 7); } return t; }
+Object.assign(ACT, {
+  'br-open': () => openSheet('br', brHubHTML(), brHubHTML),
+  'br-new': el => { const v = el && el.dataset && el.dataset.v; Object.assign(BRN, {tpl:v || 'nt90', books:new Set(), days:30, who:'both', mode:'sammen', goal:false, start:'today'}); openSheet('brn', brNewHTML(), brNewHTML); },
+  'br-plan': el => { Object.assign(BRS, {id:el.dataset.id, all:false, note:''}); openSheet('brp', brPlanHTML(), brPlanHTML); },
+  'br-all': () => { BRS.all = !BRS.all; setSheet(brPlanHTML()); },
+  'brn-tpl': el => { BRN.tpl = el.dataset.v; setSheet(brNewHTML()); },
+  'brn-book': el => { const i = +el.dataset.v; BRN.books.has(i) ? BRN.books.delete(i) : BRN.books.add(i); setSheet(brNewHTML()); },
+  'brn-who': el => { BRN.who = el.dataset.v; setSheet(brNewHTML()); },
+  'brn-mode': el => { BRN.mode = el.dataset.v; setSheet(brNewHTML()); },
+  'brn-start': el => { BRN.start = el.dataset.v; setSheet(brNewHTML()); },
+  'brn-save': async () => {
+    if (!S.me){ openWho(); return; }
+    const custom = BRN.tpl==='egen', tp = BR_TPL.find(x => x.k===BRN.tpl);
+    if (custom && !BRN.books.size){ toast('Velg minst én bok.'); return; }
+    const books = [...BRN.books].sort((a, b) => a - b), nch = custom ? brChapters(books).length : 0;
+    const days = custom ? Math.max(1, Math.min(nch, +BRN.days || 30)) : tp.days, from = brStartDate();
+    const who = BRN.who==='both' ? members().map(m => m.id) : [S.me];
+    const t = custom ? (books.length===1 ? BIB[books[0]][1] : books.length <= 3 ? joinOg(books.map(i => BIB[i][1])) : 'Egen plan: '+books.length+' bøker')+' på '+days+' dager' : tp.t;
+    const p = {id:uid(), tpl:BRN.tpl, t, e:custom ? '✏️' : tp.e, days, streams:custom ? [books] : tp.streams, from, who, mode:who.length > 1 ? BRN.mode : 'sammen', goal:null, checks:{}, notes:{}, by:S.me, created:Date.now()};
+    if (BRN.goal && who.length > 1) p.goal = {n:brDays(p).reduce((a, d) => a + d.length, 0)*who.length, by:addDays(from, days - 1)};
+    await put('bplan', p); closeSheet(); Object.assign(BRS, {id:p.id, all:false, note:''}); setTimeout(() => openSheet('brp', brPlanHTML(), brPlanHTML), 250);
+    toast(who.length > 1 ? 'Planen er startet. '+nameOf(other(S.me))+' ser den med en gang.' : 'Planen er startet.'); render(true);
+  },
+  'br-read': async el => {
+    const p = S.bplan.get(el.dataset.id); if (!p || !S.me) { if (!S.me) openWho(); return; }
+    const s = brStat(p, S.me); if (s.finished) return;
+    const note = String((($('#br-note') || {}).value || BRS.note || '')).trim().slice(0, 240);
+    const ok = await brMark(p, s.next, true); if (!ok) return;
+    if (note){ const np = S.bplan.get(p.id); await put('bplan', Object.assign({}, np, {notes:Object.assign({}, np.notes || {}, {[S.me]:Object.assign({}, (np.notes || {})[S.me] || {}, {[s.next]:note})})})); }
+    BRS.note = ''; try { burstAt(el); } catch(e){}
+    const np = S.bplan.get(p.id), ns = brStat(np, S.me), op = (np.who || []).find(m => m !== S.me), os = op ? brStat(np, op) : null;
+    if (!ns.finished) toast('Dag '+(s.next + 1)+' er lest'+(ns.streak >= 2 ? ', '+ns.streak+' dager på rad' : '')+'.'+(os ? ' '+nameOf(op)+' er på dag '+Math.min(os.next + 1, np.days)+'.' : ''));
+    brRefresh();
+  },
+  'br-day': async el => { const p = S.bplan.get(el.dataset.id); if (!p) return; const i = +el.dataset.v, on = brDone(p, S.me)[i]==null; await brMark(p, i, on); brRefresh(); },
+  'br-cheer': async el => { const p = S.bplan.get(el.dataset.id); if (!p || !S.me) return; const op = other(S.me), os = brStat(p, op); const ok = await sendMessage('📣 Heia! '+(os.todayDone ? 'Så bra at du har lest i dag.' : 'Dagens lesing i «'+p.t+'»: '+brLabel(brDays(p)[os.next])+'.')); if (ok) toast('Heiarop sendt til '+nameOf(op)); },
+  'br-goal': async el => { const p = S.bplan.get(el.dataset.id); if (!p) return; const n = brDays(p).reduce((a, d) => a + d.length, 0)*(p.who || []).length; await put('bplan', Object.assign({}, p, {goal:p.goal ? null : {n, by:addDays(p.from, p.days - 1)}})); brRefresh(); },
+  'br-mode': async el => { const p = S.bplan.get(el.dataset.id); if (!p) return; if ((p.who || []).length < 2){ toast('Konkurranse krever at dere er to i planen.'); return; } await put('bplan', Object.assign({}, p, {mode:p.mode==='race' ? 'sammen' : 'race'})); brRefresh(); },
+  'br-end': async el => { if (!armed(el)) return; const p = S.bplan.get(el.dataset.id); if (!p) return; await put('bplan', Object.assign({}, p, {ended:today()})); closeSheet(); toast('Planen er avsluttet', {label:'Angre', fn:async () => { await put('bplan', Object.assign({}, S.bplan.get(p.id), {ended:null})); render(true); }}); render(true); },
+});
+Object.assign(IN, { 'br-note': el => { BRS.note = el.value; }, 'brn-days': el => { BRN.days = Math.max(1, Math.min(730, +el.value || 1)); } });
+Object.assign(CH, { 'brn-goal': el => { BRN.goal = el.checked; } });
+
+/* ======================= Ønskeboksen ======================= */
+const WB = {text:'', kind:'sammen', reveal:null};
+const WB_KIND = {sammen:['Noe vi gjør sammen', '💞', 'Sammen'], meg:['Noe du kan gjøre for meg', '🎁', 'For meg'], lite:['En liten hverdagsting', '✨', 'Liten ting']};
+function wbForMe(){ const me = S.me || members()[0].id; return [...S.wbox.values()].filter(w => w.by !== me && !w.done); }
+function wbMine(){ const me = S.me || members()[0].id; return [...S.wbox.values()].filter(w => w.by===me).sort((a, b) => (b.created || 0) - (a.created || 0)); }
+function wbCardHTML(){
+  const me = S.me || members()[0].id, op = other(me), wait = wbForMe().filter(w => !w.drawn), open = wbForMe().filter(w => w.drawn), mine = wbMine(), mDone = mine.filter(w => w.done).length;
+  return '<section class="card dt-card"><div class="dt-h"><span class="dt-ic">🎁</span><div><b>Ønskeboksen</b><small>Legg små ønsker i boksen. '+esc(nameOf(op))+' trekker ett når det passer, uten å se de andre.</small></div></div>'
+   + '<div class="wb-box'+(wait.length ? ' has' : '')+'"><span class="wb-n">'+wait.length+'</span><span>'+(wait.length ? (wait.length===1 ? 'ønske' : 'ønsker')+' fra '+esc(nameOf(op))+' venter på deg' : 'Ingen ønsker venter på deg nå')+'</span>'+(wait.length ? '<button class="btn small primary" data-act="wb-draw">Trekk et ønske</button>' : '')+'</div>'
+   + (open.length ? '<div class="wb-open">'+open.map(w => '<div class="wb-i"><span>'+(WB_KIND[w.kind] || WB_KIND.lite)[1]+'</span><div><b>'+esc(w.text)+'</b><small>Fra '+esc(nameOf(w.by))+' · trukket '+esc(relDay(String(w.drawn).slice(0, 10)))+'</small></div><button class="btn small" data-act="wb-plan" data-id="'+esc(w.id)+'">Planlegg</button><button class="btn small primary" data-act="wb-done" data-id="'+esc(w.id)+'">Gjort ❤️</button></div>').join('')+'</div>' : '')
+   + '<div class="row-btns"><button class="btn small" data-act="wb-new">'+ic('plus', 'xs')+'Legg i boksen</button>'+(mine.length ? '<button class="btn small ghost" data-act="wb-mine">Mine ønsker ('+mine.length+(mDone ? ', '+mDone+' oppfylt' : '')+')</button>' : '')+'</div></section>';
+}
+function wbNewHTML(){
+  return '<h3 class="sh-t">Legg i ønskeboksen</h3><p class="muted">'+esc(nameOf(other(S.me || members()[0].id)))+' ser bare at det ligger noe i boksen, ikke hva, før ønsket trekkes.</p>'
+   + '<div class="seg" style="margin-bottom:10px">'+Object.entries(WB_KIND).map(([k, v]) => '<button class="'+(WB.kind===k ? 'on' : '')+'" data-act="wb-kind" data-v="'+k+'">'+v[1]+' '+esc(v[2])+'</button>').join('')+'</div>'
+   + '<textarea id="wb-text" class="br-note" rows="3" maxlength="200" placeholder="'+(WB.kind==='sammen' ? 'F.eks. «Gå tur rundt vannet på søndag»' : WB.kind==='meg' ? 'F.eks. «Frokost på senga en lørdag»' : 'F.eks. «Kjøp den gode sjokoladen»')+'" data-in="wb-text">'+esc(WB.text)+'</textarea>'
+   + '<div class="chips" style="margin-top:8px">'+['Kveld uten skjermer', 'Gå tur sammen', 'Lage middag sammen', 'Frokost på senga', 'En lapp i matpakken', 'Danse på kjøkkenet'].map(x => '<button class="chip" data-act="wb-sugg" data-v="'+esc(x)+'">'+esc(x)+'</button>').join('')+'</div>'
+   + '<div class="sheet-acts"><button class="btn primary" data-act="wb-save">Legg i boksen</button></div>';
+}
+function wbDrawHTML(){
+  const w = S.wbox.get(WB.reveal); if (!w) return '<h3 class="sh-t">Fant ikke ønsket</h3>';
+  return '<div class="wb-reveal"><span class="wb-env">'+(WB_KIND[w.kind] || WB_KIND.lite)[1]+'</span><small>'+esc((WB_KIND[w.kind] || WB_KIND.lite)[0])+' · fra '+esc(nameOf(w.by))+'</small><b>'+esc(w.text)+'</b></div>'
+   + '<div class="sheet-acts" style="justify-content:center"><button class="btn primary" data-act="wb-plan" data-id="'+esc(w.id)+'">'+ic('cal', 'sm')+'Legg i kalenderen</button><button class="btn" data-act="wb-done" data-id="'+esc(w.id)+'">Gjort ❤️</button><button class="btn ghost" data-act="close-sheet">Senere</button></div>';
+}
+function wbMineHTML(){
+  const l = wbMine();
+  return '<h3 class="sh-t">Mine ønsker</h3><div class="wb-open">'+(l.length ? l.map(w => '<div class="wb-i"><span>'+(WB_KIND[w.kind] || WB_KIND.lite)[1]+'</span><div><b>'+esc(w.text)+'</b><small>'+(w.done ? 'Oppfylt '+esc(relDay(w.done))+' ❤️' : w.drawn ? 'Trukket, ikke gjort ennå' : 'Ligger i boksen')+'</small></div>'+(!w.drawn ? '<button class="icon-btn sm" data-act="wb-del" data-id="'+esc(w.id)+'" aria-label="Fjern">'+ic('x', 'xs')+'</button>' : '')+'</div>').join('') : '<div class="empty">Du har ikke lagt noe i boksen ennå.</div>')+'</div>';
+}
+Object.assign(ACT, {
+  'wb-new': () => { Object.assign(WB, {text:'', kind:'sammen'}); openSheet('wb', wbNewHTML()); },
+  'wb-kind': el => { WB.text = ($('#wb-text') || {}).value || WB.text; WB.kind = el.dataset.v; setSheet(wbNewHTML()); },
+  'wb-sugg': el => { WB.text = el.dataset.v; setSheet(wbNewHTML()); },
+  'wb-save': async () => { if (!S.me){ openWho(); return; } const t = String(($('#wb-text') || {}).value || WB.text).trim(); if (!t){ toast('Skriv et ønske først.'); return; } await put('wbox', {id:uid(), by:S.me, text:t.slice(0, 200), kind:WB.kind, created:Date.now(), drawn:null, done:null}); closeSheet(); toast('Ønsket ligger i boksen. '+nameOf(other(S.me))+' får se at det er noe der.'); render(true); },
+  'wb-draw': async () => { if (!S.me){ openWho(); return; } const l = wbForMe().filter(w => !w.drawn); if (!l.length) return; const w = l[Math.floor(Math.random()*l.length)]; await patch('wbox', w.id, {drawn:new Date().toISOString()}); WB.reveal = w.id; openSheet('wbd', wbDrawHTML()); buzz([8, 30, 8]); setTimeout(() => { const c = $('.wb-reveal'); if (c) burstAt(c); }, 650); render(true); },
+  'wb-plan': el => { const w = S.wbox.get(el.dataset.id); if (!w) return; closeSheet(); setTimeout(() => openQA('event', {text:w.text}), 200); },
+  'wb-done': async el => { const w = S.wbox.get(el.dataset.id); if (!w) return; await patch('wbox', w.id, {done:today(), doneBy:S.me || null}); closeSheet(); try { burstAt(el); } catch(e){} toast('Ønsket er oppfylt ❤️ '+nameOf(w.by)+' ser det under «Mine ønsker».'); render(true); },
+  'wb-mine': () => openSheet('wbm', wbMineHTML(), wbMineHTML),
+  'wb-del': async el => { await del('wbox', el.dataset.id); setSheet(wbMineHTML()); render(true); },
+});
+Object.assign(IN, { 'wb-text': el => { WB.text = el.value; } });
+
+/* ======================= Takkeloggen ======================= */
+const TY_QUICK = ['Takk for middagen', 'Takk for at du ryddet', 'Takk for at du tok barna', 'Takk for i dag', 'Takk for at du er du'];
+function tyList(){ return [...S.thanks.values()].sort((a, b) => (b.created || 0) - (a.created || 0)); }
+async function tySend(text, ref){
+  if (!S.me){ openWho(); return false; } text = String(text || '').trim(); if (!text) return false;
+  const to = other(S.me); await put('thanks', {id:uid(), by:S.me, to, text:text.slice(0, 200), ref:ref || null, created:Date.now(), date:today()});
+  try { await sendMessage('🙏 '+text); } catch(e){}
+  toast('Takken er sendt til '+nameOf(to)); render(true); return true;
+}
+function tyCardHTML(){
+  const me = S.me || members()[0].id, op = other(me), mk = today().slice(0, 7), l = tyList(), month = l.filter(x => (x.date || '').slice(0, 7)===mk);
+  return '<section class="card dt-card"><div class="dt-h"><span class="dt-ic">🙏</span><div><b>Takkeloggen</b><small>Små takk for det den andre gjør. Alt samles her, og takken sendes også i praten.</small></div></div>'
+   + '<div class="chips">'+TY_QUICK.map(x => '<button class="chip" data-act="ty-send" data-v="'+esc(x)+'">'+esc(x)+'</button>').join('')+'</div>'
+   + '<div class="shop-add" style="margin-top:10px"><input id="ty-in" placeholder="Takk for …" maxlength="200" data-enter="ty-own" autocomplete="off"><button class="btn" data-act="ty-own">Send</button></div>'
+   + '<div class="ty-sum">'+members().map(m => '<span class="p-'+m.id+'">'+avDot(m.id, 'xs')+'<b>'+month.filter(x => x.by===m.id).length+'</b> takk fra '+esc(m.name)+' i '+esc(MONTHS[new Date().getMonth()])+'</span>').join('')+'</div>'
+   + (l.length ? '<div class="ty-l">'+l.slice(0, 5).map(x => '<div class="ty-i p-'+x.by+'">'+avDot(x.by, 'xs')+'<span><b>'+esc(x.text)+'</b><small>'+esc(nameOf(x.by))+' til '+esc(x.to===me ? 'deg' : nameOf(x.to))+' · '+esc(relDay(x.date || today()))+'</small></span></div>').join('')+'</div>' : '')+'</section>';
+}
+Object.assign(ACT, {
+  'ty-send': el => tySend(el.dataset.v, el.dataset.ref || null),
+  'ty-own': async () => { const i = $('#ty-in'); const t = i ? i.value.trim() : ''; if (!t){ toast('Skriv hva du vil takke for.'); return; } if (await tySend(/^takk/i.test(t) ? t : 'Takk for '+t)) { if (i) i.value = ''; } },
+  'ty-seen': el => { lsSet('tospann.ty.seen', el.dataset.id); render(true); },
+});
+
+/* ======================= Månedens minne og årsboka ======================= */
+const YB = {y:+today().slice(0, 4), pick:null};
+function mmKey(d){ return (d || today()).slice(0, 7); }
+function mmMem(k){ const doc = S.mmonth.get(k); return doc && doc.mem ? S.memories.get(doc.mem) || null : null; }
+function mmCardHTML(){
+  const k = mmKey(), mon = MONTHS[+k.slice(5, 7) - 1], m = mmMem(k), cands = memList().filter(x => (x.date || '').slice(0, 7)===k).slice(0, 6);
+  return '<section class="card dt-card"><div class="dt-h"><span class="dt-ic">📸</span><div><b>Månedens minne · '+esc(cap(mon))+'</b><small>Ett minne for hver måned. Sammen blir de årsboka deres.</small></div><button class="btn small ghost" data-act="yb-open">Årsboka</button></div>'
+   + (m ? '<button class="mm-sel" data-act="mem-edit" data-id="'+esc(m.id)+'">'+(m.img ? '<span class="mm-img" style="background-image:url('+esc(m.img)+')"></span>' : '<span class="mm-img none">📸</span>')+'<span><b>'+esc(m.title)+'</b><small>'+esc(cap(fmtDay(m.date)))+'</small></span></button><button class="linkbtn" data-act="mm-pick" data-v="'+k+'">Bytt minne</button>'
+     : cands.length ? '<p class="muted small" style="margin:0 0 8px">Velg ett av minnene fra '+esc(mon)+':</p><div class="mm-c">'+cands.map(x => '<button data-act="mm-set" data-m="'+k+'" data-id="'+esc(x.id)+'">'+(x.img ? '<span class="mm-img" style="background-image:url('+esc(x.img)+')"></span>' : '<span class="mm-img none">📸</span>')+'<b>'+esc(x.title)+'</b></button>').join('')+'</div>'
+     : '<div class="row-btns"><button class="btn small primary" data-act="mem-new">'+ic('plus', 'xs')+'Lag månedens minne</button></div>')+'</section>';
+}
+function mmPickHTML(){
+  const k = YB.pick || mmKey(), l = memList(), inM = l.filter(x => (x.date || '').slice(0, 7)===k), rest = l.filter(x => (x.date || '').slice(0, 7)!==k).slice(0, 24);
+  const row = x => '<button class="mm-row" data-act="mm-set" data-m="'+k+'" data-id="'+esc(x.id)+'">'+(x.img ? '<span class="mm-img" style="background-image:url('+esc(x.img)+')"></span>' : '<span class="mm-img none">📸</span>')+'<span><b>'+esc(x.title)+'</b><small>'+esc(cap(fmtDay(x.date)))+'</small></span></button>';
+  return '<h3 class="sh-t">Minnet for '+esc(MONTHS[+k.slice(5, 7) - 1])+' '+k.slice(0, 4)+'</h3>'
+   + (inM.length ? inM.map(row).join('') : '<p class="muted">Ingen minner fra denne måneden ennå.</p>')
+   + (rest.length ? '<h4 class="v19-sub">Andre minner</h4>'+rest.map(row).join('') : '')
+   + '<div class="sheet-acts"><button class="btn primary" data-act="mem-new">'+ic('plus', 'sm')+'Nytt minne</button>'+(S.mmonth.get(k) ? '<button class="btn ghost" data-act="mm-clear" data-v="'+k+'">Fjern valget</button>' : '')+'</div>';
+}
+function ybStats(y){
+  const ys = y+'-01-01', ye = String(y)===today().slice(0, 4) ? today() : y+'-12-31', ms = members(), st = {tog:0, thanks:{}, wishes:0, mems:0, ch:{}, pts:{}, trips:0};
+  try { for (let d = ys; d <= ye; d = addDays(d, 1)) st.tog += eventsNP(d).filter(o => !o.cont && !o.ev.pseudo && o.ev.kind!=='jobb' && (o.ev.who || []).length >= 2).length; } catch(e){}
+  ms.forEach(m => { st.thanks[m.id] = 0; st.ch[m.id] = 0; try { st.pts[m.id] = pointsIn(ys, ye, m.id); } catch(e){ st.pts[m.id] = 0; } });
+  for (const x of S.thanks.values()) if ((x.date || '').slice(0, 4)===String(y) && st.thanks[x.by] != null) st.thanks[x.by]++;
+  for (const w of S.wbox.values()) if (w.done && w.done.slice(0, 4)===String(y)) st.wishes++;
+  st.mems = memList().filter(m => (m.date || '').slice(0, 4)===String(y)).length;
+  for (const p of S.bplan.values()){ const ds = brDays(p); for (const m of ms){ const ch = brDone(p, m.id); for (const i in ch) if (String(ch[i]).slice(0, 4)===String(y) && ds[+i]) st.ch[m.id] += ds[+i].length; } }
+  try { st.trips = tripList().filter(t => t.from.slice(0, 4)===String(y)).length; } catch(e){}
+  return st;
+}
+function ybHTML(){
+  const y = YB.y, st = ybStats(y), ms = members(), cur = today().slice(0, 7);
+  const tile = i => { const k = y+'-'+String(i + 1).padStart(2, '0'), m = mmMem(k), fut = k > cur;
+    return '<button class="yb-t'+(m ? ' has' : '')+(fut ? ' fut' : '')+'" data-act="'+(m ? 'mem-edit' : fut ? 'noop' : 'mm-pick')+'" data-id="'+(m ? esc(m.id) : '')+'" data-v="'+k+'"'+(m && m.img ? ' style="background-image:url('+esc(m.img)+')"' : '')+'><small>'+esc(cap(MONTHS_S[i]))+'</small>'+(m ? '<b>'+esc(m.title)+'</b>' : fut ? '' : '<em>'+ic('plus', 'xs')+'Velg</em>')+'</button>'; };
+  const stat = (n, l) => '<div><b>'+n+'</b><small>'+l+'</small></div>';
+  return '<div class="yb-top"><button class="icon-btn" data-act="yb-y" data-v="-1" aria-label="Forrige år">'+ic('chevL', 'sm')+'</button><h3 class="sh-t" style="padding:0">Årsboka '+y+'</h3><button class="icon-btn" data-act="yb-y" data-v="1" aria-label="Neste år"'+(y >= +today().slice(0, 4) ? ' disabled' : '')+'>'+ic('chevR', 'sm')+'</button></div>'
+   + '<p class="muted" style="text-align:center">Ett minne for hver måned, og året deres i tall.</p>'
+   + '<div class="yb-g">'+brRange(0, 11).map(tile).join('')+'</div>'
+   + '<div class="yb-s">'+stat(st.tog, 'ting dere gjorde sammen')+stat(st.mems, 'minner')+stat(st.wishes, 'ønsker oppfylt')+stat(st.trips, 'turer')+'</div>'
+   + '<div class="yb-p">'+ms.map(m => '<div class="p-'+m.id+'">'+avDot(m.id)+'<span><b>'+esc(m.name)+'</b><small>'+st.thanks[m.id]+' takk · '+st.pts[m.id]+' poeng'+(st.ch[m.id] ? ' · '+st.ch[m.id]+' kapitler lest' : '')+'</small></span></div>').join('')+'</div>';
+}
+Object.assign(ACT, {
+  'yb-open': () => { YB.y = +today().slice(0, 4); openSheet('yb', ybHTML(), ybHTML); },
+  'yb-y': el => { YB.y = Math.min(+today().slice(0, 4), YB.y + +el.dataset.v); setSheet(ybHTML()); },
+  'mm-pick': el => { YB.pick = el.dataset.v || mmKey(); openSheet('mmp', mmPickHTML(), mmPickHTML); },
+  'mm-set': async el => { if (!S.me){ openWho(); return; } await put('mmonth', {id:el.dataset.m, mem:el.dataset.id, by:S.me, at:Date.now()}); if (SHEET==='mmp') { closeSheet(); if (YB.pick && document.querySelector('.yb-g')==null) {} } toast('Valgt som månedens minne'); render(true); },
+  'mm-clear': async el => { await del('mmonth', el.dataset.v); closeSheet(); render(true); },
+});
+
+/* ======================= Dere to på I dag ======================= */
+function dtTodayHTML(){
+  const me = S.me || members()[0].id, op = other(me), t = today(), out = [];
+  const th = tyList().find(x => x.to===me && diffDays(x.date || t, t) <= 2);
+  if (th && lsGet('tospann.ty.seen') !== th.id) out.push('<div class="dt-row warm">'+avDot(th.by)+'<span><small>'+esc(nameOf(th.by))+' takket deg</small><b>'+esc(th.text)+'</b></span><button class="btn small" data-act="ty-seen" data-id="'+esc(th.id)+'">❤️</button></div>');
+  try {
+    const thanked = new Set(tyList().filter(x => x.by===me && x.ref).map(x => x.ref));
+    const done = [...S.chores.values()].filter(c => c.lastBy===op && String(c.lastDone || '').slice(0, 10)===t && !thanked.has('c:'+c.id+':'+t)).slice(0, 2);
+    done.forEach(c => out.push('<div class="dt-row">'+avDot(op)+'<span><small>'+esc(nameOf(op))+' tok det i dag</small><b>'+esc(c.title)+'</b></span><button class="btn small" data-act="ty-send" data-v="'+esc('Takk for at du tok «'+c.title.toLowerCase()+'»')+'" data-ref="'+esc('c:'+c.id+':'+t)+'">Si takk</button></div>'));
+  } catch(e){}
+  const wait = wbForMe().filter(w => !w.drawn).length;
+  if (wait) out.push('<div class="dt-row">'+'<span class="dt-ic sm">🎁</span><span><small>Ønskeboksen</small><b>'+wait+' '+(wait===1 ? 'ønske' : 'ønsker')+' fra '+esc(nameOf(op))+' venter</b></span><button class="btn small" data-act="wb-draw">Trekk</button></div>');
+  const d = +t.slice(8, 10); if (d <= 7){ const lk = mmKey(addDays(t.slice(0, 8)+'01', -1)); if (!S.mmonth.get(lk) && memList().some(m => (m.date || '').slice(0, 7)===lk)) out.push('<div class="dt-row"><span class="dt-ic sm">📸</span><span><small>Månedens minne</small><b>Velg minnet for '+esc(MONTHS[+lk.slice(5, 7) - 1])+'</b></span><button class="btn small" data-act="mm-pick" data-v="'+lk+'">Velg</button></div>'); }
+  if (!out.length) return '';
+  return secHead('Dere to', linkBtn('Sammen', 'go', 'together'))+'<div class="card dt-today">'+out.join('')+'</div>';
+}
+
+/* ======================= Koblinger: I dag, Sammen, Mer, påminnelser og assistenten ======================= */
+TODAY_SECS.push({k:'bible', l:'Bibellesing', d:'Dagens kapitler og hvor langt dere har kommet'}, {k:'dt', l:'Dere to', d:'Takk, ønsker som venter og månedens minne'});
+{ const s1 = todaySec; todaySec = function(k){ if (k==='bible') return brTodayHTML(); if (k==='dt') return dtTodayHTML(); return s1(k); }; }
+if (!lsGet('tospann.today.v28')){ try { const c = todayCfg(), o = c.order.filter(k => k!=='bible' && k!=='dt'); o.splice(Math.min(1, o.length), 0, 'bible', 'dt'); saveTodayCfg({order:o, hidden:c.hidden}); lsSet('tospann.today.v28', '1'); } catch(e){} }
+/* Ferdige oppsett for I dag */
+const TD_PRESETS = [['alt', 'Alt', null], ['rolig', 'Rolig', ['next', 'bible', 'dt', 'notes']], ['oss', 'Oss to', ['next', 'together', 'dt', 'bible', 'goals', 'game']], ['familie', 'Familie', ['next', 'chores', 'dinner', 'routines', 'pets', 'notes', 'upcoming']]];
+{ const tu0 = tuneHTML; tuneHTML = function(){ const h = tu0(), c = todayCfg(), cur = TD_PRESETS.find(p => p[2] ? c.order.filter(k => !c.hidden.includes(k)).join()===c.order.filter(k => p[2].includes(k)).join() : !c.hidden.length);
+  const row = '<div class="td-pre"><span class="eyebrow">Ferdige oppsett</span><div class="chips">'+TD_PRESETS.map(p => '<button class="chip'+(cur && cur[0]===p[0] ? ' on' : '')+'" data-act="td-pre" data-v="'+p[0]+'">'+esc(p[1])+'</button>').join('')+'</div></div>';
+  const i = h.indexOf('</p>'); return i > 0 ? h.slice(0, i + 4)+row+h.slice(i + 4) : row+h; }; }
+Object.assign(ACT, { 'td-pre': el => { const p = TD_PRESETS.find(x => x[0]===el.dataset.v); if (!p) return; const c = todayCfg(); let order = c.order;
+  if (p[2]){ order = p[2].filter(k => c.order.includes(k)).concat(c.order.filter(k => !p[2].includes(k))); }
+  saveTodayCfg({order, hidden:p[2] ? order.filter(k => !p[2].includes(k)) : []}); setSheet(tuneHTML()); render(true); toast('I dag er satt til «'+p[1]+'»'); } });
+/* Sammen: egen fane for bibellesing, og Dere to-kortene i Oss to */
+TOG_SEGS.splice(Math.max(0, TOG_SEGS.findIndex(s => s[0]==='oss')) + 1, 0, ['les', 'Bibel']);
+{ const vt0 = vTogether; vTogether = function(){
+  if (S.ui.togSeg !== 'les') return vt0();
+  S.ui.togSeg = 'quiz'; let h; try { h = vt0(); } finally { S.ui.togSeg = 'les'; }
+  const cut = h.lastIndexOf('<div style="margin-top:-18px">'); if (cut < 0) return h;
+  const op = nameOf(other(S.me || members()[0].id));
+  h = h.slice(0, cut).replace('class="on" data-act="tog-seg" data-v="quiz"', 'class="" data-act="tog-seg" data-v="quiz"').replace('class="" data-act="tog-seg" data-v="les"', 'class="on" data-act="tog-seg" data-v="les"')
+    .replace('<p>'+esc('Tre spørsmål i uka. Svar om deg selv, og gjett hva '+op+' svarer.')+'</p>', '<p>Leseplaner dere følger sammen, med fremdrift, heiarop og konkurranse.</p>');
+  const a = brActive();
+  return h+'<div style="margin-top:-18px">'+secHead('Leseplaner', '<button class="link" data-act="br-new">'+ic('plus', 'xs')+'Ny plan</button>')+(a.length ? '<div class="br-list">'+a.map(brCardHTML).join('')+'</div>' : brEmptyHTML())+(typeof verseHTML==='function' ? verseHTML() : '')+'</div>';
+}; }
+{ const os0 = ossHTML; ossHTML = function(){ const h = os0(), k = '<div class="sec-h"><h2>Minnebok</h2>'; const i = h.indexOf(k);
+  const top = tyCardHTML()+wbCardHTML(); const withTop = h.replace('<div style="height:10px"></div>', '<div style="height:10px"></div>'+top);
+  const j = withTop.indexOf(k); return j >= 0 ? withTop.slice(0, j)+mmCardHTML()+withTop.slice(j) : withTop+mmCardHTML(); }; }
+/* Mer */
+{ const vm6 = vMore; vMore = function(){ const a = brMine(), me = S.me || members()[0].id; return vm6().replace('<h2>Planlegg sammen</h2><div class="s13-list">', '<h2>Planlegg sammen</h2><div class="s13-list">'+setRow('br-open', 'book', 'Bibellesing', a.length ? a.length+' '+(a.length===1 ? 'plan' : 'planer')+' · '+brPace(brStat(a[0], me)).toLowerCase() : 'Leseplaner sammen, med konkurranse og felles mål')+setRow('yb-open', 'camera', 'Årsboka', 'Månedens minne og året deres i tall')); }; }
+/* Påminnelse om kvelden hvis dagens lesing ikke er gjort */
+{ const r4 = reminders; reminders = function(){ const out = r4(); try { const me = S.me; if (me) brMine().forEach(p => { const s = brStat(p, me); if (s.finished || s.todayDone || today() < p.from) return; const op = (p.who || []).find(m => m !== me), os = op ? brStat(p, op) : null;
+  out.push({id:'br-'+today()+'-'+p.id, at:remAt(today(), 20*60), title:'Dagens lesing: '+brLabel(brDays(p)[s.next]), body:(os && os.todayDone ? nameOf(op)+' har allerede lest i dag. ' : '')+p.t+(s.streak >= 2 ? ' · '+s.streak+' dager på rad' : ''), route:'#/sammen/les'}); }); } catch(e){} return out; }; }
+/* Assistenten */
+{ const al7 = aiLocal; aiLocal = async function(text){ const low = ' '+text.toLowerCase()+' ';
+  if (/(har lest|leste|ferdig med (dagens )?lesing)/.test(low) && /(bibel|kapittel|lesing|leseplan|dagens)/.test(low) || /^\s*jeg har lest\s*$/.test(low)){
+    const me = S.me, p = brMine().find(x => !brStat(x, me).finished); if (!p) return {text:'Dere har ingen aktiv leseplan. Vil du starte en?', btns:[{label:'Ny leseplan', act:'br-new'}]};
+    const s = brStat(p, me); await brMark(p, s.next, true); const np = S.bplan.get(p.id), op = (np.who || []).find(m => m !== me), os = op ? brStat(np, op) : null;
+    render(true); return {text:'Flott! Dag '+(s.next + 1)+' ('+brLabel(brDays(np)[s.next])+') er krysset av i «'+np.t+'».'+(os ? ' '+nameOf(op)+' er på dag '+Math.min(os.next + 1, np.days)+'.' : '')}; }
+  if (/(bibel|leseplan|bibellesing|hvor langt har vi lest)/.test(low)){
+    const a = brActive(); setTimeout(() => ACT['br-open'](), 400);
+    if (!a.length) return {text:'Dere har ingen leseplan ennå. Jeg åpner bibellesingen, så kan dere velge en.'};
+    return {text:a.map(p => p.t+': '+(p.who || []).map(m => { const s = brStat(p, m); return nameOf(m)+' dag '+Math.min(s.next + 1, p.days)+' ('+brPace(s).toLowerCase()+')'; }).join(', ')).join('. ')+'.'}; }
+  if (/(ønskeboks|trekk et ønske)/.test(low)){ setTimeout(() => { S.ui.togSeg = 'oss'; ACT['go']({dataset:{v:'together'}}); }, 300); const n = wbForMe().filter(w => !w.drawn).length; return {text:n ? n+' ønsker venter på deg i ønskeboksen.' : 'Ingen ønsker venter akkurat nå. Legg gjerne et selv.'}; }
+  if (/^\s*takk for /.test(low)){ await tySend(text.trim()); return {text:'Sendt til '+nameOf(other(S.me))+' og lagt i takkeloggen 🙏'}; }
+  if (/(årsbok|månedens minne)/.test(low)){ setTimeout(() => ACT['yb-open'](), 400); return {text:'Her er årsboka deres.'}; }
+  return al7(text); }; }
+AI_SUGG.splice(2, 0, 'Jeg har lest dagens kapitler', 'Hvor langt har vi lest?');
 
 document.addEventListener('click', e => {
   const el = e.target.closest('[data-act]'); if (!el) return;

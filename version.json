@@ -1,8 +1,8 @@
 {
-  "version": 27,
+  "version": 28,
   "url": "https://raw.githubusercontent.com/ai2025no/tospann-releases/main/index.html",
-  "sha256": "1c757f114ea49d79b36eb1d895c8b2cdc1001b347c6aa41ac00e6628fe37d439",
-  "notes": "Alle de nye bildene er på plass: himmelen på I dag følger tid, årstid og vær med snø, regn og stjerner som beveger seg. Tomme sider, velkomsten, Sammen, barna og middagen har egne bilder, med medaljer og feiring når dere vinner uka eller når et mål. Roligere meny og den nye logoen.",
+  "sha256": "ed5373384b2f8820d239c2ec3e22aaf492e189f34e1479ba87c517ded236e45f",
+  "notes": "Bibelleseplaner dere følger sammen eller hver for dere, med fremdrift for begge, heiarop, konkurranse om flest kapitler og felles mål. Pluss ønskeboksen, takkeloggen, månedens minne med årsbok og ferdige oppsett for I dag.",
   "minNative": "2.0.0",
   "apk": "https://github.com/ai2025no/tospann-releases/raw/main/Tospann.apk",
   "apkVersion": "2.0.1"
